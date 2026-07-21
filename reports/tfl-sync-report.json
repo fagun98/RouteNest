@@ -1,0 +1,7303 @@
+{
+  "attribution": "Data provided by Transport for London",
+  "completed_at": "2026-07-21T21:13:01.384180+00:00",
+  "counts": {
+    "requests_made": 1318,
+    "route_stop_rows_seen": 55250,
+    "routes_inserted": 660,
+    "routes_seen": 661,
+    "routes_updated": 1,
+    "stops_inserted": 18701,
+    "stops_seen": 53941,
+    "stops_updated": 35240,
+    "variants_inserted": 1369,
+    "variants_seen": 1386,
+    "variants_updated": 17
+  },
+  "errors": [],
+  "live_api_used": true,
+  "provider": "tfl",
+  "routes": [
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:32:53.437686+00:00",
+      "route_number": "113",
+      "route_stop_rows": 106,
+      "stops": 106,
+      "tfl_line_id": "113",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:32:56.718511+00:00",
+      "route_number": "114",
+      "route_stop_rows": 95,
+      "stops": 93,
+      "tfl_line_id": "114",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:32:59.928332+00:00",
+      "route_number": "115",
+      "route_stop_rows": 77,
+      "stops": 77,
+      "tfl_line_id": "115",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:03.338278+00:00",
+      "route_number": "116",
+      "route_stop_rows": 52,
+      "stops": 52,
+      "tfl_line_id": "116",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:07.284746+00:00",
+      "route_number": "117",
+      "route_stop_rows": 104,
+      "stops": 103,
+      "tfl_line_id": "117",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:10.635931+00:00",
+      "route_number": "119",
+      "route_stop_rows": 104,
+      "stops": 104,
+      "tfl_line_id": "119",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:13.982744+00:00",
+      "route_number": "12",
+      "route_stop_rows": 76,
+      "stops": 76,
+      "tfl_line_id": "12",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:17.333103+00:00",
+      "route_number": "120",
+      "route_stop_rows": 76,
+      "stops": 76,
+      "tfl_line_id": "120",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:21.935692+00:00",
+      "route_number": "121",
+      "route_stop_rows": 117,
+      "stops": 116,
+      "tfl_line_id": "121",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:25.799022+00:00",
+      "route_number": "122",
+      "route_stop_rows": 125,
+      "stops": 125,
+      "tfl_line_id": "122",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:29.437114+00:00",
+      "route_number": "123",
+      "route_stop_rows": 111,
+      "stops": 111,
+      "tfl_line_id": "123",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:32.882108+00:00",
+      "route_number": "124",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "124",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:36.254024+00:00",
+      "route_number": "125",
+      "route_stop_rows": 108,
+      "stops": 106,
+      "tfl_line_id": "125",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:39.460009+00:00",
+      "route_number": "126",
+      "route_stop_rows": 65,
+      "stops": 64,
+      "tfl_line_id": "126",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:43.000532+00:00",
+      "route_number": "127",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "127",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:46.926867+00:00",
+      "route_number": "128",
+      "route_stop_rows": 105,
+      "stops": 104,
+      "tfl_line_id": "128",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:50.578922+00:00",
+      "route_number": "129",
+      "route_stop_rows": 88,
+      "stops": 84,
+      "tfl_line_id": "129",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:54.569200+00:00",
+      "route_number": "13",
+      "route_stop_rows": 102,
+      "stops": 102,
+      "tfl_line_id": "13",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:33:57.743728+00:00",
+      "route_number": "130",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "130",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:01.922903+00:00",
+      "route_number": "131",
+      "route_stop_rows": 82,
+      "stops": 82,
+      "tfl_line_id": "131",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:06.699749+00:00",
+      "route_number": "132",
+      "route_stop_rows": 90,
+      "stops": 90,
+      "tfl_line_id": "132",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:10.477236+00:00",
+      "route_number": "133",
+      "route_stop_rows": 89,
+      "stops": 89,
+      "tfl_line_id": "133",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:13.721806+00:00",
+      "route_number": "134",
+      "route_stop_rows": 90,
+      "stops": 89,
+      "tfl_line_id": "134",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:17.195310+00:00",
+      "route_number": "135",
+      "route_stop_rows": 94,
+      "stops": 94,
+      "tfl_line_id": "135",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:20.798411+00:00",
+      "route_number": "136",
+      "route_stop_rows": 115,
+      "stops": 115,
+      "tfl_line_id": "136",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:24.955489+00:00",
+      "route_number": "137",
+      "route_stop_rows": 68,
+      "stops": 68,
+      "tfl_line_id": "137",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:28.366070+00:00",
+      "route_number": "138",
+      "route_stop_rows": 53,
+      "stops": 52,
+      "tfl_line_id": "138",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:31.801707+00:00",
+      "route_number": "139",
+      "route_stop_rows": 85,
+      "stops": 84,
+      "tfl_line_id": "139",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:35.232827+00:00",
+      "route_number": "14",
+      "route_stop_rows": 78,
+      "stops": 77,
+      "tfl_line_id": "14",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:38.961871+00:00",
+      "route_number": "140",
+      "route_stop_rows": 89,
+      "stops": 89,
+      "tfl_line_id": "140",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:43.313234+00:00",
+      "route_number": "141",
+      "route_stop_rows": 95,
+      "stops": 94,
+      "tfl_line_id": "141",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:46.717176+00:00",
+      "route_number": "142",
+      "route_stop_rows": 114,
+      "stops": 112,
+      "tfl_line_id": "142",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:50.311907+00:00",
+      "route_number": "143",
+      "route_stop_rows": 83,
+      "stops": 83,
+      "tfl_line_id": "143",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:53.519608+00:00",
+      "route_number": "144",
+      "route_stop_rows": 72,
+      "stops": 72,
+      "tfl_line_id": "144",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:34:57.042329+00:00",
+      "route_number": "145",
+      "route_stop_rows": 119,
+      "stops": 118,
+      "tfl_line_id": "145",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:03.785127+00:00",
+      "route_number": "146",
+      "route_stop_rows": 50,
+      "stops": 49,
+      "tfl_line_id": "146",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:07.102913+00:00",
+      "route_number": "147",
+      "route_stop_rows": 77,
+      "stops": 76,
+      "tfl_line_id": "147",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:10.967177+00:00",
+      "route_number": "148",
+      "route_stop_rows": 84,
+      "stops": 84,
+      "tfl_line_id": "148",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:14.544941+00:00",
+      "route_number": "149",
+      "route_stop_rows": 103,
+      "stops": 103,
+      "tfl_line_id": "149",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:17.979907+00:00",
+      "route_number": "15",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "15",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:22.748130+00:00",
+      "route_number": "150",
+      "route_stop_rows": 93,
+      "stops": 93,
+      "tfl_line_id": "150",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:26.095357+00:00",
+      "route_number": "151",
+      "route_stop_rows": 90,
+      "stops": 88,
+      "tfl_line_id": "151",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:29.842630+00:00",
+      "route_number": "152",
+      "route_stop_rows": 88,
+      "stops": 87,
+      "tfl_line_id": "152",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:33.500303+00:00",
+      "route_number": "153",
+      "route_stop_rows": 66,
+      "stops": 66,
+      "tfl_line_id": "153",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:37.207570+00:00",
+      "route_number": "154",
+      "route_stop_rows": 95,
+      "stops": 95,
+      "tfl_line_id": "154",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:40.318420+00:00",
+      "route_number": "155",
+      "route_stop_rows": 72,
+      "stops": 72,
+      "tfl_line_id": "155",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:43.606287+00:00",
+      "route_number": "156",
+      "route_stop_rows": 75,
+      "stops": 75,
+      "tfl_line_id": "156",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:47.621475+00:00",
+      "route_number": "157",
+      "route_stop_rows": 130,
+      "stops": 130,
+      "tfl_line_id": "157",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:50.868422+00:00",
+      "route_number": "158",
+      "route_stop_rows": 88,
+      "stops": 88,
+      "tfl_line_id": "158",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:55.723240+00:00",
+      "route_number": "159",
+      "route_stop_rows": 77,
+      "stops": 77,
+      "tfl_line_id": "159",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:35:59.297316+00:00",
+      "route_number": "16",
+      "route_stop_rows": 78,
+      "stops": 76,
+      "tfl_line_id": "16",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:03.732286+00:00",
+      "route_number": "160",
+      "route_stop_rows": 100,
+      "stops": 100,
+      "tfl_line_id": "160",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:08.960704+00:00",
+      "route_number": "161",
+      "route_stop_rows": 98,
+      "stops": 97,
+      "tfl_line_id": "161",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:12.944739+00:00",
+      "route_number": "162",
+      "route_stop_rows": 118,
+      "stops": 117,
+      "tfl_line_id": "162",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:16.034964+00:00",
+      "route_number": "163",
+      "route_stop_rows": 53,
+      "stops": 53,
+      "tfl_line_id": "163",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:19.254170+00:00",
+      "route_number": "164",
+      "route_stop_rows": 67,
+      "stops": 66,
+      "tfl_line_id": "164",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:23.077536+00:00",
+      "route_number": "165",
+      "route_stop_rows": 111,
+      "stops": 107,
+      "tfl_line_id": "165",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:27.060859+00:00",
+      "route_number": "166",
+      "route_stop_rows": 130,
+      "stops": 129,
+      "tfl_line_id": "166",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:30.554210+00:00",
+      "route_number": "167",
+      "route_stop_rows": 80,
+      "stops": 79,
+      "tfl_line_id": "167",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 1,
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T20:36:33.885279+00:00",
+      "route_number": "169",
+      "route_stop_rows": 71,
+      "stops": 70,
+      "tfl_line_id": "169",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:37.244289+00:00",
+      "route_number": "17",
+      "route_stop_rows": 68,
+      "stops": 67,
+      "tfl_line_id": "17",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:40.570692+00:00",
+      "route_number": "170",
+      "route_stop_rows": 82,
+      "stops": 82,
+      "tfl_line_id": "170",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:43.987828+00:00",
+      "route_number": "171",
+      "route_stop_rows": 98,
+      "stops": 98,
+      "tfl_line_id": "171",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:47.989514+00:00",
+      "route_number": "172",
+      "route_stop_rows": 72,
+      "stops": 72,
+      "tfl_line_id": "172",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:51.694913+00:00",
+      "route_number": "173",
+      "route_stop_rows": 86,
+      "stops": 84,
+      "tfl_line_id": "173",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:55.106895+00:00",
+      "route_number": "174",
+      "route_stop_rows": 119,
+      "stops": 117,
+      "tfl_line_id": "174",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:36:58.981784+00:00",
+      "route_number": "175",
+      "route_stop_rows": 80,
+      "stops": 78,
+      "tfl_line_id": "175",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:04.754389+00:00",
+      "route_number": "176",
+      "route_stop_rows": 114,
+      "stops": 114,
+      "tfl_line_id": "176",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:08.431597+00:00",
+      "route_number": "177",
+      "route_stop_rows": 124,
+      "stops": 124,
+      "tfl_line_id": "177",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:11.809031+00:00",
+      "route_number": "178",
+      "route_stop_rows": 68,
+      "stops": 68,
+      "tfl_line_id": "178",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:15.170079+00:00",
+      "route_number": "179",
+      "route_stop_rows": 86,
+      "stops": 86,
+      "tfl_line_id": "179",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:18.663639+00:00",
+      "route_number": "18",
+      "route_stop_rows": 97,
+      "stops": 97,
+      "tfl_line_id": "18",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:22.145570+00:00",
+      "route_number": "180",
+      "route_stop_rows": 116,
+      "stops": 115,
+      "tfl_line_id": "180",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:25.741226+00:00",
+      "route_number": "181",
+      "route_stop_rows": 77,
+      "stops": 77,
+      "tfl_line_id": "181",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:29.216764+00:00",
+      "route_number": "182",
+      "route_stop_rows": 98,
+      "stops": 97,
+      "tfl_line_id": "182",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:32.724776+00:00",
+      "route_number": "183",
+      "route_stop_rows": 105,
+      "stops": 103,
+      "tfl_line_id": "183",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:36.090231+00:00",
+      "route_number": "184",
+      "route_stop_rows": 99,
+      "stops": 99,
+      "tfl_line_id": "184",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:40.420206+00:00",
+      "route_number": "185",
+      "route_stop_rows": 112,
+      "stops": 112,
+      "tfl_line_id": "185",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:44.114344+00:00",
+      "route_number": "186",
+      "route_stop_rows": 111,
+      "stops": 109,
+      "tfl_line_id": "186",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:47.866459+00:00",
+      "route_number": "187",
+      "route_stop_rows": 84,
+      "stops": 84,
+      "tfl_line_id": "187",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:51.238207+00:00",
+      "route_number": "188",
+      "route_stop_rows": 97,
+      "stops": 97,
+      "tfl_line_id": "188",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:54.403095+00:00",
+      "route_number": "189",
+      "route_stop_rows": 72,
+      "stops": 71,
+      "tfl_line_id": "189",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:37:58.630539+00:00",
+      "route_number": "19",
+      "route_stop_rows": 90,
+      "stops": 90,
+      "tfl_line_id": "19",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:01.795925+00:00",
+      "route_number": "190",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "190",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:05.066521+00:00",
+      "route_number": "191",
+      "route_stop_rows": 100,
+      "stops": 100,
+      "tfl_line_id": "191",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:08.168360+00:00",
+      "route_number": "192",
+      "route_stop_rows": 79,
+      "stops": 78,
+      "tfl_line_id": "192",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:11.497344+00:00",
+      "route_number": "193",
+      "route_stop_rows": 62,
+      "stops": 61,
+      "tfl_line_id": "193",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:15.101421+00:00",
+      "route_number": "194",
+      "route_stop_rows": 122,
+      "stops": 122,
+      "tfl_line_id": "194",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:18.774245+00:00",
+      "route_number": "195",
+      "route_stop_rows": 107,
+      "stops": 107,
+      "tfl_line_id": "195",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:22.213598+00:00",
+      "route_number": "196",
+      "route_stop_rows": 106,
+      "stops": 105,
+      "tfl_line_id": "196",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:26.959987+00:00",
+      "route_number": "197",
+      "route_stop_rows": 108,
+      "stops": 108,
+      "tfl_line_id": "197",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:30.158234+00:00",
+      "route_number": "198",
+      "route_stop_rows": 79,
+      "stops": 78,
+      "tfl_line_id": "198",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:35.962583+00:00",
+      "route_number": "199",
+      "route_stop_rows": 76,
+      "stops": 76,
+      "tfl_line_id": "199",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:39.897204+00:00",
+      "route_number": "2",
+      "route_stop_rows": 84,
+      "stops": 83,
+      "tfl_line_id": "2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:43.253639+00:00",
+      "route_number": "20",
+      "route_stop_rows": 103,
+      "stops": 101,
+      "tfl_line_id": "20",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:46.422183+00:00",
+      "route_number": "200",
+      "route_stop_rows": 70,
+      "stops": 66,
+      "tfl_line_id": "200",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:50.002272+00:00",
+      "route_number": "201",
+      "route_stop_rows": 87,
+      "stops": 87,
+      "tfl_line_id": "201",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:54.000109+00:00",
+      "route_number": "202",
+      "route_stop_rows": 86,
+      "stops": 86,
+      "tfl_line_id": "202",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:38:57.160202+00:00",
+      "route_number": "203",
+      "route_stop_rows": 78,
+      "stops": 77,
+      "tfl_line_id": "203",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:01.704798+00:00",
+      "route_number": "204",
+      "route_stop_rows": 85,
+      "stops": 85,
+      "tfl_line_id": "204",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:05.291730+00:00",
+      "route_number": "205",
+      "route_stop_rows": 90,
+      "stops": 90,
+      "tfl_line_id": "205",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:08.594760+00:00",
+      "route_number": "206",
+      "route_stop_rows": 79,
+      "stops": 77,
+      "tfl_line_id": "206",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:13.920056+00:00",
+      "route_number": "207",
+      "route_stop_rows": 92,
+      "stops": 92,
+      "tfl_line_id": "207",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:17.557721+00:00",
+      "route_number": "208",
+      "route_stop_rows": 114,
+      "stops": 113,
+      "tfl_line_id": "208",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:20.928272+00:00",
+      "route_number": "209",
+      "route_stop_rows": 24,
+      "stops": 24,
+      "tfl_line_id": "209",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:24.623504+00:00",
+      "route_number": "21",
+      "route_stop_rows": 104,
+      "stops": 104,
+      "tfl_line_id": "21",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:27.766711+00:00",
+      "route_number": "210",
+      "route_stop_rows": 72,
+      "stops": 72,
+      "tfl_line_id": "210",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:31.183534+00:00",
+      "route_number": "211",
+      "route_stop_rows": 66,
+      "stops": 66,
+      "tfl_line_id": "211",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:34.193764+00:00",
+      "route_number": "212",
+      "route_stop_rows": 58,
+      "stops": 57,
+      "tfl_line_id": "212",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:37.420517+00:00",
+      "route_number": "213",
+      "route_stop_rows": 88,
+      "stops": 88,
+      "tfl_line_id": "213",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:40.945500+00:00",
+      "route_number": "214",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "214",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:43.971297+00:00",
+      "route_number": "215",
+      "route_stop_rows": 54,
+      "stops": 53,
+      "tfl_line_id": "215",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:47.462897+00:00",
+      "route_number": "216",
+      "route_stop_rows": 105,
+      "stops": 103,
+      "tfl_line_id": "216",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:50.676908+00:00",
+      "route_number": "217",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "217",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:54.111630+00:00",
+      "route_number": "218",
+      "route_stop_rows": 67,
+      "stops": 66,
+      "tfl_line_id": "218",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:39:58.206920+00:00",
+      "route_number": "219",
+      "route_stop_rows": 66,
+      "stops": 65,
+      "tfl_line_id": "219",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:04.135783+00:00",
+      "route_number": "22",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "22",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:07.838869+00:00",
+      "route_number": "220",
+      "route_stop_rows": 81,
+      "stops": 81,
+      "tfl_line_id": "220",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:12.208378+00:00",
+      "route_number": "221",
+      "route_stop_rows": 109,
+      "stops": 109,
+      "tfl_line_id": "221",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:15.526704+00:00",
+      "route_number": "222",
+      "route_stop_rows": 88,
+      "stops": 88,
+      "tfl_line_id": "222",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:18.691309+00:00",
+      "route_number": "223",
+      "route_stop_rows": 72,
+      "stops": 71,
+      "tfl_line_id": "223",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:21.811272+00:00",
+      "route_number": "224",
+      "route_stop_rows": 71,
+      "stops": 61,
+      "tfl_line_id": "224",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:25.207225+00:00",
+      "route_number": "225",
+      "route_stop_rows": 59,
+      "stops": 58,
+      "tfl_line_id": "225",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:28.950316+00:00",
+      "route_number": "226",
+      "route_stop_rows": 108,
+      "stops": 106,
+      "tfl_line_id": "226",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:33.027984+00:00",
+      "route_number": "227",
+      "route_stop_rows": 57,
+      "stops": 57,
+      "tfl_line_id": "227",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:36.316154+00:00",
+      "route_number": "228",
+      "route_stop_rows": 86,
+      "stops": 86,
+      "tfl_line_id": "228",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T20:40:40.086396+00:00",
+      "route_number": "229",
+      "route_stop_rows": 128,
+      "stops": 126,
+      "tfl_line_id": "229",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:43.880611+00:00",
+      "route_number": "23",
+      "route_stop_rows": 73,
+      "stops": 73,
+      "tfl_line_id": "23",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:47.305932+00:00",
+      "route_number": "230",
+      "route_stop_rows": 75,
+      "stops": 74,
+      "tfl_line_id": "230",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:50.536399+00:00",
+      "route_number": "231",
+      "route_stop_rows": 50,
+      "stops": 50,
+      "tfl_line_id": "231",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:54.327968+00:00",
+      "route_number": "232",
+      "route_stop_rows": 108,
+      "stops": 107,
+      "tfl_line_id": "232",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:40:57.539106+00:00",
+      "route_number": "233",
+      "route_stop_rows": 91,
+      "stops": 90,
+      "tfl_line_id": "233",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:01.599427+00:00",
+      "route_number": "234",
+      "route_stop_rows": 97,
+      "stops": 96,
+      "tfl_line_id": "234",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:05.773490+00:00",
+      "route_number": "235",
+      "route_stop_rows": 99,
+      "stops": 98,
+      "tfl_line_id": "235",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:09.072419+00:00",
+      "route_number": "236",
+      "route_stop_rows": 80,
+      "stops": 80,
+      "tfl_line_id": "236",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:12.247958+00:00",
+      "route_number": "237",
+      "route_stop_rows": 98,
+      "stops": 98,
+      "tfl_line_id": "237",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:15.419299+00:00",
+      "route_number": "238",
+      "route_stop_rows": 54,
+      "stops": 54,
+      "tfl_line_id": "238",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:18.892360+00:00",
+      "route_number": "24",
+      "route_stop_rows": 74,
+      "stops": 73,
+      "tfl_line_id": "24",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:22.182595+00:00",
+      "route_number": "240",
+      "route_stop_rows": 72,
+      "stops": 71,
+      "tfl_line_id": "240",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:25.767775+00:00",
+      "route_number": "241",
+      "route_stop_rows": 62,
+      "stops": 61,
+      "tfl_line_id": "241",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:29.041279+00:00",
+      "route_number": "242",
+      "route_stop_rows": 68,
+      "stops": 68,
+      "tfl_line_id": "242",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:33.447244+00:00",
+      "route_number": "243",
+      "route_stop_rows": 115,
+      "stops": 115,
+      "tfl_line_id": "243",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:36.654021+00:00",
+      "route_number": "244",
+      "route_stop_rows": 86,
+      "stops": 86,
+      "tfl_line_id": "244",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:39.892868+00:00",
+      "route_number": "245",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "245",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:43.342852+00:00",
+      "route_number": "246",
+      "route_stop_rows": 105,
+      "stops": 104,
+      "tfl_line_id": "246",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:46.519684+00:00",
+      "route_number": "247",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "247",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:49.630456+00:00",
+      "route_number": "248",
+      "route_stop_rows": 70,
+      "stops": 67,
+      "tfl_line_id": "248",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:52.845079+00:00",
+      "route_number": "249",
+      "route_stop_rows": 90,
+      "stops": 90,
+      "tfl_line_id": "249",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:41:57.245852+00:00",
+      "route_number": "25",
+      "route_stop_rows": 100,
+      "stops": 100,
+      "tfl_line_id": "25",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:00.552402+00:00",
+      "route_number": "250",
+      "route_stop_rows": 86,
+      "stops": 86,
+      "tfl_line_id": "250",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:03.899440+00:00",
+      "route_number": "251",
+      "route_stop_rows": 85,
+      "stops": 85,
+      "tfl_line_id": "251",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:07.187435+00:00",
+      "route_number": "252",
+      "route_stop_rows": 84,
+      "stops": 84,
+      "tfl_line_id": "252",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:10.616882+00:00",
+      "route_number": "253",
+      "route_stop_rows": 81,
+      "stops": 81,
+      "tfl_line_id": "253",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:14.135065+00:00",
+      "route_number": "254",
+      "route_stop_rows": 94,
+      "stops": 94,
+      "tfl_line_id": "254",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:17.410434+00:00",
+      "route_number": "255",
+      "route_stop_rows": 62,
+      "stops": 60,
+      "tfl_line_id": "255",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:20.507083+00:00",
+      "route_number": "256",
+      "route_stop_rows": 73,
+      "stops": 72,
+      "tfl_line_id": "256",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:23.596709+00:00",
+      "route_number": "257",
+      "route_stop_rows": 58,
+      "stops": 58,
+      "tfl_line_id": "257",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:27.577745+00:00",
+      "route_number": "258",
+      "route_stop_rows": 91,
+      "stops": 90,
+      "tfl_line_id": "258",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:30.959895+00:00",
+      "route_number": "259",
+      "route_stop_rows": 92,
+      "stops": 92,
+      "tfl_line_id": "259",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 1,
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T20:42:34.579372+00:00",
+      "route_number": "26",
+      "route_stop_rows": 81,
+      "stops": 81,
+      "tfl_line_id": "26",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:38.674330+00:00",
+      "route_number": "260",
+      "route_stop_rows": 109,
+      "stops": 108,
+      "tfl_line_id": "260",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:41.999225+00:00",
+      "route_number": "261",
+      "route_stop_rows": 84,
+      "stops": 83,
+      "tfl_line_id": "261",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:45.328883+00:00",
+      "route_number": "262",
+      "route_stop_rows": 60,
+      "stops": 60,
+      "tfl_line_id": "262",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:49.807109+00:00",
+      "route_number": "263",
+      "route_stop_rows": 119,
+      "stops": 119,
+      "tfl_line_id": "263",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:53.169190+00:00",
+      "route_number": "264",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "264",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:42:56.770469+00:00",
+      "route_number": "265",
+      "route_stop_rows": 93,
+      "stops": 89,
+      "tfl_line_id": "265",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:00.090647+00:00",
+      "route_number": "266",
+      "route_stop_rows": 87,
+      "stops": 87,
+      "tfl_line_id": "266",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:03.625930+00:00",
+      "route_number": "267",
+      "route_stop_rows": 91,
+      "stops": 91,
+      "tfl_line_id": "267",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:06.871494+00:00",
+      "route_number": "268",
+      "route_stop_rows": 36,
+      "stops": 36,
+      "tfl_line_id": "268",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:10.110722+00:00",
+      "route_number": "269",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "269",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:13.797249+00:00",
+      "route_number": "27",
+      "route_stop_rows": 81,
+      "stops": 81,
+      "tfl_line_id": "27",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:17.004619+00:00",
+      "route_number": "270",
+      "route_stop_rows": 71,
+      "stops": 71,
+      "tfl_line_id": "270",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:20.298189+00:00",
+      "route_number": "272",
+      "route_stop_rows": 60,
+      "stops": 59,
+      "tfl_line_id": "272",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:23.834226+00:00",
+      "route_number": "273",
+      "route_stop_rows": 111,
+      "stops": 109,
+      "tfl_line_id": "273",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:27.683930+00:00",
+      "route_number": "274",
+      "route_stop_rows": 78,
+      "stops": 77,
+      "tfl_line_id": "274",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:31.039563+00:00",
+      "route_number": "275",
+      "route_stop_rows": 99,
+      "stops": 98,
+      "tfl_line_id": "275",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:35.119870+00:00",
+      "route_number": "276",
+      "route_stop_rows": 121,
+      "stops": 120,
+      "tfl_line_id": "276",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:38.513774+00:00",
+      "route_number": "277",
+      "route_stop_rows": 89,
+      "stops": 89,
+      "tfl_line_id": "277",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:42.162858+00:00",
+      "route_number": "278",
+      "route_stop_rows": 90,
+      "stops": 90,
+      "tfl_line_id": "278",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:45.811124+00:00",
+      "route_number": "279",
+      "route_stop_rows": 94,
+      "stops": 94,
+      "tfl_line_id": "279",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:49.125276+00:00",
+      "route_number": "28",
+      "route_stop_rows": 85,
+      "stops": 85,
+      "tfl_line_id": "28",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:53.033346+00:00",
+      "route_number": "280",
+      "route_stop_rows": 77,
+      "stops": 77,
+      "tfl_line_id": "280",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:43:56.604335+00:00",
+      "route_number": "281",
+      "route_stop_rows": 119,
+      "stops": 118,
+      "tfl_line_id": "281",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:00.053141+00:00",
+      "route_number": "282",
+      "route_stop_rows": 111,
+      "stops": 110,
+      "tfl_line_id": "282",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:03.919062+00:00",
+      "route_number": "284",
+      "route_stop_rows": 71,
+      "stops": 70,
+      "tfl_line_id": "284",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:07.426364+00:00",
+      "route_number": "285",
+      "route_stop_rows": 105,
+      "stops": 104,
+      "tfl_line_id": "285",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:12.485882+00:00",
+      "route_number": "286",
+      "route_stop_rows": 92,
+      "stops": 92,
+      "tfl_line_id": "286",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:15.853590+00:00",
+      "route_number": "287",
+      "route_stop_rows": 77,
+      "stops": 75,
+      "tfl_line_id": "287",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:18.975144+00:00",
+      "route_number": "288",
+      "route_stop_rows": 40,
+      "stops": 37,
+      "tfl_line_id": "288",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:22.100455+00:00",
+      "route_number": "289",
+      "route_stop_rows": 93,
+      "stops": 93,
+      "tfl_line_id": "289",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:25.634076+00:00",
+      "route_number": "29",
+      "route_stop_rows": 83,
+      "stops": 83,
+      "tfl_line_id": "29",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:29.234213+00:00",
+      "route_number": "290",
+      "route_stop_rows": 91,
+      "stops": 86,
+      "tfl_line_id": "290",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:32.280135+00:00",
+      "route_number": "291",
+      "route_stop_rows": 40,
+      "stops": 39,
+      "tfl_line_id": "291",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:35.838095+00:00",
+      "route_number": "292",
+      "route_stop_rows": 85,
+      "stops": 84,
+      "tfl_line_id": "292",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:38.961914+00:00",
+      "route_number": "293",
+      "route_stop_rows": 72,
+      "stops": 72,
+      "tfl_line_id": "293",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:42.809500+00:00",
+      "route_number": "294",
+      "route_stop_rows": 98,
+      "stops": 96,
+      "tfl_line_id": "294",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:46.577595+00:00",
+      "route_number": "295",
+      "route_stop_rows": 87,
+      "stops": 87,
+      "tfl_line_id": "295",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:49.785525+00:00",
+      "route_number": "296",
+      "route_stop_rows": 62,
+      "stops": 61,
+      "tfl_line_id": "296",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:53.151369+00:00",
+      "route_number": "297",
+      "route_stop_rows": 88,
+      "stops": 88,
+      "tfl_line_id": "297",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:56.405223+00:00",
+      "route_number": "298",
+      "route_stop_rows": 56,
+      "stops": 55,
+      "tfl_line_id": "298",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:44:59.579067+00:00",
+      "route_number": "299",
+      "route_stop_rows": 58,
+      "stops": 58,
+      "tfl_line_id": "299",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:04.839038+00:00",
+      "route_number": "3",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:08.793466+00:00",
+      "route_number": "30",
+      "route_stop_rows": 66,
+      "stops": 66,
+      "tfl_line_id": "30",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:12.286972+00:00",
+      "route_number": "300",
+      "route_stop_rows": 89,
+      "stops": 89,
+      "tfl_line_id": "300",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:15.557405+00:00",
+      "route_number": "301",
+      "route_stop_rows": 79,
+      "stops": 79,
+      "tfl_line_id": "301",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:18.933979+00:00",
+      "route_number": "302",
+      "route_stop_rows": 77,
+      "stops": 76,
+      "tfl_line_id": "302",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:22.518861+00:00",
+      "route_number": "303",
+      "route_stop_rows": 64,
+      "stops": 62,
+      "tfl_line_id": "303",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:26.555771+00:00",
+      "route_number": "304",
+      "route_stop_rows": 61,
+      "stops": 60,
+      "tfl_line_id": "304",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:30.289519+00:00",
+      "route_number": "306",
+      "route_stop_rows": 59,
+      "stops": 58,
+      "tfl_line_id": "306",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:36.350728+00:00",
+      "route_number": "307",
+      "route_stop_rows": 84,
+      "stops": 83,
+      "tfl_line_id": "307",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:40.884476+00:00",
+      "route_number": "308",
+      "route_stop_rows": 77,
+      "stops": 77,
+      "tfl_line_id": "308",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:44.022050+00:00",
+      "route_number": "309",
+      "route_stop_rows": 50,
+      "stops": 49,
+      "tfl_line_id": "309",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:47.253587+00:00",
+      "route_number": "31",
+      "route_stop_rows": 74,
+      "stops": 74,
+      "tfl_line_id": "31",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:50.511106+00:00",
+      "route_number": "310",
+      "route_stop_rows": 74,
+      "stops": 74,
+      "tfl_line_id": "310",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:53.855781+00:00",
+      "route_number": "312",
+      "route_stop_rows": 82,
+      "stops": 79,
+      "tfl_line_id": "312",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:45:57.182511+00:00",
+      "route_number": "313",
+      "route_stop_rows": 79,
+      "stops": 77,
+      "tfl_line_id": "313",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:01.782118+00:00",
+      "route_number": "314",
+      "route_stop_rows": 131,
+      "stops": 131,
+      "tfl_line_id": "314",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:04.820982+00:00",
+      "route_number": "315",
+      "route_stop_rows": 60,
+      "stops": 60,
+      "tfl_line_id": "315",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:08.043089+00:00",
+      "route_number": "316",
+      "route_stop_rows": 82,
+      "stops": 81,
+      "tfl_line_id": "316",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:11.054846+00:00",
+      "route_number": "317",
+      "route_stop_rows": 45,
+      "stops": 45,
+      "tfl_line_id": "317",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:14.268844+00:00",
+      "route_number": "318",
+      "route_stop_rows": 64,
+      "stops": 62,
+      "tfl_line_id": "318",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:17.470097+00:00",
+      "route_number": "319",
+      "route_stop_rows": 81,
+      "stops": 81,
+      "tfl_line_id": "319",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:20.838436+00:00",
+      "route_number": "32",
+      "route_stop_rows": 78,
+      "stops": 78,
+      "tfl_line_id": "32",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:24.270243+00:00",
+      "route_number": "320",
+      "route_stop_rows": 104,
+      "stops": 103,
+      "tfl_line_id": "320",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:27.773509+00:00",
+      "route_number": "321",
+      "route_stop_rows": 105,
+      "stops": 104,
+      "tfl_line_id": "321",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:31.664901+00:00",
+      "route_number": "322",
+      "route_stop_rows": 70,
+      "stops": 70,
+      "tfl_line_id": "322",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:34.605660+00:00",
+      "route_number": "323",
+      "route_stop_rows": 27,
+      "stops": 26,
+      "tfl_line_id": "323",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:37.976953+00:00",
+      "route_number": "324",
+      "route_stop_rows": 95,
+      "stops": 93,
+      "tfl_line_id": "324",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:41.751924+00:00",
+      "route_number": "325",
+      "route_stop_rows": 84,
+      "stops": 83,
+      "tfl_line_id": "325",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:45.568267+00:00",
+      "route_number": "326",
+      "route_stop_rows": 127,
+      "stops": 120,
+      "tfl_line_id": "326",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:48.530754+00:00",
+      "route_number": "327",
+      "route_stop_rows": 13,
+      "stops": 12,
+      "tfl_line_id": "327",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:52.723100+00:00",
+      "route_number": "328",
+      "route_stop_rows": 99,
+      "stops": 98,
+      "tfl_line_id": "328",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:56.001214+00:00",
+      "route_number": "329",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "329",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:46:59.526290+00:00",
+      "route_number": "33",
+      "route_stop_rows": 82,
+      "stops": 82,
+      "tfl_line_id": "33",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:03.610472+00:00",
+      "route_number": "330",
+      "route_stop_rows": 56,
+      "stops": 56,
+      "tfl_line_id": "330",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:06.849594+00:00",
+      "route_number": "331",
+      "route_stop_rows": 99,
+      "stops": 99,
+      "tfl_line_id": "331",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:10.798295+00:00",
+      "route_number": "333",
+      "route_stop_rows": 88,
+      "stops": 88,
+      "tfl_line_id": "333",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:13.895968+00:00",
+      "route_number": "335",
+      "route_stop_rows": 44,
+      "stops": 43,
+      "tfl_line_id": "335",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:17.387207+00:00",
+      "route_number": "336",
+      "route_stop_rows": 111,
+      "stops": 110,
+      "tfl_line_id": "336",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:20.822758+00:00",
+      "route_number": "337",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "337",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:24.100946+00:00",
+      "route_number": "339",
+      "route_stop_rows": 79,
+      "stops": 78,
+      "tfl_line_id": "339",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:27.454424+00:00",
+      "route_number": "34",
+      "route_stop_rows": 104,
+      "stops": 104,
+      "tfl_line_id": "34",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:30.632893+00:00",
+      "route_number": "340",
+      "route_stop_rows": 55,
+      "stops": 55,
+      "tfl_line_id": "340",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:34.848641+00:00",
+      "route_number": "341",
+      "route_stop_rows": 112,
+      "stops": 112,
+      "tfl_line_id": "341",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:38.233227+00:00",
+      "route_number": "343",
+      "route_stop_rows": 85,
+      "stops": 84,
+      "tfl_line_id": "343",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:41.475038+00:00",
+      "route_number": "344",
+      "route_stop_rows": 77,
+      "stops": 77,
+      "tfl_line_id": "344",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:45.580020+00:00",
+      "route_number": "345",
+      "route_stop_rows": 104,
+      "stops": 103,
+      "tfl_line_id": "345",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:48.724614+00:00",
+      "route_number": "346",
+      "route_stop_rows": 88,
+      "stops": 84,
+      "tfl_line_id": "346",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:51.930238+00:00",
+      "route_number": "349",
+      "route_stop_rows": 67,
+      "stops": 66,
+      "tfl_line_id": "349",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:47:57.868488+00:00",
+      "route_number": "35",
+      "route_stop_rows": 95,
+      "stops": 95,
+      "tfl_line_id": "35",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:01.787298+00:00",
+      "route_number": "350",
+      "route_stop_rows": 59,
+      "stops": 59,
+      "tfl_line_id": "350",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:05.191189+00:00",
+      "route_number": "352",
+      "route_stop_rows": 89,
+      "stops": 89,
+      "tfl_line_id": "352",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:08.508726+00:00",
+      "route_number": "353",
+      "route_stop_rows": 86,
+      "stops": 85,
+      "tfl_line_id": "353",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:11.871892+00:00",
+      "route_number": "354",
+      "route_stop_rows": 76,
+      "stops": 76,
+      "tfl_line_id": "354",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:15.272378+00:00",
+      "route_number": "355",
+      "route_stop_rows": 75,
+      "stops": 75,
+      "tfl_line_id": "355",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:16.200480+00:00",
+      "route_number": "356",
+      "route_stop_rows": 105,
+      "stops": 105,
+      "tfl_line_id": "356",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2,
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:19.369619+00:00",
+      "route_number": "357",
+      "route_stop_rows": 63,
+      "stops": 60,
+      "tfl_line_id": "357",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T20:48:23.798534+00:00",
+      "route_number": "358",
+      "route_stop_rows": 156,
+      "stops": 152,
+      "tfl_line_id": "358",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:27.661563+00:00",
+      "route_number": "359",
+      "route_stop_rows": 64,
+      "stops": 53,
+      "tfl_line_id": "359",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:31.662528+00:00",
+      "route_number": "36",
+      "route_stop_rows": 106,
+      "stops": 106,
+      "tfl_line_id": "36",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:34.756106+00:00",
+      "route_number": "360",
+      "route_stop_rows": 59,
+      "stops": 59,
+      "tfl_line_id": "360",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:37.701319+00:00",
+      "route_number": "362",
+      "route_stop_rows": 62,
+      "stops": 62,
+      "tfl_line_id": "362",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:41.011107+00:00",
+      "route_number": "363",
+      "route_stop_rows": 75,
+      "stops": 75,
+      "tfl_line_id": "363",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:44.169057+00:00",
+      "route_number": "364",
+      "route_stop_rows": 68,
+      "stops": 68,
+      "tfl_line_id": "364",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:47.393435+00:00",
+      "route_number": "365",
+      "route_stop_rows": 90,
+      "stops": 88,
+      "tfl_line_id": "365",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:51.056318+00:00",
+      "route_number": "366",
+      "route_stop_rows": 101,
+      "stops": 97,
+      "tfl_line_id": "366",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:54.598597+00:00",
+      "route_number": "367",
+      "route_stop_rows": 124,
+      "stops": 124,
+      "tfl_line_id": "367",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:48:57.527934+00:00",
+      "route_number": "368",
+      "route_stop_rows": 59,
+      "stops": 57,
+      "tfl_line_id": "368",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:01.678076+00:00",
+      "route_number": "37",
+      "route_stop_rows": 103,
+      "stops": 103,
+      "tfl_line_id": "37",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:05.247864+00:00",
+      "route_number": "370",
+      "route_stop_rows": 100,
+      "stops": 97,
+      "tfl_line_id": "370",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:08.676681+00:00",
+      "route_number": "371",
+      "route_stop_rows": 80,
+      "stops": 79,
+      "tfl_line_id": "371",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:12.282349+00:00",
+      "route_number": "372",
+      "route_stop_rows": 85,
+      "stops": 84,
+      "tfl_line_id": "372",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:15.280503+00:00",
+      "route_number": "375",
+      "route_stop_rows": 57,
+      "stops": 57,
+      "tfl_line_id": "375",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:18.558529+00:00",
+      "route_number": "376",
+      "route_stop_rows": 72,
+      "stops": 71,
+      "tfl_line_id": "376",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:21.802684+00:00",
+      "route_number": "377",
+      "route_stop_rows": 68,
+      "stops": 67,
+      "tfl_line_id": "377",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:24.897323+00:00",
+      "route_number": "378",
+      "route_stop_rows": 29,
+      "stops": 29,
+      "tfl_line_id": "378",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:28.552296+00:00",
+      "route_number": "379",
+      "route_stop_rows": 29,
+      "stops": 27,
+      "tfl_line_id": "379",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:31.900807+00:00",
+      "route_number": "38",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "38",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:35.016054+00:00",
+      "route_number": "380",
+      "route_stop_rows": 96,
+      "stops": 95,
+      "tfl_line_id": "380",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:38.654278+00:00",
+      "route_number": "381",
+      "route_stop_rows": 104,
+      "stops": 104,
+      "tfl_line_id": "381",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:41.865065+00:00",
+      "route_number": "382",
+      "route_stop_rows": 87,
+      "stops": 86,
+      "tfl_line_id": "382",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:45.388704+00:00",
+      "route_number": "383",
+      "route_stop_rows": 67,
+      "stops": 63,
+      "tfl_line_id": "383",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:48.767404+00:00",
+      "route_number": "384",
+      "route_stop_rows": 97,
+      "stops": 90,
+      "tfl_line_id": "384",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:51.903061+00:00",
+      "route_number": "385",
+      "route_stop_rows": 41,
+      "stops": 39,
+      "tfl_line_id": "385",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:55.553206+00:00",
+      "route_number": "386",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "386",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:49:59.212900+00:00",
+      "route_number": "388",
+      "route_stop_rows": 57,
+      "stops": 57,
+      "tfl_line_id": "388",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:03.442326+00:00",
+      "route_number": "389",
+      "route_stop_rows": 28,
+      "stops": 26,
+      "tfl_line_id": "389",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:06.598723+00:00",
+      "route_number": "39",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "39",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:10.196942+00:00",
+      "route_number": "390",
+      "route_stop_rows": 73,
+      "stops": 72,
+      "tfl_line_id": "390",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:13.926757+00:00",
+      "route_number": "393",
+      "route_stop_rows": 95,
+      "stops": 95,
+      "tfl_line_id": "393",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:17.217631+00:00",
+      "route_number": "394",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "394",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:20.392021+00:00",
+      "route_number": "395",
+      "route_stop_rows": 58,
+      "stops": 57,
+      "tfl_line_id": "395",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:23.412861+00:00",
+      "route_number": "396",
+      "route_stop_rows": 40,
+      "stops": 39,
+      "tfl_line_id": "396",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:26.553037+00:00",
+      "route_number": "397",
+      "route_stop_rows": 79,
+      "stops": 75,
+      "tfl_line_id": "397",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:29.720717+00:00",
+      "route_number": "398",
+      "route_stop_rows": 59,
+      "stops": 57,
+      "tfl_line_id": "398",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:32.694190+00:00",
+      "route_number": "399",
+      "route_stop_rows": 33,
+      "stops": 31,
+      "tfl_line_id": "399",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:36.975675+00:00",
+      "route_number": "4",
+      "route_stop_rows": 86,
+      "stops": 86,
+      "tfl_line_id": "4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:40.440764+00:00",
+      "route_number": "40",
+      "route_stop_rows": 70,
+      "stops": 70,
+      "tfl_line_id": "40",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T20:50:43.557612+00:00",
+      "route_number": "401",
+      "route_stop_rows": 73,
+      "stops": 71,
+      "tfl_line_id": "401",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:47.035704+00:00",
+      "route_number": "403",
+      "route_stop_rows": 54,
+      "stops": 53,
+      "tfl_line_id": "403",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:50.297141+00:00",
+      "route_number": "404",
+      "route_stop_rows": 90,
+      "stops": 77,
+      "tfl_line_id": "404",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:53.693362+00:00",
+      "route_number": "405",
+      "route_stop_rows": 88,
+      "stops": 87,
+      "tfl_line_id": "405",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:50:56.898911+00:00",
+      "route_number": "406",
+      "route_stop_rows": 70,
+      "stops": 69,
+      "tfl_line_id": "406",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:00.424778+00:00",
+      "route_number": "407",
+      "route_stop_rows": 120,
+      "stops": 118,
+      "tfl_line_id": "407",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:03.654070+00:00",
+      "route_number": "41",
+      "route_stop_rows": 54,
+      "stops": 54,
+      "tfl_line_id": "41",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:06.962754+00:00",
+      "route_number": "410",
+      "route_stop_rows": 97,
+      "stops": 96,
+      "tfl_line_id": "410",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:09.901569+00:00",
+      "route_number": "411",
+      "route_stop_rows": 35,
+      "stops": 34,
+      "tfl_line_id": "411",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:14.702577+00:00",
+      "route_number": "412",
+      "route_stop_rows": 67,
+      "stops": 66,
+      "tfl_line_id": "412",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:17.876488+00:00",
+      "route_number": "413",
+      "route_stop_rows": 54,
+      "stops": 54,
+      "tfl_line_id": "413",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:20.999113+00:00",
+      "route_number": "415",
+      "route_stop_rows": 56,
+      "stops": 56,
+      "tfl_line_id": "415",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:24.526902+00:00",
+      "route_number": "417",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "417",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:27.665858+00:00",
+      "route_number": "418",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "418",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:30.867732+00:00",
+      "route_number": "419",
+      "route_stop_rows": 68,
+      "stops": 68,
+      "tfl_line_id": "419",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:34.008818+00:00",
+      "route_number": "42",
+      "route_stop_rows": 80,
+      "stops": 79,
+      "tfl_line_id": "42",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:37.584206+00:00",
+      "route_number": "422",
+      "route_stop_rows": 106,
+      "stops": 105,
+      "tfl_line_id": "422",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:40.948449+00:00",
+      "route_number": "423",
+      "route_stop_rows": 64,
+      "stops": 64,
+      "tfl_line_id": "423",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:44.074114+00:00",
+      "route_number": "424",
+      "route_stop_rows": 55,
+      "stops": 53,
+      "tfl_line_id": "424",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:47.459881+00:00",
+      "route_number": "425",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "425",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:51.653051+00:00",
+      "route_number": "427",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "427",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:54.746474+00:00",
+      "route_number": "428",
+      "route_stop_rows": 56,
+      "stops": 56,
+      "tfl_line_id": "428",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:51:58.516665+00:00",
+      "route_number": "43",
+      "route_stop_rows": 104,
+      "stops": 102,
+      "tfl_line_id": "43",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:01.893006+00:00",
+      "route_number": "430",
+      "route_stop_rows": 73,
+      "stops": 72,
+      "tfl_line_id": "430",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:04.995711+00:00",
+      "route_number": "432",
+      "route_stop_rows": 61,
+      "stops": 61,
+      "tfl_line_id": "432",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:08.054450+00:00",
+      "route_number": "433",
+      "route_stop_rows": 66,
+      "stops": 66,
+      "tfl_line_id": "433",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:11.164240+00:00",
+      "route_number": "434",
+      "route_stop_rows": 71,
+      "stops": 69,
+      "tfl_line_id": "434",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:14.739966+00:00",
+      "route_number": "436",
+      "route_stop_rows": 80,
+      "stops": 80,
+      "tfl_line_id": "436",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:17.860571+00:00",
+      "route_number": "439",
+      "route_stop_rows": 63,
+      "stops": 62,
+      "tfl_line_id": "439",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:21.744290+00:00",
+      "route_number": "44",
+      "route_stop_rows": 83,
+      "stops": 83,
+      "tfl_line_id": "44",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:25.347270+00:00",
+      "route_number": "440",
+      "route_stop_rows": 91,
+      "stops": 90,
+      "tfl_line_id": "440",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:28.550588+00:00",
+      "route_number": "444",
+      "route_stop_rows": 73,
+      "stops": 72,
+      "tfl_line_id": "444",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:32.004548+00:00",
+      "route_number": "45",
+      "route_stop_rows": 103,
+      "stops": 103,
+      "tfl_line_id": "45",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:35.267332+00:00",
+      "route_number": "450",
+      "route_stop_rows": 95,
+      "stops": 95,
+      "tfl_line_id": "450",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:38.526343+00:00",
+      "route_number": "452",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "452",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:42.068834+00:00",
+      "route_number": "453",
+      "route_stop_rows": 76,
+      "stops": 75,
+      "tfl_line_id": "453",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:45.624664+00:00",
+      "route_number": "456",
+      "route_stop_rows": 72,
+      "stops": 71,
+      "tfl_line_id": "456",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:49.307318+00:00",
+      "route_number": "46",
+      "route_stop_rows": 96,
+      "stops": 95,
+      "tfl_line_id": "46",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:53.083102+00:00",
+      "route_number": "460",
+      "route_stop_rows": 70,
+      "stops": 70,
+      "tfl_line_id": "460",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:52:56.883396+00:00",
+      "route_number": "462",
+      "route_stop_rows": 64,
+      "stops": 63,
+      "tfl_line_id": "462",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:00.171525+00:00",
+      "route_number": "463",
+      "route_stop_rows": 127,
+      "stops": 123,
+      "tfl_line_id": "463",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:03.126392+00:00",
+      "route_number": "464",
+      "route_stop_rows": 41,
+      "stops": 40,
+      "tfl_line_id": "464",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:06.888959+00:00",
+      "route_number": "465",
+      "route_stop_rows": 121,
+      "stops": 121,
+      "tfl_line_id": "465",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T20:53:10.112615+00:00",
+      "route_number": "466",
+      "route_stop_rows": 104,
+      "stops": 101,
+      "tfl_line_id": "466",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:14.335602+00:00",
+      "route_number": "467",
+      "route_stop_rows": 69,
+      "stops": 68,
+      "tfl_line_id": "467",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:18.184639+00:00",
+      "route_number": "468",
+      "route_stop_rows": 123,
+      "stops": 122,
+      "tfl_line_id": "468",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:21.520628+00:00",
+      "route_number": "469",
+      "route_stop_rows": 99,
+      "stops": 99,
+      "tfl_line_id": "469",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:25.222701+00:00",
+      "route_number": "47",
+      "route_stop_rows": 107,
+      "stops": 107,
+      "tfl_line_id": "47",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:28.381366+00:00",
+      "route_number": "470",
+      "route_stop_rows": 53,
+      "stops": 52,
+      "tfl_line_id": "470",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:31.497354+00:00",
+      "route_number": "473",
+      "route_stop_rows": 58,
+      "stops": 57,
+      "tfl_line_id": "473",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:34.727297+00:00",
+      "route_number": "474",
+      "route_stop_rows": 102,
+      "stops": 100,
+      "tfl_line_id": "474",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:38.030524+00:00",
+      "route_number": "476",
+      "route_stop_rows": 82,
+      "stops": 82,
+      "tfl_line_id": "476",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4,
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:41.323707+00:00",
+      "route_number": "481",
+      "route_stop_rows": 90,
+      "stops": 83,
+      "tfl_line_id": "481",
+      "variants": 6
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:45.388413+00:00",
+      "route_number": "482",
+      "route_stop_rows": 63,
+      "stops": 62,
+      "tfl_line_id": "482",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:49.619722+00:00",
+      "route_number": "483",
+      "route_stop_rows": 91,
+      "stops": 91,
+      "tfl_line_id": "483",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:53:53.308755+00:00",
+      "route_number": "484",
+      "route_stop_rows": 79,
+      "stops": 79,
+      "tfl_line_id": "484",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 6
+      },
+      "retrieved_at": "2026-07-21T20:53:56.481543+00:00",
+      "route_number": "485",
+      "route_stop_rows": 52,
+      "stops": 44,
+      "tfl_line_id": "485",
+      "variants": 6
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:00.431616+00:00",
+      "route_number": "486",
+      "route_stop_rows": 76,
+      "stops": 76,
+      "tfl_line_id": "486",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:03.671118+00:00",
+      "route_number": "487",
+      "route_stop_rows": 80,
+      "stops": 80,
+      "tfl_line_id": "487",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:06.891417+00:00",
+      "route_number": "488",
+      "route_stop_rows": 70,
+      "stops": 70,
+      "tfl_line_id": "488",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:10.632511+00:00",
+      "route_number": "49",
+      "route_stop_rows": 70,
+      "stops": 70,
+      "tfl_line_id": "49",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:14.391175+00:00",
+      "route_number": "490",
+      "route_stop_rows": 87,
+      "stops": 85,
+      "tfl_line_id": "490",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:17.736664+00:00",
+      "route_number": "491",
+      "route_stop_rows": 70,
+      "stops": 61,
+      "tfl_line_id": "491",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:21.174727+00:00",
+      "route_number": "492",
+      "route_stop_rows": 118,
+      "stops": 118,
+      "tfl_line_id": "492",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:25.120280+00:00",
+      "route_number": "493",
+      "route_stop_rows": 119,
+      "stops": 118,
+      "tfl_line_id": "493",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:28.535743+00:00",
+      "route_number": "496",
+      "route_stop_rows": 82,
+      "stops": 82,
+      "tfl_line_id": "496",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:31.487850+00:00",
+      "route_number": "498",
+      "route_stop_rows": 52,
+      "stops": 51,
+      "tfl_line_id": "498",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:34.725853+00:00",
+      "route_number": "499",
+      "route_stop_rows": 95,
+      "stops": 93,
+      "tfl_line_id": "499",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:38.097315+00:00",
+      "route_number": "5",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "5",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:41.469441+00:00",
+      "route_number": "50",
+      "route_stop_rows": 95,
+      "stops": 95,
+      "tfl_line_id": "50",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:45.434765+00:00",
+      "route_number": "51",
+      "route_stop_rows": 113,
+      "stops": 113,
+      "tfl_line_id": "51",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:49.060549+00:00",
+      "route_number": "52",
+      "route_stop_rows": 73,
+      "stops": 72,
+      "tfl_line_id": "52",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:53.055621+00:00",
+      "route_number": "53",
+      "route_stop_rows": 103,
+      "stops": 103,
+      "tfl_line_id": "53",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:56.104808+00:00",
+      "route_number": "533",
+      "route_stop_rows": 43,
+      "stops": 42,
+      "tfl_line_id": "533",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:54:59.464260+00:00",
+      "route_number": "54",
+      "route_stop_rows": 103,
+      "stops": 103,
+      "tfl_line_id": "54",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:03.723814+00:00",
+      "route_number": "55",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "55",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:07.039145+00:00",
+      "route_number": "56",
+      "route_stop_rows": 88,
+      "stops": 87,
+      "tfl_line_id": "56",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:11.271016+00:00",
+      "route_number": "57",
+      "route_stop_rows": 121,
+      "stops": 121,
+      "tfl_line_id": "57",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:14.651646+00:00",
+      "route_number": "58",
+      "route_stop_rows": 96,
+      "stops": 96,
+      "tfl_line_id": "58",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:19.041527+00:00",
+      "route_number": "59",
+      "route_stop_rows": 70,
+      "stops": 69,
+      "tfl_line_id": "59",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:22.108870+00:00",
+      "route_number": "6",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "6",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:25.711237+00:00",
+      "route_number": "60",
+      "route_stop_rows": 122,
+      "stops": 121,
+      "tfl_line_id": "60",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:29.109516+00:00",
+      "route_number": "601",
+      "route_stop_rows": 88,
+      "stops": 87,
+      "tfl_line_id": "601",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:32.334918+00:00",
+      "route_number": "602",
+      "route_stop_rows": 84,
+      "stops": 84,
+      "tfl_line_id": "602",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:35.602209+00:00",
+      "route_number": "603",
+      "route_stop_rows": 60,
+      "stops": 59,
+      "tfl_line_id": "603",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:38.905611+00:00",
+      "route_number": "606",
+      "route_stop_rows": 78,
+      "stops": 76,
+      "tfl_line_id": "606",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:42.986617+00:00",
+      "route_number": "608",
+      "route_stop_rows": 46,
+      "stops": 45,
+      "tfl_line_id": "608",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:46.572734+00:00",
+      "route_number": "61",
+      "route_stop_rows": 83,
+      "stops": 82,
+      "tfl_line_id": "61",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:49.665003+00:00",
+      "route_number": "612",
+      "route_stop_rows": 66,
+      "stops": 65,
+      "tfl_line_id": "612",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:53.839231+00:00",
+      "route_number": "613",
+      "route_stop_rows": 79,
+      "stops": 79,
+      "tfl_line_id": "613",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:55:56.907027+00:00",
+      "route_number": "616",
+      "route_stop_rows": 62,
+      "stops": 62,
+      "tfl_line_id": "616",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:00.748299+00:00",
+      "route_number": "617",
+      "route_stop_rows": 47,
+      "stops": 47,
+      "tfl_line_id": "617",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:03.974344+00:00",
+      "route_number": "618",
+      "route_stop_rows": 47,
+      "stops": 46,
+      "tfl_line_id": "618",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:07.269675+00:00",
+      "route_number": "62",
+      "route_stop_rows": 91,
+      "stops": 89,
+      "tfl_line_id": "62",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:10.518367+00:00",
+      "route_number": "621",
+      "route_stop_rows": 53,
+      "stops": 52,
+      "tfl_line_id": "621",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:13.891157+00:00",
+      "route_number": "624",
+      "route_stop_rows": 57,
+      "stops": 56,
+      "tfl_line_id": "624",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:17.030731+00:00",
+      "route_number": "625",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "625",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:20.122383+00:00",
+      "route_number": "626",
+      "route_stop_rows": 79,
+      "stops": 77,
+      "tfl_line_id": "626",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:23.448705+00:00",
+      "route_number": "627",
+      "route_stop_rows": 59,
+      "stops": 59,
+      "tfl_line_id": "627",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T20:56:26.605066+00:00",
+      "route_number": "628",
+      "route_stop_rows": 48,
+      "stops": 48,
+      "tfl_line_id": "628",
+      "variants": 1
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:29.717602+00:00",
+      "route_number": "629",
+      "route_stop_rows": 75,
+      "stops": 75,
+      "tfl_line_id": "629",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 3,
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T20:56:32.926808+00:00",
+      "route_number": "63",
+      "route_stop_rows": 83,
+      "stops": 81,
+      "tfl_line_id": "63",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:36.177878+00:00",
+      "route_number": "631",
+      "route_stop_rows": 22,
+      "stops": 20,
+      "tfl_line_id": "631",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:39.465985+00:00",
+      "route_number": "632",
+      "route_stop_rows": 69,
+      "stops": 68,
+      "tfl_line_id": "632",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:42.788526+00:00",
+      "route_number": "633",
+      "route_stop_rows": 114,
+      "stops": 97,
+      "tfl_line_id": "633",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:45.859049+00:00",
+      "route_number": "634",
+      "route_stop_rows": 64,
+      "stops": 64,
+      "tfl_line_id": "634",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:49.034643+00:00",
+      "route_number": "635",
+      "route_stop_rows": 57,
+      "stops": 56,
+      "tfl_line_id": "635",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T20:56:53.336243+00:00",
+      "route_number": "638",
+      "route_stop_rows": 95,
+      "stops": 93,
+      "tfl_line_id": "638",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:56:57.167084+00:00",
+      "route_number": "639",
+      "route_stop_rows": 82,
+      "stops": 81,
+      "tfl_line_id": "639",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:00.606328+00:00",
+      "route_number": "64",
+      "route_stop_rows": 114,
+      "stops": 114,
+      "tfl_line_id": "64",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:04.175795+00:00",
+      "route_number": "640",
+      "route_stop_rows": 45,
+      "stops": 44,
+      "tfl_line_id": "640",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T20:57:08.920884+00:00",
+      "route_number": "642",
+      "route_stop_rows": 65,
+      "stops": 62,
+      "tfl_line_id": "642",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:12.280022+00:00",
+      "route_number": "643",
+      "route_stop_rows": 41,
+      "stops": 40,
+      "tfl_line_id": "643",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:15.603294+00:00",
+      "route_number": "645",
+      "route_stop_rows": 47,
+      "stops": 47,
+      "tfl_line_id": "645",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:18.806967+00:00",
+      "route_number": "646",
+      "route_stop_rows": 93,
+      "stops": 90,
+      "tfl_line_id": "646",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:21.815466+00:00",
+      "route_number": "649",
+      "route_stop_rows": 42,
+      "stops": 39,
+      "tfl_line_id": "649",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:25.003898+00:00",
+      "route_number": "65",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "65",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:28.005897+00:00",
+      "route_number": "650",
+      "route_stop_rows": 39,
+      "stops": 36,
+      "tfl_line_id": "650",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:31.221405+00:00",
+      "route_number": "651",
+      "route_stop_rows": 60,
+      "stops": 59,
+      "tfl_line_id": "651",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:34.465909+00:00",
+      "route_number": "652",
+      "route_stop_rows": 70,
+      "stops": 69,
+      "tfl_line_id": "652",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:37.510177+00:00",
+      "route_number": "653",
+      "route_stop_rows": 79,
+      "stops": 78,
+      "tfl_line_id": "653",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:40.539528+00:00",
+      "route_number": "655",
+      "route_stop_rows": 43,
+      "stops": 42,
+      "tfl_line_id": "655",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:43.770610+00:00",
+      "route_number": "656",
+      "route_stop_rows": 51,
+      "stops": 49,
+      "tfl_line_id": "656",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:46.737874+00:00",
+      "route_number": "657",
+      "route_stop_rows": 33,
+      "stops": 32,
+      "tfl_line_id": "657",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:49.960032+00:00",
+      "route_number": "658",
+      "route_stop_rows": 64,
+      "stops": 64,
+      "tfl_line_id": "658",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:53.208844+00:00",
+      "route_number": "66",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "66",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:56.524928+00:00",
+      "route_number": "660",
+      "route_stop_rows": 55,
+      "stops": 54,
+      "tfl_line_id": "660",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:57:59.809863+00:00",
+      "route_number": "661",
+      "route_stop_rows": 43,
+      "stops": 42,
+      "tfl_line_id": "661",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:03.169664+00:00",
+      "route_number": "662",
+      "route_stop_rows": 42,
+      "stops": 41,
+      "tfl_line_id": "662",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:06.183649+00:00",
+      "route_number": "663",
+      "route_stop_rows": 44,
+      "stops": 44,
+      "tfl_line_id": "663",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:10.375774+00:00",
+      "route_number": "664",
+      "route_stop_rows": 84,
+      "stops": 82,
+      "tfl_line_id": "664",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:13.560232+00:00",
+      "route_number": "665",
+      "route_stop_rows": 48,
+      "stops": 47,
+      "tfl_line_id": "665",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:16.691892+00:00",
+      "route_number": "667",
+      "route_stop_rows": 55,
+      "stops": 55,
+      "tfl_line_id": "667",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:20.076465+00:00",
+      "route_number": "669",
+      "route_stop_rows": 106,
+      "stops": 106,
+      "tfl_line_id": "669",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:23.604575+00:00",
+      "route_number": "67",
+      "route_stop_rows": 60,
+      "stops": 60,
+      "tfl_line_id": "67",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:27.293850+00:00",
+      "route_number": "670",
+      "route_stop_rows": 61,
+      "stops": 60,
+      "tfl_line_id": "670",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:30.619125+00:00",
+      "route_number": "671",
+      "route_stop_rows": 73,
+      "stops": 73,
+      "tfl_line_id": "671",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:33.846325+00:00",
+      "route_number": "672",
+      "route_stop_rows": 19,
+      "stops": 19,
+      "tfl_line_id": "672",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:37.783563+00:00",
+      "route_number": "674",
+      "route_stop_rows": 62,
+      "stops": 61,
+      "tfl_line_id": "674",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:40.917280+00:00",
+      "route_number": "675",
+      "route_stop_rows": 70,
+      "stops": 70,
+      "tfl_line_id": "675",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:44.264399+00:00",
+      "route_number": "677",
+      "route_stop_rows": 73,
+      "stops": 70,
+      "tfl_line_id": "677",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:47.579640+00:00",
+      "route_number": "678",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "678",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:52.021035+00:00",
+      "route_number": "679",
+      "route_stop_rows": 73,
+      "stops": 73,
+      "tfl_line_id": "679",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:55.516799+00:00",
+      "route_number": "68",
+      "route_stop_rows": 85,
+      "stops": 85,
+      "tfl_line_id": "68",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:58:58.675576+00:00",
+      "route_number": "681",
+      "route_stop_rows": 70,
+      "stops": 69,
+      "tfl_line_id": "681",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:01.877483+00:00",
+      "route_number": "683",
+      "route_stop_rows": 79,
+      "stops": 78,
+      "tfl_line_id": "683",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:04.915199+00:00",
+      "route_number": "684",
+      "route_stop_rows": 65,
+      "stops": 64,
+      "tfl_line_id": "684",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T20:59:08.246172+00:00",
+      "route_number": "685",
+      "route_stop_rows": 11,
+      "stops": 11,
+      "tfl_line_id": "685",
+      "variants": 1
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:11.410497+00:00",
+      "route_number": "686",
+      "route_stop_rows": 42,
+      "stops": 41,
+      "tfl_line_id": "686",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:14.879228+00:00",
+      "route_number": "688",
+      "route_stop_rows": 105,
+      "stops": 104,
+      "tfl_line_id": "688",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:18.233889+00:00",
+      "route_number": "689",
+      "route_stop_rows": 48,
+      "stops": 48,
+      "tfl_line_id": "689",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:21.614217+00:00",
+      "route_number": "69",
+      "route_stop_rows": 74,
+      "stops": 74,
+      "tfl_line_id": "69",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:24.791194+00:00",
+      "route_number": "690",
+      "route_stop_rows": 73,
+      "stops": 72,
+      "tfl_line_id": "690",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:27.782948+00:00",
+      "route_number": "695",
+      "route_stop_rows": 45,
+      "stops": 44,
+      "tfl_line_id": "695",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:31.145840+00:00",
+      "route_number": "696",
+      "route_stop_rows": 112,
+      "stops": 110,
+      "tfl_line_id": "696",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:34.289988+00:00",
+      "route_number": "697",
+      "route_stop_rows": 61,
+      "stops": 61,
+      "tfl_line_id": "697",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:37.429991+00:00",
+      "route_number": "698",
+      "route_stop_rows": 71,
+      "stops": 70,
+      "tfl_line_id": "698",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:40.663493+00:00",
+      "route_number": "699",
+      "route_stop_rows": 63,
+      "stops": 62,
+      "tfl_line_id": "699",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:44.246492+00:00",
+      "route_number": "7",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "7",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:47.581709+00:00",
+      "route_number": "70",
+      "route_stop_rows": 102,
+      "stops": 100,
+      "tfl_line_id": "70",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:50.692581+00:00",
+      "route_number": "71",
+      "route_stop_rows": 69,
+      "stops": 68,
+      "tfl_line_id": "71",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:54.235876+00:00",
+      "route_number": "72",
+      "route_stop_rows": 47,
+      "stops": 46,
+      "tfl_line_id": "72",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T20:59:58.388458+00:00",
+      "route_number": "73",
+      "route_stop_rows": 65,
+      "stops": 65,
+      "tfl_line_id": "73",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:02.475609+00:00",
+      "route_number": "74",
+      "route_stop_rows": 74,
+      "stops": 74,
+      "tfl_line_id": "74",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:10.799741+00:00",
+      "route_number": "75",
+      "route_stop_rows": 94,
+      "stops": 94,
+      "tfl_line_id": "75",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:16.257964+00:00",
+      "route_number": "76",
+      "route_stop_rows": 103,
+      "stops": 103,
+      "tfl_line_id": "76",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:19.650199+00:00",
+      "route_number": "77",
+      "route_stop_rows": 92,
+      "stops": 92,
+      "tfl_line_id": "77",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:23.613580+00:00",
+      "route_number": "78",
+      "route_stop_rows": 67,
+      "stops": 66,
+      "tfl_line_id": "78",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:26.880992+00:00",
+      "route_number": "79",
+      "route_stop_rows": 80,
+      "stops": 80,
+      "tfl_line_id": "79",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:30.430335+00:00",
+      "route_number": "8",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "8",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:34.029577+00:00",
+      "route_number": "80",
+      "route_stop_rows": 85,
+      "stops": 84,
+      "tfl_line_id": "80",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:37.593217+00:00",
+      "route_number": "81",
+      "route_stop_rows": 91,
+      "stops": 91,
+      "tfl_line_id": "81",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:40.876043+00:00",
+      "route_number": "83",
+      "route_stop_rows": 80,
+      "stops": 79,
+      "tfl_line_id": "83",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:44.355792+00:00",
+      "route_number": "85",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "85",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:47.892497+00:00",
+      "route_number": "86",
+      "route_stop_rows": 95,
+      "stops": 95,
+      "tfl_line_id": "86",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:00:51.218514+00:00",
+      "route_number": "87",
+      "route_stop_rows": 65,
+      "stops": 63,
+      "tfl_line_id": "87",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:55.371169+00:00",
+      "route_number": "88",
+      "route_stop_rows": 98,
+      "stops": 98,
+      "tfl_line_id": "88",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:00:58.795121+00:00",
+      "route_number": "89",
+      "route_stop_rows": 108,
+      "stops": 108,
+      "tfl_line_id": "89",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:02.886313+00:00",
+      "route_number": "9",
+      "route_stop_rows": 54,
+      "stops": 54,
+      "tfl_line_id": "9",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:07.333254+00:00",
+      "route_number": "90",
+      "route_stop_rows": 94,
+      "stops": 93,
+      "tfl_line_id": "90",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:10.758551+00:00",
+      "route_number": "91",
+      "route_stop_rows": 71,
+      "stops": 71,
+      "tfl_line_id": "91",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:14.190000+00:00",
+      "route_number": "92",
+      "route_stop_rows": 86,
+      "stops": 84,
+      "tfl_line_id": "92",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:17.553401+00:00",
+      "route_number": "93",
+      "route_stop_rows": 84,
+      "stops": 84,
+      "tfl_line_id": "93",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:21.135384+00:00",
+      "route_number": "94",
+      "route_stop_rows": 67,
+      "stops": 66,
+      "tfl_line_id": "94",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:24.216407+00:00",
+      "route_number": "95",
+      "route_stop_rows": 83,
+      "stops": 83,
+      "tfl_line_id": "95",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:28.490660+00:00",
+      "route_number": "96",
+      "route_stop_rows": 95,
+      "stops": 94,
+      "tfl_line_id": "96",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:31.667847+00:00",
+      "route_number": "969",
+      "route_stop_rows": 95,
+      "stops": 83,
+      "tfl_line_id": "969",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:35.405067+00:00",
+      "route_number": "97",
+      "route_stop_rows": 86,
+      "stops": 86,
+      "tfl_line_id": "97",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:38.496260+00:00",
+      "route_number": "98",
+      "route_stop_rows": 71,
+      "stops": 70,
+      "tfl_line_id": "98",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:41.825065+00:00",
+      "route_number": "99",
+      "route_stop_rows": 107,
+      "stops": 106,
+      "tfl_line_id": "99",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:45.161392+00:00",
+      "route_number": "A10",
+      "route_stop_rows": 40,
+      "stops": 40,
+      "tfl_line_id": "a10",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 5
+      },
+      "retrieved_at": "2026-07-21T21:01:48.352248+00:00",
+      "route_number": "B11",
+      "route_stop_rows": 79,
+      "stops": 67,
+      "tfl_line_id": "b11",
+      "variants": 5
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 6
+      },
+      "retrieved_at": "2026-07-21T21:01:52.460019+00:00",
+      "route_number": "B12",
+      "route_stop_rows": 112,
+      "stops": 104,
+      "tfl_line_id": "b12",
+      "variants": 6
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:01:58.389420+00:00",
+      "route_number": "B13",
+      "route_stop_rows": 51,
+      "stops": 49,
+      "tfl_line_id": "b13",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:02:01.737881+00:00",
+      "route_number": "B14",
+      "route_stop_rows": 103,
+      "stops": 94,
+      "tfl_line_id": "b14",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:05.665588+00:00",
+      "route_number": "B15",
+      "route_stop_rows": 79,
+      "stops": 78,
+      "tfl_line_id": "b15",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:09.319311+00:00",
+      "route_number": "B16",
+      "route_stop_rows": 90,
+      "stops": 89,
+      "tfl_line_id": "b16",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:12.694994+00:00",
+      "route_number": "BL1",
+      "route_stop_rows": 17,
+      "stops": 17,
+      "tfl_line_id": "bl1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:19.677364+00:00",
+      "route_number": "C1",
+      "route_stop_rows": 64,
+      "stops": 64,
+      "tfl_line_id": "c1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:23.381381+00:00",
+      "route_number": "C10",
+      "route_stop_rows": 96,
+      "stops": 96,
+      "tfl_line_id": "c10",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:26.725874+00:00",
+      "route_number": "C11",
+      "route_stop_rows": 104,
+      "stops": 104,
+      "tfl_line_id": "c11",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:29.825286+00:00",
+      "route_number": "C3",
+      "route_stop_rows": 49,
+      "stops": 49,
+      "tfl_line_id": "c3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:33.005433+00:00",
+      "route_number": "D3",
+      "route_stop_rows": 71,
+      "stops": 69,
+      "tfl_line_id": "d3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:36.284524+00:00",
+      "route_number": "D6",
+      "route_stop_rows": 61,
+      "stops": 61,
+      "tfl_line_id": "d6",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:39.562831+00:00",
+      "route_number": "D7",
+      "route_stop_rows": 67,
+      "stops": 67,
+      "tfl_line_id": "d7",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:42.757650+00:00",
+      "route_number": "D8",
+      "route_stop_rows": 54,
+      "stops": 54,
+      "tfl_line_id": "d8",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:46.092623+00:00",
+      "route_number": "E1",
+      "route_stop_rows": 28,
+      "stops": 28,
+      "tfl_line_id": "e1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:49.307376+00:00",
+      "route_number": "E10",
+      "route_stop_rows": 69,
+      "stops": 68,
+      "tfl_line_id": "e10",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:52.871122+00:00",
+      "route_number": "E11",
+      "route_stop_rows": 56,
+      "stops": 55,
+      "tfl_line_id": "e11",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:56.149707+00:00",
+      "route_number": "E2",
+      "route_stop_rows": 62,
+      "stops": 62,
+      "tfl_line_id": "e2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:02:59.605132+00:00",
+      "route_number": "E3",
+      "route_stop_rows": 89,
+      "stops": 88,
+      "tfl_line_id": "e3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:03:03.056960+00:00",
+      "route_number": "E5",
+      "route_stop_rows": 138,
+      "stops": 67,
+      "tfl_line_id": "e5",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:06.512952+00:00",
+      "route_number": "E6",
+      "route_stop_rows": 75,
+      "stops": 71,
+      "tfl_line_id": "e6",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 8
+      },
+      "retrieved_at": "2026-07-21T21:03:09.704232+00:00",
+      "route_number": "E7",
+      "route_stop_rows": 156,
+      "stops": 76,
+      "tfl_line_id": "e7",
+      "variants": 8
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:14.454007+00:00",
+      "route_number": "E8",
+      "route_stop_rows": 80,
+      "stops": 80,
+      "tfl_line_id": "e8",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:17.654407+00:00",
+      "route_number": "E9",
+      "route_stop_rows": 56,
+      "stops": 55,
+      "tfl_line_id": "e9",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:20.746159+00:00",
+      "route_number": "EL1",
+      "route_stop_rows": 57,
+      "stops": 56,
+      "tfl_line_id": "el1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:24.901899+00:00",
+      "route_number": "EL2",
+      "route_stop_rows": 68,
+      "stops": 67,
+      "tfl_line_id": "el2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2,
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:27.981495+00:00",
+      "route_number": "EL3",
+      "route_stop_rows": 76,
+      "stops": 72,
+      "tfl_line_id": "el3",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:31.586869+00:00",
+      "route_number": "G1",
+      "route_stop_rows": 107,
+      "stops": 98,
+      "tfl_line_id": "g1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T21:03:34.703420+00:00",
+      "route_number": "H10",
+      "route_stop_rows": 43,
+      "stops": 42,
+      "tfl_line_id": "h10",
+      "variants": 1
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:37.994330+00:00",
+      "route_number": "H11",
+      "route_stop_rows": 68,
+      "stops": 68,
+      "tfl_line_id": "h11",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:41.077276+00:00",
+      "route_number": "H12",
+      "route_stop_rows": 88,
+      "stops": 88,
+      "tfl_line_id": "h12",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 6
+      },
+      "retrieved_at": "2026-07-21T21:03:44.271139+00:00",
+      "route_number": "H13",
+      "route_stop_rows": 228,
+      "stops": 75,
+      "tfl_line_id": "h13",
+      "variants": 6
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:48.135126+00:00",
+      "route_number": "H14",
+      "route_stop_rows": 36,
+      "stops": 36,
+      "tfl_line_id": "h14",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:03:51.189898+00:00",
+      "route_number": "H17",
+      "route_stop_rows": 47,
+      "stops": 46,
+      "tfl_line_id": "h17",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T21:03:54.301157+00:00",
+      "route_number": "H18",
+      "route_stop_rows": 40,
+      "stops": 40,
+      "tfl_line_id": "h18",
+      "variants": 1
+    },
+    {
+      "geometry_sources": {
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T21:03:57.353066+00:00",
+      "route_number": "H19",
+      "route_stop_rows": 41,
+      "stops": 41,
+      "tfl_line_id": "h19",
+      "variants": 1
+    },
+    {
+      "geometry_sources": {
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T21:04:00.556622+00:00",
+      "route_number": "H2",
+      "route_stop_rows": 39,
+      "stops": 38,
+      "tfl_line_id": "h2",
+      "variants": 1
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:04.012604+00:00",
+      "route_number": "H20",
+      "route_stop_rows": 45,
+      "stops": 44,
+      "tfl_line_id": "h20",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:07.318454+00:00",
+      "route_number": "H22",
+      "route_stop_rows": 78,
+      "stops": 78,
+      "tfl_line_id": "h22",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:10.451800+00:00",
+      "route_number": "H25",
+      "route_stop_rows": 76,
+      "stops": 76,
+      "tfl_line_id": "h25",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:13.427966+00:00",
+      "route_number": "H26",
+      "route_stop_rows": 44,
+      "stops": 42,
+      "tfl_line_id": "h26",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:16.833756+00:00",
+      "route_number": "H28",
+      "route_stop_rows": 120,
+      "stops": 118,
+      "tfl_line_id": "h28",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:20.116872+00:00",
+      "route_number": "H3",
+      "route_stop_rows": 80,
+      "stops": 77,
+      "tfl_line_id": "h3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:23.179484+00:00",
+      "route_number": "H32",
+      "route_stop_rows": 51,
+      "stops": 51,
+      "tfl_line_id": "h32",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:26.332872+00:00",
+      "route_number": "H37",
+      "route_stop_rows": 49,
+      "stops": 49,
+      "tfl_line_id": "h37",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T21:04:29.498603+00:00",
+      "route_number": "H9",
+      "route_stop_rows": 47,
+      "stops": 46,
+      "tfl_line_id": "h9",
+      "variants": 1
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:32.472115+00:00",
+      "route_number": "H91",
+      "route_stop_rows": 72,
+      "stops": 71,
+      "tfl_line_id": "h91",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:35.733438+00:00",
+      "route_number": "H98",
+      "route_stop_rows": 84,
+      "stops": 83,
+      "tfl_line_id": "h98",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:04:39.027583+00:00",
+      "route_number": "K1",
+      "route_stop_rows": 80,
+      "stops": 77,
+      "tfl_line_id": "k1",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:42.885702+00:00",
+      "route_number": "K2",
+      "route_stop_rows": 75,
+      "stops": 73,
+      "tfl_line_id": "k2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2,
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:46.229066+00:00",
+      "route_number": "K3",
+      "route_stop_rows": 112,
+      "stops": 97,
+      "tfl_line_id": "k3",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:49.770457+00:00",
+      "route_number": "K4",
+      "route_stop_rows": 69,
+      "stops": 68,
+      "tfl_line_id": "k4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:53.580676+00:00",
+      "route_number": "K5",
+      "route_stop_rows": 94,
+      "stops": 92,
+      "tfl_line_id": "k5",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:04:57.443613+00:00",
+      "route_number": "N1",
+      "route_stop_rows": 175,
+      "stops": 174,
+      "tfl_line_id": "n1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:01.456075+00:00",
+      "route_number": "N109",
+      "route_stop_rows": 119,
+      "stops": 119,
+      "tfl_line_id": "n109",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:05.617704+00:00",
+      "route_number": "N11",
+      "route_stop_rows": 138,
+      "stops": 138,
+      "tfl_line_id": "n11",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:10.161548+00:00",
+      "route_number": "N113",
+      "route_stop_rows": 118,
+      "stops": 118,
+      "tfl_line_id": "n113",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:15.847136+00:00",
+      "route_number": "N118",
+      "route_stop_rows": 153,
+      "stops": 153,
+      "tfl_line_id": "n118",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:19.583000+00:00",
+      "route_number": "N133",
+      "route_stop_rows": 129,
+      "stops": 129,
+      "tfl_line_id": "n133",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:24.241097+00:00",
+      "route_number": "N136",
+      "route_stop_rows": 185,
+      "stops": 184,
+      "tfl_line_id": "n136",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:29.131675+00:00",
+      "route_number": "N137",
+      "route_stop_rows": 115,
+      "stops": 114,
+      "tfl_line_id": "n137",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:33.483582+00:00",
+      "route_number": "N140",
+      "route_stop_rows": 111,
+      "stops": 111,
+      "tfl_line_id": "n140",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:38.235391+00:00",
+      "route_number": "N15",
+      "route_stop_rows": 183,
+      "stops": 183,
+      "tfl_line_id": "n15",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:42.293114+00:00",
+      "route_number": "N155",
+      "route_stop_rows": 109,
+      "stops": 109,
+      "tfl_line_id": "n155",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:45.889743+00:00",
+      "route_number": "N171",
+      "route_stop_rows": 122,
+      "stops": 121,
+      "tfl_line_id": "n171",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:50.408274+00:00",
+      "route_number": "N18",
+      "route_stop_rows": 140,
+      "stops": 140,
+      "tfl_line_id": "n18",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:05:54.388942+00:00",
+      "route_number": "N19",
+      "route_stop_rows": 107,
+      "stops": 107,
+      "tfl_line_id": "n19",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:01.524598+00:00",
+      "route_number": "N199",
+      "route_stop_rows": 223,
+      "stops": 222,
+      "tfl_line_id": "n199",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:05.478442+00:00",
+      "route_number": "N2",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "n2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:09.445107+00:00",
+      "route_number": "N20",
+      "route_stop_rows": 149,
+      "stops": 149,
+      "tfl_line_id": "n20",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:13.350011+00:00",
+      "route_number": "N205",
+      "route_stop_rows": 112,
+      "stops": 111,
+      "tfl_line_id": "n205",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:18.102543+00:00",
+      "route_number": "N207",
+      "route_stop_rows": 181,
+      "stops": 181,
+      "tfl_line_id": "n207",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:22.658508+00:00",
+      "route_number": "N21",
+      "route_stop_rows": 171,
+      "stops": 171,
+      "tfl_line_id": "n21",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:26.616412+00:00",
+      "route_number": "N22",
+      "route_stop_rows": 129,
+      "stops": 129,
+      "tfl_line_id": "n22",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:30.233631+00:00",
+      "route_number": "N242",
+      "route_stop_rows": 89,
+      "stops": 89,
+      "tfl_line_id": "n242",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:37.658981+00:00",
+      "route_number": "N25",
+      "route_stop_rows": 118,
+      "stops": 118,
+      "tfl_line_id": "n25",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:41.031215+00:00",
+      "route_number": "N250",
+      "route_stop_rows": 91,
+      "stops": 91,
+      "tfl_line_id": "n250",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:45.450641+00:00",
+      "route_number": "N253",
+      "route_stop_rows": 131,
+      "stops": 131,
+      "tfl_line_id": "n253",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 1,
+        "tfl": 1
+      },
+      "retrieved_at": "2026-07-21T21:06:50.619152+00:00",
+      "route_number": "N26",
+      "route_stop_rows": 169,
+      "stops": 169,
+      "tfl_line_id": "n26",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:06:54.638861+00:00",
+      "route_number": "N263",
+      "route_stop_rows": 95,
+      "stops": 95,
+      "tfl_line_id": "n263",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:00.203333+00:00",
+      "route_number": "N266",
+      "route_stop_rows": 118,
+      "stops": 118,
+      "tfl_line_id": "n266",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:07.733452+00:00",
+      "route_number": "N27",
+      "route_stop_rows": 75,
+      "stops": 75,
+      "tfl_line_id": "n27",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:11.299856+00:00",
+      "route_number": "N277",
+      "route_stop_rows": 116,
+      "stops": 115,
+      "tfl_line_id": "n277",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:15.724640+00:00",
+      "route_number": "N279",
+      "route_stop_rows": 156,
+      "stops": 156,
+      "tfl_line_id": "n279",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:20.142880+00:00",
+      "route_number": "N28",
+      "route_stop_rows": 117,
+      "stops": 117,
+      "tfl_line_id": "n28",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:24.048188+00:00",
+      "route_number": "N29",
+      "route_stop_rows": 140,
+      "stops": 140,
+      "tfl_line_id": "n29",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:28.368318+00:00",
+      "route_number": "N3",
+      "route_stop_rows": 172,
+      "stops": 172,
+      "tfl_line_id": "n3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:07:32.244510+00:00",
+      "route_number": "N31",
+      "route_stop_rows": 237,
+      "stops": 119,
+      "tfl_line_id": "n31",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:36.379235+00:00",
+      "route_number": "N32",
+      "route_stop_rows": 113,
+      "stops": 113,
+      "tfl_line_id": "n32",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:40.474399+00:00",
+      "route_number": "N33",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "n33",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:44.322048+00:00",
+      "route_number": "N343",
+      "route_stop_rows": 101,
+      "stops": 101,
+      "tfl_line_id": "n343",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:48.015083+00:00",
+      "route_number": "N38",
+      "route_stop_rows": 116,
+      "stops": 115,
+      "tfl_line_id": "n38",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:51.439362+00:00",
+      "route_number": "N381",
+      "route_stop_rows": 111,
+      "stops": 111,
+      "tfl_line_id": "n381",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:07:55.256904+00:00",
+      "route_number": "N41",
+      "route_stop_rows": 114,
+      "stops": 114,
+      "tfl_line_id": "n41",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:01.284254+00:00",
+      "route_number": "N44",
+      "route_stop_rows": 156,
+      "stops": 155,
+      "tfl_line_id": "n44",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:04.794850+00:00",
+      "route_number": "N472",
+      "route_stop_rows": 76,
+      "stops": 75,
+      "tfl_line_id": "n472",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:08.582674+00:00",
+      "route_number": "N5",
+      "route_stop_rows": 132,
+      "stops": 131,
+      "tfl_line_id": "n5",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:12.336246+00:00",
+      "route_number": "N53",
+      "route_stop_rows": 111,
+      "stops": 111,
+      "tfl_line_id": "n53",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:16.294668+00:00",
+      "route_number": "N55",
+      "route_stop_rows": 152,
+      "stops": 152,
+      "tfl_line_id": "n55",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:20.116043+00:00",
+      "route_number": "N550",
+      "route_stop_rows": 118,
+      "stops": 117,
+      "tfl_line_id": "n550",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:25.787033+00:00",
+      "route_number": "N551",
+      "route_stop_rows": 126,
+      "stops": 125,
+      "tfl_line_id": "n551",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:29.887515+00:00",
+      "route_number": "N63",
+      "route_stop_rows": 108,
+      "stops": 108,
+      "tfl_line_id": "n63",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:33.684248+00:00",
+      "route_number": "N65",
+      "route_stop_rows": 152,
+      "stops": 150,
+      "tfl_line_id": "n65",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:39.209172+00:00",
+      "route_number": "N68",
+      "route_stop_rows": 193,
+      "stops": 192,
+      "tfl_line_id": "n68",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:42.936985+00:00",
+      "route_number": "N7",
+      "route_stop_rows": 150,
+      "stops": 150,
+      "tfl_line_id": "n7",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:46.943382+00:00",
+      "route_number": "N72",
+      "route_stop_rows": 94,
+      "stops": 93,
+      "tfl_line_id": "n72",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:50.766015+00:00",
+      "route_number": "N73",
+      "route_stop_rows": 116,
+      "stops": 116,
+      "tfl_line_id": "n73",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 4
+      },
+      "retrieved_at": "2026-07-21T21:08:54.291591+00:00",
+      "route_number": "N74",
+      "route_stop_rows": 206,
+      "stops": 103,
+      "tfl_line_id": "n74",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:08:58.574913+00:00",
+      "route_number": "N8",
+      "route_stop_rows": 162,
+      "stops": 162,
+      "tfl_line_id": "n8",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:02.627240+00:00",
+      "route_number": "N83",
+      "route_stop_rows": 119,
+      "stops": 118,
+      "tfl_line_id": "n83",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:08.719684+00:00",
+      "route_number": "N86",
+      "route_stop_rows": 144,
+      "stops": 140,
+      "tfl_line_id": "n86",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:13.545707+00:00",
+      "route_number": "N87",
+      "route_stop_rows": 155,
+      "stops": 155,
+      "tfl_line_id": "n87",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:18.936614+00:00",
+      "route_number": "N89",
+      "route_stop_rows": 211,
+      "stops": 208,
+      "tfl_line_id": "n89",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:23.304346+00:00",
+      "route_number": "N9",
+      "route_stop_rows": 166,
+      "stops": 166,
+      "tfl_line_id": "n9",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:27.945046+00:00",
+      "route_number": "N91",
+      "route_stop_rows": 144,
+      "stops": 143,
+      "tfl_line_id": "n91",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:09:33.102188+00:00",
+      "route_number": "N97",
+      "route_stop_rows": 126,
+      "stops": 63,
+      "tfl_line_id": "n97",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:37.117881+00:00",
+      "route_number": "N98",
+      "route_stop_rows": 130,
+      "stops": 129,
+      "tfl_line_id": "n98",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:40.364159+00:00",
+      "route_number": "P12",
+      "route_stop_rows": 95,
+      "stops": 94,
+      "tfl_line_id": "p12",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:43.903101+00:00",
+      "route_number": "P13",
+      "route_stop_rows": 99,
+      "stops": 98,
+      "tfl_line_id": "p13",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:47.006943+00:00",
+      "route_number": "P4",
+      "route_stop_rows": 79,
+      "stops": 79,
+      "tfl_line_id": "p4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:51.454017+00:00",
+      "route_number": "P5",
+      "route_stop_rows": 78,
+      "stops": 77,
+      "tfl_line_id": "p5",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:09:55.613209+00:00",
+      "route_number": "R1",
+      "route_stop_rows": 86,
+      "stops": 82,
+      "tfl_line_id": "r1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:10:01.700701+00:00",
+      "route_number": "R10",
+      "route_stop_rows": 69,
+      "stops": 65,
+      "tfl_line_id": "r10",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:05.400886+00:00",
+      "route_number": "R11",
+      "route_stop_rows": 74,
+      "stops": 72,
+      "tfl_line_id": "r11",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:09.291785+00:00",
+      "route_number": "R2",
+      "route_stop_rows": 71,
+      "stops": 69,
+      "tfl_line_id": "r2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:13.589023+00:00",
+      "route_number": "R3",
+      "route_stop_rows": 103,
+      "stops": 92,
+      "tfl_line_id": "r3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:16.948480+00:00",
+      "route_number": "R4",
+      "route_stop_rows": 101,
+      "stops": 98,
+      "tfl_line_id": "r4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:10:20.398936+00:00",
+      "route_number": "R5",
+      "route_stop_rows": 56,
+      "stops": 51,
+      "tfl_line_id": "r5",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:25.104009+00:00",
+      "route_number": "R68",
+      "route_stop_rows": 92,
+      "stops": 90,
+      "tfl_line_id": "r68",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:28.774150+00:00",
+      "route_number": "R7",
+      "route_stop_rows": 90,
+      "stops": 83,
+      "tfl_line_id": "r7",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:32.398640+00:00",
+      "route_number": "R70",
+      "route_stop_rows": 78,
+      "stops": 77,
+      "tfl_line_id": "r70",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:10:37.853051+00:00",
+      "route_number": "R8",
+      "route_stop_rows": 75,
+      "stops": 72,
+      "tfl_line_id": "r8",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 6
+      },
+      "retrieved_at": "2026-07-21T21:10:42.058541+00:00",
+      "route_number": "R9",
+      "route_stop_rows": 32,
+      "stops": 25,
+      "tfl_line_id": "r9",
+      "variants": 6
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:46.307467+00:00",
+      "route_number": "S1",
+      "route_stop_rows": 88,
+      "stops": 87,
+      "tfl_line_id": "s1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:49.514952+00:00",
+      "route_number": "S2",
+      "route_stop_rows": 73,
+      "stops": 72,
+      "tfl_line_id": "s2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:54.600523+00:00",
+      "route_number": "S3",
+      "route_stop_rows": 98,
+      "stops": 93,
+      "tfl_line_id": "s3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:10:59.637569+00:00",
+      "route_number": "S4",
+      "route_stop_rows": 91,
+      "stops": 86,
+      "tfl_line_id": "s4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:02.664960+00:00",
+      "route_number": "SCS",
+      "route_stop_rows": 4,
+      "stops": 2,
+      "tfl_line_id": "scs",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:06.067930+00:00",
+      "route_number": "SL1",
+      "route_stop_rows": 26,
+      "stops": 26,
+      "tfl_line_id": "sl1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:09.173228+00:00",
+      "route_number": "SL10",
+      "route_stop_rows": 25,
+      "stops": 25,
+      "tfl_line_id": "sl10",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:12.248361+00:00",
+      "route_number": "SL11",
+      "route_stop_rows": 30,
+      "stops": 29,
+      "tfl_line_id": "sl11",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:15.052109+00:00",
+      "route_number": "SL2",
+      "route_stop_rows": 30,
+      "stops": 30,
+      "tfl_line_id": "sl2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:18.800915+00:00",
+      "route_number": "SL3",
+      "route_stop_rows": 30,
+      "stops": 29,
+      "tfl_line_id": "sl3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:21.794218+00:00",
+      "route_number": "SL4",
+      "route_stop_rows": 53,
+      "stops": 52,
+      "tfl_line_id": "sl4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:26.787084+00:00",
+      "route_number": "SL5",
+      "route_stop_rows": 22,
+      "stops": 22,
+      "tfl_line_id": "sl5",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:30.039874+00:00",
+      "route_number": "SL6",
+      "route_stop_rows": 69,
+      "stops": 69,
+      "tfl_line_id": "sl6",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:33.072940+00:00",
+      "route_number": "SL7",
+      "route_stop_rows": 28,
+      "stops": 28,
+      "tfl_line_id": "sl7",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:36.618280+00:00",
+      "route_number": "SL8",
+      "route_stop_rows": 46,
+      "stops": 46,
+      "tfl_line_id": "sl8",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:40.527061+00:00",
+      "route_number": "SL9",
+      "route_stop_rows": 26,
+      "stops": 26,
+      "tfl_line_id": "sl9",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:43.730143+00:00",
+      "route_number": "U1",
+      "route_stop_rows": 68,
+      "stops": 68,
+      "tfl_line_id": "u1",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:48.200584+00:00",
+      "route_number": "U10",
+      "route_stop_rows": 41,
+      "stops": 38,
+      "tfl_line_id": "u10",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:51.193203+00:00",
+      "route_number": "U2",
+      "route_stop_rows": 55,
+      "stops": 55,
+      "tfl_line_id": "u2",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:54.473110+00:00",
+      "route_number": "U3",
+      "route_stop_rows": 75,
+      "stops": 75,
+      "tfl_line_id": "u3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:11:58.767985+00:00",
+      "route_number": "U4",
+      "route_stop_rows": 76,
+      "stops": 75,
+      "tfl_line_id": "u4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:03.755023+00:00",
+      "route_number": "U5",
+      "route_stop_rows": 79,
+      "stops": 79,
+      "tfl_line_id": "u5",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:06.967994+00:00",
+      "route_number": "U7",
+      "route_stop_rows": 69,
+      "stops": 68,
+      "tfl_line_id": "u7",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:10.048509+00:00",
+      "route_number": "U9",
+      "route_stop_rows": 33,
+      "stops": 32,
+      "tfl_line_id": "u9",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:13.105971+00:00",
+      "route_number": "W11",
+      "route_stop_rows": 45,
+      "stops": 43,
+      "tfl_line_id": "w11",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:16.520308+00:00",
+      "route_number": "W12",
+      "route_stop_rows": 100,
+      "stops": 98,
+      "tfl_line_id": "w12",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:19.730746+00:00",
+      "route_number": "W13",
+      "route_stop_rows": 65,
+      "stops": 64,
+      "tfl_line_id": "w13",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:23.454386+00:00",
+      "route_number": "W14",
+      "route_stop_rows": 77,
+      "stops": 72,
+      "tfl_line_id": "w14",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:26.886016+00:00",
+      "route_number": "W15",
+      "route_stop_rows": 97,
+      "stops": 97,
+      "tfl_line_id": "w15",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:30.029795+00:00",
+      "route_number": "W16",
+      "route_stop_rows": 74,
+      "stops": 74,
+      "tfl_line_id": "w16",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:33.515093+00:00",
+      "route_number": "W19",
+      "route_stop_rows": 93,
+      "stops": 93,
+      "tfl_line_id": "w19",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:37.572095+00:00",
+      "route_number": "W3",
+      "route_stop_rows": 70,
+      "stops": 70,
+      "tfl_line_id": "w3",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "tfl": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:41.088975+00:00",
+      "route_number": "W4",
+      "route_stop_rows": 77,
+      "stops": 75,
+      "tfl_line_id": "w4",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 4
+      },
+      "retrieved_at": "2026-07-21T21:12:44.396613+00:00",
+      "route_number": "W5",
+      "route_stop_rows": 102,
+      "stops": 51,
+      "tfl_line_id": "w5",
+      "variants": 4
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:48.830753+00:00",
+      "route_number": "W6",
+      "route_stop_rows": 40,
+      "stops": 40,
+      "tfl_line_id": "w6",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:51.801481+00:00",
+      "route_number": "W7",
+      "route_stop_rows": 32,
+      "stops": 32,
+      "tfl_line_id": "w7",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:55.060145+00:00",
+      "route_number": "W8",
+      "route_stop_rows": 72,
+      "stops": 70,
+      "tfl_line_id": "w8",
+      "variants": 2
+    },
+    {
+      "geometry_sources": {
+        "constructed_from_stop_sequence": 2
+      },
+      "retrieved_at": "2026-07-21T21:12:59.468510+00:00",
+      "route_number": "W9",
+      "route_stop_rows": 48,
+      "stops": 38,
+      "tfl_line_id": "w9",
+      "variants": 2
+    }
+  ],
+  "status": "completed",
+  "warnings": []
+}

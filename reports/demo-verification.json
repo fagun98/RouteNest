@@ -1,0 +1,40 @@
+{
+  "verified_at": "2026-07-21T21:17:05.963130+00:00",
+  "passed": true,
+  "route": {
+    "id": "be840ada-5c23-55c8-98f1-3f6d068de8ea",
+    "tflLineId": "356",
+    "displayName": "356",
+    "retrievedAt": "2026-07-21T20:48:16.20048+00:00",
+    "routeNumber": "356",
+    "isNightRoute": false
+  },
+  "variant_count": 2,
+  "stop_rows": 105,
+  "directions": ["inbound", "outbound"],
+  "variants": [
+    {
+      "direction": "inbound",
+      "origin": "Wickham Road / Monks Orchard",
+      "destination": "Sydenham Hill / Kirkdale",
+      "service_type": "regular",
+      "geometry_source": "constructed_from_stop_sequence",
+      "stop_rows": 54
+    },
+    {
+      "direction": "outbound",
+      "origin": "Sydenham Hill / Kirkdale",
+      "destination": "Wickham Road",
+      "service_type": "regular",
+      "geometry_source": "constructed_from_stop_sequence",
+      "stop_rows": 51
+    }
+  ],
+  "scenarios": {
+    "route_356_search": true,
+    "route_356_variants": true,
+    "route_356_stops": true,
+    "direction_control_data": true,
+    "batch_rpc": true
+  }
+}

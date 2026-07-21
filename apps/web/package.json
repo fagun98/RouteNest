@@ -1,0 +1,27 @@
+{
+  "name": "@routenest/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 3000",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 3000"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.8",
+    "@routenest/contracts": "*",
+    "@supabase/supabase-js": "2.110.8",
+    "@tanstack/react-query": "5.101.2",
+    "lucide-react": "1.24.0",
+    "maplibre-gl": "5.24.0",
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "zod": "4.4.3",
+    "zustand": "5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.2.1"
+  }
+}

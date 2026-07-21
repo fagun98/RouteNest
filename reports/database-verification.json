@@ -1,0 +1,85 @@
+{
+  "verified_at": "2026-07-21T21:16:22.416676+00:00",
+  "passed": true,
+  "errors": [],
+  "tables": [
+    "bus_route_variant_stops",
+    "bus_route_variants",
+    "bus_routes",
+    "bus_stops",
+    "schema_migrations",
+    "sync_runs"
+  ],
+  "indexes": [
+    "bus_route_variant_stops_pkey",
+    "bus_route_variant_stops_route_variant_id_bus_stop_id_stop_s_key",
+    "bus_route_variant_stops_route_variant_id_stop_sequence_key",
+    "bus_route_variant_stops_sequence_idx",
+    "bus_route_variant_stops_stop_idx",
+    "bus_route_variant_stops_variant_idx",
+    "bus_route_variants_bus_route_id_variant_key_key",
+    "bus_route_variants_direction_idx",
+    "bus_route_variants_geometry_idx",
+    "bus_route_variants_pkey",
+    "bus_route_variants_route_idx",
+    "bus_routes_active_idx",
+    "bus_routes_active_number_idx",
+    "bus_routes_pkey",
+    "bus_routes_route_number_idx",
+    "bus_routes_route_number_lower_idx",
+    "bus_routes_tfl_line_id_key",
+    "bus_stops_location_idx",
+    "bus_stops_pkey",
+    "bus_stops_tfl_stop_id_key",
+    "schema_migrations_pkey",
+    "sync_runs_pkey"
+  ],
+  "functions": [
+    "bus_overlay_get_route",
+    "bus_overlay_get_routes",
+    "bus_overlay_get_routes_by_line_ids",
+    "bus_overlay_get_sync_status",
+    "bus_overlay_search_routes"
+  ],
+  "browser_write_denied": true,
+  "rpc_execute_granted": true,
+  "schema_owner": "postgres",
+  "table_owners": ["postgres"],
+  "spatial_types": {
+    "bus_stops.location": "geography(Point,4326)",
+    "bus_route_variants.geometry": "geometry(Geometry,4326)"
+  },
+  "invalid_geometry_count": 0,
+  "route_356_search_results": 1,
+  "route_search_ms": 49.29,
+  "sync_status": {
+    "stopCount": 19994,
+    "dataAgeSeconds": 200,
+    "geometrySources": {
+      "tfl": 199,
+      "constructed_from_stop_sequence": 1202
+    },
+    "activeRouteCount": 676,
+    "activeVariantCount": 1401,
+    "lastSuccessfulSync": "2026-07-21T21:13:01.156045+00:00",
+    "routesMissingTflGeometry": 579
+  },
+  "dataset_counts": {
+    "active_routes": 676,
+    "inactive_routes": 0,
+    "active_variants": 1401,
+    "inactive_variants": 0,
+    "stops": 19994,
+    "route_stop_rows": 55968,
+    "running_syncs": 0
+  },
+  "rpc_contracts": {
+    "search_ranking": true,
+    "minimum_limit_clamped": true,
+    "ordered_stops": true,
+    "valid_geojson": true,
+    "uuid_batch_order": true,
+    "line_id_batch_order": true
+  },
+  "verification_fixtures_rolled_back": true
+}

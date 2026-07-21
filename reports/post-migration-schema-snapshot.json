@@ -1,0 +1,136 @@
+{
+  "captured_at": "2026-07-21T20:08:00.046701+00:00",
+  "expected_project_ref": "abodlprfuevuuvwofqxf",
+  "database": "postgres",
+  "database_user": "postgres",
+  "server_version": "17.6",
+  "postgis": {
+    "version": "3.3.7",
+    "schema": "extensions"
+  },
+  "objects": [
+    {
+      "schema": "public",
+      "name": "listing_import_runs",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "listing_source_records",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "listing_sources",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "listings",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "public_listings",
+      "kind": "v"
+    },
+    {
+      "schema": "public",
+      "name": "public_transit_lines",
+      "kind": "v"
+    },
+    {
+      "schema": "public",
+      "name": "public_transit_route_stops",
+      "kind": "v"
+    },
+    {
+      "schema": "public",
+      "name": "public_transit_route_variants",
+      "kind": "v"
+    },
+    {
+      "schema": "public",
+      "name": "public_transit_stops",
+      "kind": "v"
+    },
+    {
+      "schema": "public",
+      "name": "public_transport_modes",
+      "kind": "v"
+    },
+    {
+      "schema": "public",
+      "name": "routenest_schema_migrations",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "transit_lines",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "transit_route_stops",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "transit_route_variants",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "transit_stops",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "transit_sync_runs",
+      "kind": "r"
+    },
+    {
+      "schema": "public",
+      "name": "transport_modes",
+      "kind": "r"
+    },
+    {
+      "schema": "routenest_bus_overlay",
+      "name": "bus_route_variant_stops",
+      "kind": "r"
+    },
+    {
+      "schema": "routenest_bus_overlay",
+      "name": "bus_route_variants",
+      "kind": "r"
+    },
+    {
+      "schema": "routenest_bus_overlay",
+      "name": "bus_routes",
+      "kind": "r"
+    },
+    {
+      "schema": "routenest_bus_overlay",
+      "name": "bus_stops",
+      "kind": "r"
+    },
+    {
+      "schema": "routenest_bus_overlay",
+      "name": "schema_migrations",
+      "kind": "r"
+    },
+    {
+      "schema": "routenest_bus_overlay",
+      "name": "sync_runs",
+      "kind": "r"
+    }
+  ],
+  "bus_overlay_functions": [
+    "bus_overlay_get_route",
+    "bus_overlay_get_routes",
+    "bus_overlay_get_routes_by_line_ids",
+    "bus_overlay_get_sync_status",
+    "bus_overlay_search_routes"
+  ],
+  "unexpected_bus_overlay_tables": []
+}
