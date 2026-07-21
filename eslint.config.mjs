@@ -9,12 +9,20 @@ export default defineConfig([
     "**/.next/**",
     "**/node_modules/**",
     "**/coverage/**",
+    "**/dist/**",
+    "**/artifacts/**",
     "**/playwright-report/**",
     "**/test-results/**",
   ]),
   {
     rules: {
       "@next/next/no-html-link-for-pages": "off",
+    },
+  },
+  {
+    files: ["apps/chrome-extension/**/*.d.ts"],
+    rules: {
+      "@typescript-eslint/no-explicit-any": "off",
     },
   },
 ]);

@@ -1,48 +1,17 @@
 "use client";
 
 import type { RouteMapResponse, SelectedRoute } from "@routenest/contracts";
-import type {
-  Feature,
-  FeatureCollection,
-  LineString,
-  MultiLineString,
-  Point,
-  Position,
-} from "geojson";
+import {
+  allLinePositions,
+  buildRouteCollections,
+  colorForRoute,
+  emptyRouteCollections,
+} from "@routenest/route-rendering";
 import { Focus, LocateFixed } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 type MapLike = import("maplibre-gl").Map;
 type MapLibreModule = typeof import("maplibre-gl");
-
-const palette = [
-  "#e84c3d",
-  "#0a7c86",
-  "#7652a7",
-  "#d48700",
-  "#2274a5",
-  "#b23a66",
-  "#2d7d46",
-  "#9b4d19",
-  "#006d77",
-  "#5f5aa2",
-];
-
-function colorFor(lineId: string): string {
-  let hash = 0;
-  for (const character of lineId)
-    hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
-  return palette[hash % palette.length];
-}
-
-const emptyLines: FeatureCollection<LineString | MultiLineString> = {
-  type: "FeatureCollection",
-  features: [],
-};
-const emptyStops: FeatureCollection<Point> = {
-  type: "FeatureCollection",
-  features: [],
-};
 
 const fixtureStyle = {
   version: 8 as const,
@@ -55,71 +24,6 @@ const fixtureStyle = {
     },
   ],
 };
-
-function mapCollections(routes: RouteMapResponse[], selected: SelectedRoute[]) {
-  const lines: Array<Feature<LineString | MultiLineString>> = [];
-  const stops: Array<Feature<Point>> = [];
-  for (const routeData of routes) {
-    const selection = selected.find(
-      (item) => item.tflLineId === routeData.route.tflLineId,
-    );
-    if (!selection?.enabled) continue;
-    const color = colorFor(selection.tflLineId);
-    for (const variant of routeData.variants) {
-      if (
-        selection.direction !== "all" &&
-        variant.direction !== selection.direction
-      )
-        continue;
-      lines.push({
-        type: "Feature",
-        id: variant.id,
-        properties: {
-          routeNumber: routeData.route.routeNumber,
-          lineId: routeData.route.tflLineId,
-          direction: variant.direction,
-          color,
-          geometrySource: variant.geometrySource,
-        },
-        geometry: variant.geometry,
-      });
-      for (const stop of variant.stops) {
-        stops.push({
-          type: "Feature",
-          id: `${variant.id}-${stop.sequence}`,
-          properties: {
-            name: stop.name,
-            routeNumber: routeData.route.routeNumber,
-            lineId: routeData.route.tflLineId,
-            direction: variant.direction,
-            sequence: stop.sequence,
-            stopLetter: stop.stopLetter,
-            color,
-          },
-          geometry: {
-            type: "Point",
-            coordinates: [stop.longitude, stop.latitude],
-          },
-        });
-      }
-    }
-  }
-  return {
-    lines: { type: "FeatureCollection", features: lines } as FeatureCollection<
-      LineString | MultiLineString
-    >,
-    stops: {
-      type: "FeatureCollection",
-      features: stops,
-    } as FeatureCollection<Point>,
-  };
-}
-
-function linePositions(geometry: LineString | MultiLineString): Position[] {
-  return geometry.type === "LineString"
-    ? geometry.coordinates
-    : geometry.coordinates.flat();
-}
 
 export function RouteMap({
   routes,
@@ -136,16 +40,14 @@ export function RouteMap({
   const [ready, setReady] = useState(false);
   const [mapError, setMapError] = useState(false);
   const collections = useMemo(
-    () => mapCollections(routes, selected),
+    () => buildRouteCollections(routes, selected),
     [routes, selected],
   );
 
   const fitSelected = useCallback(() => {
     const map = mapRef.current;
     const maplibre = maplibreRef.current;
-    const positions = collections.lines.features.flatMap((feature) =>
-      linePositions(feature.geometry),
-    );
+    const positions = allLinePositions(collections);
     if (!map || !maplibre || positions.length === 0) return;
     const bounds = positions.reduce(
       (current, position) => current.extend(position as [number, number]),
@@ -155,7 +57,7 @@ export function RouteMap({
       ),
     );
     map.fitBounds(bounds, { padding: 72, maxZoom: 14, duration: 700 });
-  }, [collections.lines.features]);
+  }, [collections]);
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
@@ -201,11 +103,11 @@ export function RouteMap({
       map.on("load", () => {
         map.addSource("selected-route-lines", {
           type: "geojson",
-          data: emptyLines,
+          data: emptyRouteCollections.lines,
         });
         map.addSource("selected-route-stops", {
           type: "geojson",
-          data: emptyStops,
+          data: emptyRouteCollections.stops,
         });
         map.addLayer({
           id: "selected-route-casing",
@@ -378,7 +280,7 @@ export function RouteMap({
         <div className="map-legend" aria-label="Route legend">
           {legend.map((route) => (
             <span key={route.tflLineId}>
-              <i style={{ backgroundColor: colorFor(route.tflLineId) }} />
+              <i style={{ backgroundColor: colorForRoute(route.tflLineId) }} />
               {route.routeNumber}
             </span>
           ))}

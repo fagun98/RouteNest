@@ -1,4 +1,11 @@
 {
   "files": [],
-  "references": [{ "path": "packages/contracts" }, { "path": "apps/web" }]
+  "references": [
+    { "path": "packages/contracts" },
+    { "path": "packages/route-rendering" },
+    { "path": "packages/route-client" },
+    { "path": "apps/web" },
+    { "path": "apps/chrome-extension" },
+    { "path": "sandbox/property-map-simulator" }
+  ]
 }

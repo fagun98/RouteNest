@@ -4,7 +4,7 @@ NPM ?= ./scripts/npm-command.sh
 VENV := .venv
 PY := $(VENV)/bin/python
 
-.PHONY: setup env db-check db-migrate sync-bus-routes sync-route verify-database verify-demo lint typecheck test e2e build check dev secret-scan
+.PHONY: setup env db-check db-migrate sync-bus-routes sync-route verify-database verify-demo lint typecheck test e2e build check dev secret-scan extension-setup extension-dev extension-build extension-package extension-test extension-e2e extension-check extension-clean
 
 setup:
 	$(NPM) install --ignore-scripts --no-audit --no-fund
@@ -69,3 +69,32 @@ check:
 
 dev:
 	$(NPM) run dev
+
+extension-setup:
+	$(NPM) install --ignore-scripts --no-audit --no-fund
+	$(PYTHON) scripts/bootstrap_env.py --allow-missing
+
+extension-dev:
+	$(NPM) run extension:dev
+
+extension-build:
+	$(NPM) run extension:build
+
+extension-package: extension-build
+	$(PYTHON) scripts/package_extension.py
+
+extension-test:
+	$(NPM) run extension:test
+
+extension-e2e:
+	$(NPM) run extension:build:dev
+	$(NPM) run extension:e2e
+
+extension-check:
+	$(NPM) run extension:build
+	$(NPM) run extension:test
+	$(NPM) run extension:check
+	$(MAKE) secret-scan
+
+extension-clean:
+	$(PYTHON) scripts/clean_extension.py

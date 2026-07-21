@@ -7,13 +7,25 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "apps/web"),
+      "@routenest/contracts": path.resolve(
+        __dirname,
+        "packages/contracts/src/index.ts",
+      ),
+      "@routenest/route-client": path.resolve(
+        __dirname,
+        "packages/route-client/src/index.ts",
+      ),
+      "@routenest/route-rendering": path.resolve(
+        __dirname,
+        "packages/route-rendering/src/index.ts",
+      ),
     },
   },
   test: {
     environment: "jsdom",
     globals: true,
     setupFiles: ["./vitest.setup.ts"],
-    include: ["apps/web/**/*.test.{ts,tsx}", "packages/contracts/**/*.test.ts"],
+    include: ["apps/web/**/*.test.{ts,tsx}", "packages/**/*.test.ts"],
     coverage: {
       reporter: ["text", "json-summary"],
     },

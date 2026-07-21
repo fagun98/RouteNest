@@ -1,0 +1,13 @@
+{
+  "name": "@routenest/route-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@routenest/contracts": "*",
+    "zod": "4.4.3"
+  }
+}

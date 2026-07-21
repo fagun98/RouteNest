@@ -1,6 +1,6 @@
 # RouteNest Bus Overlay
 
-RouteNest Bus Overlay is a standalone London-bus map for searching static TfL routes, displaying every stored route variant and stop, and independently controlling up to ten overlays. It reuses the existing RouteNest Supabase project but stores all new data in the private `routenest_bus_overlay` schema.
+RouteNest Bus Overlay is a standalone London-bus map and local Chrome-extension prototype for searching static TfL routes, displaying every stored route variant and stop, and independently controlling up to ten overlays. It reuses the existing RouteNest Supabase project but stores all bus data in the private `routenest_bus_overlay` schema.
 
 Version 1 intentionally excludes apartments, property search, live arrivals, live vehicle positions, disruptions, accounts, payments, saved searches, and browser-extension injection.
 
@@ -12,9 +12,10 @@ flowchart LR
   Sync --> DB["Supabase PostgreSQL + PostGIS\nroutenest_bus_overlay"]
   DB --> RPC["Read-only bus_overlay_* RPCs"]
   RPC --> Web["Next.js + MapLibre frontend"]
+  RPC --> Extension["Manifest V3 Chrome extension"]
 ```
 
-The frontend lives in `apps/web`, shared Zod contracts in `packages/contracts`, Python synchronization and verification utilities in `scripts`, and immutable SQL in `supabase/migrations`. There is no FastAPI service.
+The frontend lives in `apps/web`, the extension in `apps/chrome-extension`, shared code in `packages`, the owned map simulator in `sandbox/property-map-simulator`, Python synchronization and verification utilities in `scripts`, and immutable SQL in `supabase/migrations`. There is no FastAPI service.
 
 ## Prerequisites
 
@@ -79,6 +80,22 @@ make check
 
 Open [http://127.0.0.1:3000](http://127.0.0.1:3000). For deterministic UI work without Supabase data, run with `NEXT_PUBLIC_ROUTE_DATA_SOURCE=fixture`.
 
+## Chrome extension prototype
+
+Phase 2 adds a locally loadable Manifest V3 extension with a side panel, multi-route state, a reusable public route client, a pointer-transparent synchronized overlay for the RouteNest-owned sandbox, and a companion-map fallback. Start here:
+
+```bash
+make extension-setup
+make extension-build
+make extension-test
+make extension-e2e
+make extension-package
+```
+
+The unpacked directory is `apps/chrome-extension/dist/chrome-mv3/`. The local release archive is written under `artifacts/`. See `README_EXTENSION.md` for the system overview and `README_EXTENSION_TESTING.md` for exact installation and testing steps.
+
+The Rightmove adapter is a local, non-affiliated technical prototype. No written permission has been supplied, no property information is collected, and the production build keeps Rightmove behind optional user-granted host permission and a separate legal/build gate. It must not be published, submitted, or live-automated. See `docs/rightmove-legal-and-permission-gate.md`.
+
 ## Map and data behavior
 
 - Search is debounced by 250 ms, ranks exact route numbers first, and supports night-route text.
@@ -97,4 +114,4 @@ Data provided by Transport for London. RouteNest is not an official TfL product.
 - `Map style failed to load`: verify the style URL, provider availability, attribution, and CSP origins.
 - Migration checksum drift: never edit an applied migration; add a new ordered file.
 
-See `docs/` for schema, synchronization, rendering, security, and future-extension details.
+See `docs/` for schema, synchronization, rendering, extension architecture, security, and adapter details.

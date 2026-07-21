@@ -10,6 +10,8 @@
   "dependencies": {
     "@fontsource-variable/manrope": "5.2.8",
     "@routenest/contracts": "*",
+    "@routenest/route-client": "*",
+    "@routenest/route-rendering": "*",
     "@supabase/supabase-js": "2.110.8",
     "@tanstack/react-query": "5.101.2",
     "lucide-react": "1.24.0",

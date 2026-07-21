@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-07-21",
+  "termsLastUpdated": "2026-02",
+  "prototypeOnly": true,
+  "writtenPermissionSupplied": false,
+  "liveAutomatedTestingAllowed": false,
+  "urlPatterns": {
+    "map": "https://www.rightmove.co.uk/property-to-rent/map.html",
+    "searchResults": "https://www.rightmove.co.uk/property-to-rent/find.html",
+    "propertyDetailSupported": false
+  },
+  "detection": {
+    "delayedMountObserved": true,
+    "primarySignature": "[data-testid=\"map\"]",
+    "secondarySignature": "[role=\"region\"][aria-label=\"Map\"]",
+    "canvasObserved": true,
+    "stablePrivateViewportApiFound": false
+  },
+  "selectedIntegrationMode": "companion-map",
+  "overlayOnLiveRightmove": false,
+  "sandboxIntegrationMode": "synchronized-overlay",
+  "limitations": [
+    "No written permission or legal clearance supplied",
+    "No documented public viewport synchronization source found",
+    "Live narrow-layout behavior not claimed",
+    "Live Rightmove is excluded from CI"
+  ],
+  "forbiddenData": [
+    "property listings",
+    "prices",
+    "addresses",
+    "property IDs",
+    "agent details",
+    "map markers",
+    "search filters",
+    "cookies",
+    "account data",
+    "private endpoints",
+    "map tokens"
+  ]
+}

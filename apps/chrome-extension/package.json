@@ -1,0 +1,19 @@
+{
+  "name": "@routenest/chrome-extension",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:dev": "node scripts/build.mjs --mode development",
+    "build": "node scripts/build.mjs --mode production",
+    "validate": "node scripts/validate-build.mjs"
+  },
+  "dependencies": {
+    "@routenest/contracts": "*",
+    "@routenest/route-client": "*",
+    "@routenest/route-rendering": "*",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "zod": "4.4.3"
+  }
+}

@@ -16,7 +16,12 @@
     "incremental": true,
     "plugins": [{ "name": "next" }],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./*"],
+      "@routenest/contracts": ["../../packages/contracts/src/index.ts"],
+      "@routenest/route-client": ["../../packages/route-client/src/index.ts"],
+      "@routenest/route-rendering": [
+        "../../packages/route-rendering/src/index.ts"
+      ]
     }
   },
   "include": [

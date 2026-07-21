@@ -8,19 +8,30 @@
   },
   "workspaces": [
     "apps/web",
-    "packages/contracts"
+    "apps/chrome-extension",
+    "packages/contracts",
+    "packages/route-client",
+    "packages/route-rendering",
+    "sandbox/property-map-simulator"
   ],
   "scripts": {
     "dev": "next dev apps/web -H 127.0.0.1 -p 3000",
     "build": "next build apps/web",
     "start": "next start apps/web -H 127.0.0.1 -p 3000",
-    "lint": "eslint apps/web packages/contracts tests --max-warnings=0",
-    "typecheck": "tsc -p packages/contracts/tsconfig.json --noEmit --pretty false && tsc -p apps/web/tsconfig.json --noEmit --pretty false",
+    "lint": "eslint apps packages sandbox tests *.ts --max-warnings=0",
+    "typecheck": "tsc -p packages/contracts/tsconfig.json --noEmit --pretty false && tsc -p packages/route-rendering/tsconfig.json --noEmit --pretty false && tsc -p packages/route-client/tsconfig.json --noEmit --pretty false && tsc -p apps/web/tsconfig.json --noEmit --pretty false && tsc -p apps/chrome-extension/tsconfig.json --noEmit --pretty false && tsc -p sandbox/property-map-simulator/tsconfig.json --noEmit --pretty false",
     "format": "prettier --write . --ignore-path .gitignore",
     "format:check": "prettier --check . --ignore-path .gitignore",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "extension:dev": "vite --config sandbox/property-map-simulator/vite.config.ts --host 127.0.0.1 --port 4173",
+    "extension:build:dev": "node apps/chrome-extension/scripts/build.mjs --mode development",
+    "extension:build": "node apps/chrome-extension/scripts/build.mjs --mode production",
+    "extension:test": "vitest run --config vitest.extension.config.ts",
+    "extension:e2e": "playwright test --config playwright.extension.config.ts",
+    "extension:check": "node apps/chrome-extension/scripts/validate-build.mjs",
+    "extension:package": "python3 scripts/package_extension.py"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.12.1",

@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-07-21T21:16:22.416676+00:00",
+  "verified_at": "2026-07-21T22:50:12.550328+00:00",
   "passed": true,
   "errors": [],
   "tables": [
@@ -51,10 +51,10 @@
   },
   "invalid_geometry_count": 0,
   "route_356_search_results": 1,
-  "route_search_ms": 49.29,
+  "route_search_ms": 126.02,
   "sync_status": {
     "stopCount": 19994,
-    "dataAgeSeconds": 200,
+    "dataAgeSeconds": 5828,
     "geometrySources": {
       "tfl": 199,
       "constructed_from_stop_sequence": 1202

@@ -6,7 +6,7 @@
 - Browser writes denied: True
 - Schema/table ownership verified: True
 - Invalid geometries: 0
-- Route search time: 49.29 ms
+- Route search time: 126.02 ms
 - Route 356 results: 1
 - Active routes: 676
 - Active variants: 1401

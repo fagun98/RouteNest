@@ -3,6 +3,8 @@ node_modules/
 .pnpm-store/
 .next/
 dist/
+artifacts/*.zip
+artifacts/*.sha256
 coverage/
 playwright-report/
 test-results/
@@ -22,6 +24,7 @@ __pycache__/
 .env.*
 !.env.example
 apps/web/.env.local
+apps/chrome-extension/.env.local
 
 # TfL cache and generated runtime state
 data/cache/
