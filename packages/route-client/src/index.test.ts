@@ -46,6 +46,41 @@ describe("route client", () => {
     );
   });
 
+  it("binds the default fetch implementation to the service-worker global", async () => {
+    const fetchImpl = vi.fn(function (this: unknown) {
+      if (this !== globalThis) throw new TypeError("Illegal invocation");
+      return Promise.resolve(
+        new Response(
+          JSON.stringify([
+            {
+              id: "00000000-0000-4000-8000-000000000356",
+              tfl_line_id: "356",
+              route_number: "356",
+              display_name: "356",
+              is_night_route: false,
+              variant_count: 2,
+              directions: ["inbound", "outbound"],
+              endpoints: [],
+            },
+          ]),
+          { status: 200 },
+        ),
+      );
+    });
+    vi.stubGlobal("fetch", fetchImpl);
+
+    try {
+      const client = createSupabaseRouteClient({
+        url: "https://example.supabase.co",
+        publishableKey: "public-test-key",
+      });
+      expect(await client.searchRoutes("356")).toHaveLength(1);
+      expect(fetchImpl).toHaveBeenCalledOnce();
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
   it("deduplicates cached geometry requests", async () => {
     const fixture = createFixtureRouteClient();
     const spy = vi.spyOn(fixture, "getRoutesByLineIds");

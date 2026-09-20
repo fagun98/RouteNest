@@ -1,11 +1,13 @@
-import type {
-  AdapterDetectionResult,
-  MapViewport,
-  OverlayHandle,
-  OverlayMountOptions,
-  SiteMapAdapter,
-} from "../site-adapter";
 import { SvgRouteOverlay } from "@extension/overlay/svg-route-overlay";
+import type {
+  AdapterInspection,
+  MapDetectionResult,
+  MapViewport,
+  MountedOverlay,
+  OverlayMountContext,
+  SiteMapAdapter,
+  Unsubscribe,
+} from "../site-adapter";
 
 export const SANDBOX_MAP_SELECTOR = "[data-routenest-sandbox-map]";
 
@@ -26,31 +28,60 @@ export function readSandboxViewport(element: HTMLElement): MapViewport | null {
   ) {
     return null;
   }
-  return { center: [longitude, latitude], zoom, bearing, pitch };
+  return {
+    center: [longitude, latitude],
+    zoom,
+    bearing,
+    pitch,
+    timestamp: Date.now(),
+  };
 }
 
 export class SandboxAdapter implements SiteMapAdapter {
-  readonly siteId = "sandbox";
+  readonly id = "sandbox";
   readonly displayName = "Local sandbox";
-  private overlay: OverlayHandle | null = null;
-  private unsubscribe: (() => void) | null = null;
+  readonly supportedHosts = ["127.0.0.1:4173"] as const;
+  private overlay: MountedOverlay | null = null;
+  private unsubscribe: Unsubscribe | null = null;
 
   matches(url: URL): boolean {
-    return url.origin === "http://127.0.0.1:4173";
+    return (
+      url.origin === "http://127.0.0.1:4173" &&
+      !url.pathname.startsWith("/adapters/")
+    );
   }
 
-  async detect(): Promise<AdapterDetectionResult> {
-    const map = document.querySelector<HTMLElement>(SANDBOX_MAP_SELECTOR);
+  async detectMap(): Promise<MapDetectionResult> {
+    const container = document.querySelector<HTMLElement>(SANDBOX_MAP_SELECTOR);
+    const mapFound = Boolean(
+      container && container.getBoundingClientRect().width > 0,
+    );
     return {
-      supported: true,
-      pageKind: "map",
-      mapFound: Boolean(map && map.getBoundingClientRect().width > 0),
-      integrationMode: "synchronized-overlay",
-      warnings: [],
+      container,
+      mapFound,
+      iframeStatus: "none",
+      candidateCount: mapFound ? 1 : 0,
+      warnings: mapFound ? [] : ["RouteNest could not find the sandbox map."],
     };
   }
 
-  async mount(options: OverlayMountOptions): Promise<OverlayHandle> {
+  async inspectPage(): Promise<AdapterInspection> {
+    const detection = await this.detectMap();
+    return {
+      siteId: this.id,
+      supportedPage: true,
+      pageKind: "map",
+      mapFound: detection.mapFound,
+      mapContainerFound: detection.mapFound,
+      mapLibrary: "unknown",
+      integrationMode: "synchronized-transparent-overlay",
+      viewportSource: "sandbox-events",
+      iframeStatus: "none",
+      warnings: detection.warnings,
+    };
+  }
+
+  async mountOverlay(options: OverlayMountContext): Promise<MountedOverlay> {
     this.overlay?.destroy();
     this.overlay = new SvgRouteOverlay(options);
     return this.overlay;
@@ -63,7 +94,7 @@ export class SandboxAdapter implements SiteMapAdapter {
 
   async subscribeViewport(
     callback: (viewport: MapViewport) => void,
-  ): Promise<() => void> {
+  ): Promise<Unsubscribe> {
     this.unsubscribe?.();
     const map = document.querySelector<HTMLElement>(SANDBOX_MAP_SELECTOR);
     if (!map) return () => undefined;
@@ -94,6 +125,10 @@ export class SandboxAdapter implements SiteMapAdapter {
       if (frame !== null) window.cancelAnimationFrame(frame);
     };
     return this.unsubscribe;
+  }
+
+  async refreshDetection(): Promise<void> {
+    await this.detectMap();
   }
 
   async destroy(): Promise<void> {

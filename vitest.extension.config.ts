@@ -10,6 +10,17 @@ export default defineConfig({
       enableSandboxAdapter: true,
       enableRightmoveAdapter: false,
       rightmovePermissionCleared: false,
+      enableOsmappAdapter: true,
+      enableWheelmapAdapter: true,
+      enableOpenStreetBrowserAdapter: true,
+      enableOpenStreetMapAdapter: true,
+      enableOpenRailwayMapAdapter: true,
+      osmappPublicReleaseCleared: false,
+      wheelmapPublicReleaseCleared: false,
+      openStreetBrowserPublicReleaseCleared: false,
+      openStreetMapPublicReleaseCleared: false,
+      openRailwayMapPublicReleaseCleared: false,
+      storeReadyBuild: false,
     }),
     __ROUTENEST_ROUTE_CONFIG__: JSON.stringify({
       dataSource: "fixture",
@@ -18,6 +29,7 @@ export default defineConfig({
     }),
   },
   resolve: {
+    dedupe: ["react", "react-dom"],
     alias: {
       "@extension": path.resolve(__dirname, "apps/chrome-extension/src"),
       "@routenest/contracts": path.resolve(

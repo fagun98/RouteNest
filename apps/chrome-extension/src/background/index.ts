@@ -20,6 +20,14 @@ import {
   sandboxMatches,
 } from "./permissions";
 import {
+  adapterBuildEnabled,
+  SITE_DISPLAY_NAMES,
+  SITE_HOST_PERMISSIONS,
+  siteIdForUrl,
+  SUPPORTED_SITE_IDS,
+} from "@extension/adapters/shared/permission-gate";
+import type { SupportedSiteId } from "@extension/adapters/site-adapter";
+import {
   chromeStorageAdapter,
   ExtensionStateStore,
   type ExtensionState,
@@ -50,6 +58,37 @@ async function currentTab(): Promise<ChromeTab | null> {
 
 async function rightmovePermissionGranted(): Promise<boolean> {
   return chrome.permissions.contains({ origins: [RIGHTMOVE_ORIGIN_PATTERN] });
+}
+
+async function sitePermissionGranted(
+  siteId: SupportedSiteId,
+): Promise<boolean> {
+  return chrome.permissions.contains({
+    origins: [...SITE_HOST_PERMISSIONS[siteId]],
+  });
+}
+
+function isLocalAdapterFixture(url: URL): boolean {
+  return (
+    url.origin === "http://127.0.0.1:4173" &&
+    url.pathname.startsWith("/adapters/")
+  );
+}
+
+function hostedPageKind(siteId: SupportedSiteId, url: URL) {
+  return siteId === "openstreetmap" && url.pathname.startsWith("/edit")
+    ? ("edit" as const)
+    : ("map" as const);
+}
+
+function hostedIntegrationMode(siteId: SupportedSiteId) {
+  return siteId === "wheelmap" || siteId === "openrailwaymap"
+    ? ("companion-map" as const)
+    : ("url-synchronized-overlay" as const);
+}
+
+function hostedMapLibrary(siteId: SupportedSiteId) {
+  return siteId === "osmapp" ? ("maplibre" as const) : ("leaflet" as const);
 }
 
 async function fallbackStatus(tab: ChromeTab | null): Promise<TabStatus> {
@@ -91,10 +130,51 @@ async function fallbackStatus(tab: ChromeTab | null): Promise<TabStatus> {
       pageKind: "map",
       supported: __ROUTENEST_FLAGS__.enableSandboxAdapter,
       mapFound: false,
-      integrationMode: "synchronized-overlay",
+      integrationMode: "synchronized-transparent-overlay",
       permissionGranted: true,
       adapterEnabled: __ROUTENEST_FLAGS__.enableSandboxAdapter,
       warnings: [],
+    };
+  }
+  const hostedSiteId = siteIdForUrl(url);
+  if (hostedSiteId) {
+    const fixture = isLocalAdapterFixture(url);
+    const permissionGranted = fixture
+      ? true
+      : await sitePermissionGranted(hostedSiteId);
+    const buildEnabled = adapterBuildEnabled(hostedSiteId);
+    const pageKind = hostedPageKind(hostedSiteId, url);
+    const supported = pageKind === "map";
+    return {
+      tabId,
+      siteId: hostedSiteId,
+      host: url.hostname,
+      pageKind,
+      supported,
+      mapFound: false,
+      integrationMode: supported
+        ? fixture
+          ? "synchronized-transparent-overlay"
+          : hostedIntegrationMode(hostedSiteId)
+        : "unsupported",
+      permissionGranted,
+      adapterEnabled: buildEnabled && permissionGranted && supported,
+      mapLibrary: hostedMapLibrary(hostedSiteId),
+      viewportSource: fixture
+        ? "sanitized-fixture-events"
+        : hostedSiteId === "wheelmap" || hostedSiteId === "openrailwaymap"
+          ? "unavailable-without-host-api"
+          : "public-url-hash",
+      iframeStatus: "unknown",
+      overlayMounted: false,
+      selectedRouteCount: (await stateStore.load()).routes.length,
+      warnings: !buildEnabled
+        ? [`${SITE_DISPLAY_NAMES[hostedSiteId]} adapter is disabled.`]
+        : !permissionGranted
+          ? [`Permission required for ${url.hostname}`]
+          : !supported
+            ? ["RouteNest is disabled on this page type."]
+            : ["Connecting to map"],
     };
   }
   const pageKind = rightmovePageKind(url);
@@ -150,7 +230,12 @@ async function statusForActiveTab(): Promise<TabStatus> {
       permissionGranted:
         status.siteId === "rightmove"
           ? await rightmovePermissionGranted()
-          : status.permissionGranted,
+          : status.siteId &&
+              SUPPORTED_SITE_IDS.includes(status.siteId as SupportedSiteId)
+            ? status.host === "127.0.0.1" || status.host === "localhost"
+              ? true
+              : await sitePermissionGranted(status.siteId as SupportedSiteId)
+            : status.permissionGranted,
     };
   }
   return fallbackStatus(tab);
@@ -213,16 +298,58 @@ async function mutateState(
   return stateResponse();
 }
 
-async function injectRightmoveIntoActiveTab(): Promise<void> {
+async function injectIntoActiveTab(
+  siteId: SupportedSiteId | "rightmove",
+): Promise<void> {
   const tab = await currentTab();
   if (tab?.id === undefined || !tab.url) return;
   const url = new URL(tab.url);
-  if (rightmovePageKind(url) === "unsupported") return;
+  if (
+    siteId === "rightmove"
+      ? rightmovePageKind(url) === "unsupported"
+      : siteIdForUrl(url) !== siteId
+  ) {
+    return;
+  }
   await chrome.scripting.executeScript({
     target: { tabId: tab.id },
     files: ["content.js"],
   });
-  debug("Rightmove content script initialized after permission grant");
+  debug(`${siteId} content script initialized after permission grant`);
+}
+
+async function injectAuthorizedTab(tabId: number, url: URL): Promise<void> {
+  const siteId = siteIdForUrl(url);
+  if (siteId && !isLocalAdapterFixture(url)) {
+    if (
+      !adapterBuildEnabled(siteId) ||
+      !(await sitePermissionGranted(siteId))
+    ) {
+      return;
+    }
+    await chrome.scripting.executeScript({
+      target: { tabId },
+      files: ["content.js"],
+    });
+    debug(`${siteId} content script restored on navigation`);
+    return;
+  }
+  if (rightmovePageKind(url) !== "unsupported") {
+    const state = await stateStore.load();
+    const allowed = canInjectRightmove({
+      buildEnabled: __ROUTENEST_FLAGS__.enableRightmoveAdapter,
+      runtimeEnabled: state.rightmoveRuntimeEnabled,
+      permissionGranted: await rightmovePermissionGranted(),
+      production: __ROUTENEST_BUILD_MODE__ === "production",
+      permissionCleared: __ROUTENEST_FLAGS__.rightmovePermissionCleared,
+    });
+    if (allowed) {
+      await chrome.scripting.executeScript({
+        target: { tabId },
+        files: ["content.js"],
+      });
+    }
+  }
 }
 
 async function handleMessage(
@@ -268,11 +395,27 @@ async function handleMessage(
         stateStore.setShowStops(message.payload.visible),
       );
     case "REQUEST_SITE_PERMISSION": {
-      const state = await stateStore.setRightmoveRuntimeEnabled(
-        message.payload.granted,
-      );
-      if (message.payload.granted) await injectRightmoveIntoActiveTab();
+      const state =
+        message.payload.siteId === "rightmove"
+          ? await stateStore.setRightmoveRuntimeEnabled(message.payload.granted)
+          : await stateStore.load();
+      if (message.payload.granted) {
+        if (
+          message.payload.siteId === "rightmove" ||
+          SUPPORTED_SITE_IDS.includes(message.payload.siteId as SupportedSiteId)
+        ) {
+          await injectIntoActiveTab(
+            message.payload.siteId as SupportedSiteId | "rightmove",
+          );
+        }
+      }
       await broadcastRouteData(state);
+      return stateResponse();
+    }
+    case "REMOVE_SITE_PERMISSION": {
+      if (message.payload.siteId === "rightmove") {
+        await stateStore.setRightmoveRuntimeEnabled(false);
+      }
       return stateResponse();
     }
     case "FIT_SELECTED_ROUTES": {
@@ -318,7 +461,10 @@ chrome.runtime.onMessage.addListener((value, sender, sendResponse) => {
   void (async () => {
     try {
       sendResponse(await handleMessage(parseMessage(value), sender));
-    } catch {
+    } catch (error) {
+      debug(
+        `Request failed (${error instanceof Error ? error.name : "UnknownError"})`,
+      );
       sendResponse(
         createMessage("ADAPTER_ERROR", {
           code: "REQUEST_FAILED",
@@ -359,6 +505,9 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
   tabStatuses.delete(tabId);
   if (!tab.url) return;
   try {
+    if (changeInfo.status === "complete") {
+      void injectAuthorizedTab(tabId, new URL(tab.url)).catch(() => undefined);
+    }
     void chrome.sidePanel.setOptions({
       tabId,
       path: "sidepanel.html",
@@ -372,8 +521,15 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
 chrome.tabs.onRemoved.addListener((tabId) => tabStatuses.delete(tabId));
 
 chrome.permissions.onRemoved.addListener((permissions) => {
-  if (!permissions.origins?.includes(RIGHTMOVE_ORIGIN_PATTERN)) return;
-  void stateStore.setRightmoveRuntimeEnabled(false);
+  const removedOrigins = permissions.origins ?? [];
+  const rightmoveRemoved = removedOrigins.includes(RIGHTMOVE_ORIGIN_PATTERN);
+  const hostedRemoved = SUPPORTED_SITE_IDS.some((siteId) =>
+    SITE_HOST_PERMISSIONS[siteId].some((origin) =>
+      removedOrigins.includes(origin),
+    ),
+  );
+  if (!rightmoveRemoved && !hostedRemoved) return;
+  if (rightmoveRemoved) void stateStore.setRightmoveRuntimeEnabled(false);
   void (async () => {
     const tabs = await chrome.tabs.query({});
     await Promise.all(

@@ -17,6 +17,13 @@ import {
   type ExtensionState,
 } from "@extension/storage/state";
 import { RIGHTMOVE_ORIGIN_PATTERN } from "@extension/background/permissions";
+import {
+  adapterBuildEnabled,
+  SITE_DISPLAY_NAMES,
+  SITE_HOST_PERMISSIONS,
+  SUPPORTED_SITE_IDS,
+} from "@extension/adapters/shared/permission-gate";
+import type { SiteId, SupportedSiteId } from "@extension/adapters/site-adapter";
 import { CompanionMap } from "./companion-map";
 
 const unsupportedStatus: TabStatus = {
@@ -41,6 +48,24 @@ function statusLabel(status: TabStatus): string {
   }
   if (status.siteId === "rightmove" && status.mapFound) {
     return "Rightmove map detected";
+  }
+  if (
+    status.siteId &&
+    SUPPORTED_SITE_IDS.includes(status.siteId as SupportedSiteId)
+  ) {
+    const name = SITE_DISPLAY_NAMES[status.siteId as SupportedSiteId];
+    if (!status.adapterEnabled && status.permissionGranted) {
+      return "Adapter disabled";
+    }
+    if (!status.permissionGranted) return "Permission required";
+    if (status.pageKind === "edit" || status.pageKind === "unsupported") {
+      return "Unsupported page";
+    }
+    if (status.integrationMode === "companion-map") {
+      return `${name} detected — Companion map mode`;
+    }
+    if (status.overlayMounted) return `${name} detected — Overlay active`;
+    return `${name} detected — Connecting to map`;
   }
   if (status.integrationMode === "companion-map") return "Companion map mode";
   return status.supported ? "RouteNest ready" : "Unsupported page";
@@ -119,17 +144,55 @@ export function SidePanelApp() {
     }
   }
 
-  async function enableRightmove() {
+  async function enableSite() {
+    const siteId = status.siteId;
+    const hosted =
+      siteId && SUPPORTED_SITE_IDS.includes(siteId as SupportedSiteId)
+        ? (siteId as SupportedSiteId)
+        : null;
+    const origins =
+      siteId === "rightmove"
+        ? [RIGHTMOVE_ORIGIN_PATTERN]
+        : hosted
+          ? [...SITE_HOST_PERMISSIONS[hosted]]
+          : [];
+    if (!siteId || origins.length === 0) return;
     try {
-      const granted = await chrome.permissions.request({
-        origins: [RIGHTMOVE_ORIGIN_PATTERN],
-      });
-      await mutate(createMessage("REQUEST_SITE_PERMISSION", { granted }));
+      const granted = await chrome.permissions.request({ origins });
+      await mutate(
+        createMessage("REQUEST_SITE_PERMISSION", {
+          siteId: siteId as SiteId,
+          granted,
+        }),
+      );
       if (!granted) {
-        setError("Permission to run on Rightmove was not granted.");
+        setError(`Access to ${status.host ?? "this site"} was not granted.`);
       }
     } catch {
-      setError("Permission to run on Rightmove was not granted.");
+      setError(`Access to ${status.host ?? "this site"} was not granted.`);
+    }
+  }
+
+  async function removeSiteAccess() {
+    const siteId = status.siteId;
+    const hosted =
+      siteId && SUPPORTED_SITE_IDS.includes(siteId as SupportedSiteId)
+        ? (siteId as SupportedSiteId)
+        : null;
+    const origins =
+      siteId === "rightmove"
+        ? [RIGHTMOVE_ORIGIN_PATTERN]
+        : hosted
+          ? [...SITE_HOST_PERMISSIONS[hosted]]
+          : [];
+    if (!siteId || origins.length === 0) return;
+    try {
+      await chrome.permissions.remove({ origins });
+      await mutate(
+        createMessage("REMOVE_SITE_PERMISSION", { siteId: siteId as SiteId }),
+      );
+    } catch {
+      setError("RouteNest could not remove site access.");
     }
   }
 
@@ -137,8 +200,41 @@ export function SidePanelApp() {
     () => new Set(state.routes.map((route) => route.tflLineId)),
     [state.routes],
   );
-  const showCompanion =
-    status.integrationMode === "companion-map" || status.siteId !== "sandbox";
+  const showCompanion = status.integrationMode === "companion-map";
+  const permissionSite =
+    (status.siteId === "rightmove" &&
+      __ROUTENEST_FLAGS__.enableRightmoveAdapter) ||
+    Boolean(
+      status.siteId &&
+      SUPPORTED_SITE_IDS.includes(status.siteId as SupportedSiteId) &&
+      adapterBuildEnabled(status.siteId as SupportedSiteId),
+    );
+  const safeDiagnostics = {
+    adapterId: status.siteId,
+    pageKind: status.pageKind,
+    mapLibrary: status.mapLibrary ?? "unknown",
+    container: status.diagnostics
+      ? {
+          width: status.diagnostics.hostWidth,
+          height: status.diagnostics.hostHeight,
+        }
+      : null,
+    iframeStatus: status.iframeStatus ?? "unknown",
+    integrationMode: status.integrationMode,
+    viewportSource: status.viewportSource ?? "unavailable",
+    overlayMounted: status.overlayMounted ?? false,
+    selectedRouteCount: status.selectedRouteCount ?? state.routes.length,
+    lastViewportEvent: status.diagnostics?.lastViewportEvent ?? null,
+    pixelDrift: status.diagnostics?.pixelDrift ?? null,
+    observerCount: status.diagnostics?.activeObservers ?? 0,
+    listenerCount: status.diagnostics?.activeListeners ?? 0,
+    cacheStatus: "managed-by-route-client",
+    lastError: error,
+    fallbackReason:
+      status.integrationMode === "companion-map"
+        ? (status.warnings[0] ?? null)
+        : null,
+  };
 
   return (
     <main className="panel-shell">
@@ -154,7 +250,7 @@ export function SidePanelApp() {
 
       {__ROUTENEST_BUILD_MODE__ === "development" ? (
         <p className="prototype-banner">
-          Local prototype — not affiliated with Rightmove.
+          Local prototype — not affiliated with the detected map site.
         </p>
       ) : null}
 
@@ -169,19 +265,25 @@ export function SidePanelApp() {
         </div>
       </section>
 
-      {status.siteId === "rightmove" &&
-      !status.permissionGranted &&
-      __ROUTENEST_FLAGS__.enableRightmoveAdapter ? (
+      {permissionSite && !status.permissionGranted ? (
         <section className="permission-card">
-          <h2>Enable the local Rightmove prototype</h2>
+          <h2>Enable RouteNest on {status.host ?? "this site"}</h2>
           <p>
-            RouteNest needs access to this page only to place the bus-route
-            companion experience. It does not collect property listings.
+            RouteNest uses access only to display your selected bus routes over
+            this map. It does not collect searches or places.
           </p>
-          <button className="primary-button" onClick={enableRightmove}>
-            Enable RouteNest on Rightmove
+          <button className="primary-button" onClick={enableSite}>
+            Enable RouteNest on this site
           </button>
         </section>
+      ) : null}
+
+      {permissionSite &&
+      status.permissionGranted &&
+      status.host !== "127.0.0.1" ? (
+        <button className="text-button" onClick={removeSiteAccess}>
+          Remove access to {status.host ?? "this site"}
+        </button>
       ) : null}
 
       <section className="search-section" aria-labelledby="search-heading">
@@ -386,6 +488,22 @@ export function SidePanelApp() {
         <p className="panel-error" role="alert">
           {error}
         </p>
+      ) : null}
+
+      {__ROUTENEST_BUILD_MODE__ === "development" ? (
+        <details className="diagnostics-card">
+          <summary>Adapter diagnostics</summary>
+          <pre>{JSON.stringify(safeDiagnostics, null, 2)}</pre>
+          <button
+            onClick={() => {
+              void navigator.clipboard
+                ?.writeText(JSON.stringify(safeDiagnostics, null, 2))
+                .catch(() => setError("Diagnostics could not be copied."));
+            }}
+          >
+            Copy safe diagnostics
+          </button>
+        </details>
       ) : null}
 
       <footer>

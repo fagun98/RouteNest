@@ -114,7 +114,7 @@ test("loads, synchronizes, persists, cleans up, and supports multiple routes", a
 
   await panel.bringToFront();
   await search.fill("24");
-  await panel.getByRole("option", { name: /Route 24/ }).click();
+  await panel.getByRole("option", { name: /^24 Route 24\b/ }).click();
   await expect(sandbox.locator('path[data-line-id="24"]')).toHaveCount(2);
   await panel.getByLabel("Remove route 24").click();
   await expect(sandbox.locator('path[data-line-id="24"]')).toHaveCount(0);

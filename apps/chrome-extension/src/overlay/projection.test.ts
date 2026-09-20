@@ -9,6 +9,9 @@ describe("viewport projection", () => {
         {
           center: [-0.1278, 51.5074],
           zoom: 11,
+          bearing: 0,
+          pitch: 0,
+          timestamp: 0,
         },
         800,
         600,

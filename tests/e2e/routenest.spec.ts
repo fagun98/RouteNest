@@ -39,7 +39,7 @@ test("select, hide, re-enable, direct, persist, and clear routes", async ({
   );
 
   await search.fill("24");
-  await page.getByRole("listbox").getByRole("option").click();
+  await page.getByRole("option", { name: /^24 Route 24\b/ }).click();
   await expect(page.getByTestId("route-card-24")).toBeVisible();
   await page.getByLabel("Remove route 356").click();
   await expect(page.getByTestId("route-card-24")).toBeVisible();

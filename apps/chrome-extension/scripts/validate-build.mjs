@@ -69,6 +69,42 @@ if (manifest) {
   ) {
     failures.push("Rightmove must remain an optional host permission");
   }
+  const optionalSitePatterns = [
+    "https://osmapp.org/*",
+    "https://www.osmapp.org/*",
+    "https://wheelmap.org/*",
+    "https://www.wheelmap.org/*",
+    "https://openstreetbrowser.org/*",
+    "https://www.openstreetbrowser.org/*",
+    "https://openstreetmap.org/*",
+    "https://www.openstreetmap.org/*",
+    "https://openrailwaymap.org/*",
+    "https://www.openrailwaymap.org/*",
+    "https://openrailwaymap.app/*",
+  ];
+  const optionalHosts = new Set(manifest.optional_host_permissions ?? []);
+  const grantedHosts = new Set(manifest.host_permissions ?? []);
+  const staticMatches = new Set(
+    (manifest.content_scripts ?? []).flatMap((entry) => entry.matches ?? []),
+  );
+  for (const pattern of optionalSitePatterns) {
+    if (!optionalHosts.has(pattern)) {
+      failures.push(`Hosted adapter permission must be optional: ${pattern}`);
+    }
+    if (grantedHosts.has(pattern)) {
+      failures.push(
+        `Hosted adapter access must not be pre-granted: ${pattern}`,
+      );
+    }
+    if (staticMatches.has(pattern)) {
+      failures.push(
+        `Hosted adapter must not be statically injected: ${pattern}`,
+      );
+    }
+  }
+  if (optionalHosts.has("<all_urls>") || grantedHosts.has("<all_urls>")) {
+    failures.push("<all_urls> is forbidden");
+  }
   if (
     (manifest.host_permissions ?? []).includes("https://www.rightmove.co.uk/*")
   ) {

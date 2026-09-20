@@ -51,7 +51,13 @@ export function fitViewport(
   const center: [number, number] = [(west + east) / 2, (south + north) / 2];
   let zoom = 16;
   for (; zoom >= 3; zoom -= 0.25) {
-    const viewport: MapViewport = { center, zoom };
+    const viewport: MapViewport = {
+      center,
+      zoom,
+      bearing: 0,
+      pitch: 0,
+      timestamp: Date.now(),
+    };
     const southWest = projectPosition([west, south], viewport, width, height);
     const northEast = projectPosition([east, north], viewport, width, height);
     if (
@@ -66,6 +72,7 @@ export function fitViewport(
     zoom,
     bearing: 0,
     pitch: 0,
+    timestamp: Date.now(),
     bounds: { west, south, east, north },
   };
 }

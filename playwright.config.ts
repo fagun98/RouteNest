@@ -11,7 +11,7 @@ export default defineConfig({
   },
   webServer: {
     command:
-      "NEXT_PUBLIC_ROUTE_DATA_SOURCE=fixture ./scripts/npm-command.sh run dev",
+      "NEXT_PUBLIC_ROUTE_DATA_SOURCE=supabase ./scripts/npm-command.sh run dev",
     url: "http://127.0.0.1:3000",
     reuseExistingServer: true,
     timeout: 120_000,

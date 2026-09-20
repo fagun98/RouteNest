@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-07-21T22:50:12.550328+00:00",
+  "verified_at": "2026-09-20T14:29:49.574809+00:00",
   "passed": true,
   "errors": [],
   "tables": [
@@ -44,17 +44,19 @@
   "browser_write_denied": true,
   "rpc_execute_granted": true,
   "schema_owner": "postgres",
-  "table_owners": ["postgres"],
+  "table_owners": [
+    "postgres"
+  ],
   "spatial_types": {
     "bus_stops.location": "geography(Point,4326)",
     "bus_route_variants.geometry": "geometry(Geometry,4326)"
   },
   "invalid_geometry_count": 0,
   "route_356_search_results": 1,
-  "route_search_ms": 126.02,
+  "route_search_ms": 114.23,
   "sync_status": {
     "stopCount": 19994,
-    "dataAgeSeconds": 5828,
+    "dataAgeSeconds": 5246205,
     "geometrySources": {
       "tfl": 199,
       "constructed_from_stop_sequence": 1202

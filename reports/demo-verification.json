@@ -1,5 +1,5 @@
 {
-  "verified_at": "2026-07-21T22:50:13.286899+00:00",
+  "verified_at": "2026-09-20T14:29:43.425420+00:00",
   "passed": true,
   "route": {
     "id": "be840ada-5c23-55c8-98f1-3f6d068de8ea",
@@ -11,7 +11,10 @@
   },
   "variant_count": 2,
   "stop_rows": 105,
-  "directions": ["inbound", "outbound"],
+  "directions": [
+    "inbound",
+    "outbound"
+  ],
   "variants": [
     {
       "direction": "inbound",

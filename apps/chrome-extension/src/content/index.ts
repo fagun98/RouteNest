@@ -1,12 +1,9 @@
 import type { OverlayRouteState } from "@extension/adapters/site-adapter";
 import { RightmoveAdapter } from "@extension/adapters/rightmove/rightmove-adapter";
-import { findRightmoveMap } from "@extension/adapters/rightmove/signatures";
-import {
-  SandboxAdapter,
-  SANDBOX_MAP_SELECTOR,
-} from "@extension/adapters/sandbox/sandbox-adapter";
+import { SandboxAdapter } from "@extension/adapters/sandbox/sandbox-adapter";
+import { AdapterRegistry } from "@extension/adapters/registry/adapter-registry";
 import type {
-  AdapterDetectionResult,
+  AdapterInspection,
   OverlayHandle,
   SiteMapAdapter,
 } from "@extension/adapters/site-adapter";
@@ -26,6 +23,7 @@ const emptyState: OverlayRouteState = {
 
 class ContentController {
   private adapter: SiteMapAdapter | null = null;
+  private readonly registry = new AdapterRegistry();
   private overlay: OverlayHandle | null = null;
   private mountedContainer: HTMLElement | null = null;
   private routeState: OverlayRouteState = emptyState;
@@ -128,24 +126,22 @@ class ContentController {
     });
   };
 
-  private selectAdapter(): SiteMapAdapter | null {
+  private async selectAdapter(): Promise<SiteMapAdapter | null> {
     const url = new URL(location.href);
+    const hosted = await this.registry.select(url);
+    if (hosted) return hosted;
     if (__ROUTENEST_FLAGS__.enableSandboxAdapter) {
-      const sandbox = new SandboxAdapter();
+      const sandbox =
+        this.adapter?.id === "sandbox" ? this.adapter : new SandboxAdapter();
       if (sandbox.matches(url)) return sandbox;
     }
     if (__ROUTENEST_FLAGS__.enableRightmoveAdapter) {
-      const rightmove = new RightmoveAdapter();
+      const rightmove =
+        this.adapter?.id === "rightmove"
+          ? this.adapter
+          : new RightmoveAdapter();
       if (rightmove.matches(url)) return rightmove;
     }
-    return null;
-  }
-
-  private currentContainer(): HTMLElement | null {
-    if (this.adapter?.siteId === "sandbox") {
-      return document.querySelector<HTMLElement>(SANDBOX_MAP_SELECTOR);
-    }
-    if (this.adapter?.siteId === "rightmove") return findRightmoveMap();
     return null;
   }
 
@@ -157,24 +153,30 @@ class ContentController {
       await this.unmount("navigation");
       this.installObserver();
     }
-    const candidate = this.selectAdapter();
+    const candidate = await this.selectAdapter();
     if (!candidate) {
       await this.unmount("unsupported-page");
       await this.reportStatus({
-        supported: false,
+        siteId: "unsupported",
+        supportedPage: false,
         pageKind: "unsupported",
         mapFound: false,
+        mapContainerFound: false,
+        mapLibrary: "unknown",
         integrationMode: "unsupported",
+        viewportSource: "unavailable",
+        iframeStatus: "none",
         warnings: ["Unsupported page"],
       });
       return;
     }
-    if (this.adapter?.siteId !== candidate.siteId) {
+    if (this.adapter?.id !== candidate.id) {
       await this.unmount("adapter-change");
       this.adapter = candidate;
     }
-    const detection = await this.adapter.detect();
-    const container = this.currentContainer();
+    const inspection = await this.adapter.inspectPage();
+    const detection = await this.adapter.detectMap();
+    const container = detection.container;
     if (
       this.overlay &&
       (!container ||
@@ -184,15 +186,16 @@ class ContentController {
       await this.unmount("map-container-replaced");
       this.adapter = candidate;
     }
-    if (
-      !this.overlay &&
-      detection.mapFound &&
-      detection.integrationMode === "synchronized-overlay" &&
-      container
-    ) {
+    const overlayMode = [
+      "native-host-layer",
+      "synchronized-transparent-overlay",
+      "url-synchronized-overlay",
+      "manual-synchronized-overlay",
+    ].includes(inspection.integrationMode);
+    if (!this.overlay && detection.mapFound && overlayMode && container) {
       const viewport = await this.adapter.getViewport();
       if (viewport) {
-        this.overlay = await this.adapter.mount({
+        this.overlay = await this.adapter.mountOverlay({
           container,
           viewport,
           state: this.routeState,
@@ -203,37 +206,40 @@ class ContentController {
         );
       }
     }
-    await this.reportStatus(detection);
+    await this.reportStatus(inspection);
   }
 
-  private async reportStatus(detection: AdapterDetectionResult) {
+  private async reportStatus(inspection: AdapterInspection) {
     const diagnostics = this.overlay?.diagnostics();
     try {
       await chrome.runtime.sendMessage(
         createMessage(
           "ADAPTER_STATUS",
           {
-            siteId: this.adapter?.siteId ?? null,
-            pageKind: detection.pageKind,
-            supported: detection.supported,
-            mapFound: detection.mapFound,
-            integrationMode: detection.integrationMode ?? "unsupported",
+            siteId: this.adapter?.id ?? null,
+            host: location.hostname,
+            pageKind: inspection.pageKind,
+            supported: inspection.supportedPage,
+            mapFound: inspection.mapFound,
+            integrationMode: inspection.integrationMode,
             permissionGranted: true,
             adapterEnabled: Boolean(this.adapter),
-            warnings: detection.warnings,
+            mapLibrary: inspection.mapLibrary,
+            viewportSource: inspection.viewportSource,
+            iframeStatus: inspection.iframeStatus,
+            overlayMounted: Boolean(this.overlay),
+            selectedRouteCount: this.routeState.selected.length,
+            warnings: inspection.warnings,
             ...(diagnostics
               ? {
                   diagnostics: {
                     ...diagnostics,
-                    viewportSource:
-                      this.adapter?.siteId === "sandbox"
-                        ? "sandbox-events"
-                        : "unavailable",
+                    viewportSource: inspection.viewportSource,
                   },
                 }
               : {}),
           },
-          { siteId: this.adapter?.siteId },
+          { siteId: this.adapter?.id },
         ),
       );
     } catch {
@@ -275,6 +281,7 @@ class ContentController {
     window.removeEventListener("hashchange", this.scheduleDetection);
     window.removeEventListener("routenest:navigation", this.scheduleDetection);
     await this.unmount("destroy");
+    await this.registry.destroy();
     window.__routeNestContentController = undefined;
   }
 }

@@ -12,6 +12,7 @@ import type {
   OverlayRouteState,
 } from "@extension/adapters/site-adapter";
 import { fitViewport, projectPosition } from "./projection";
+import { OVERLAY_ROOT_ID } from "@extension/adapters/shared/shadow-overlay-root";
 
 const SVG_NAMESPACE = "http://www.w3.org/2000/svg";
 
@@ -35,13 +36,15 @@ export class SvgRouteOverlay implements OverlayHandle {
     this.state = options.state;
     this.viewport = options.viewport;
     this.root = document.createElement("div");
+    document.getElementById(OVERLAY_ROOT_ID)?.remove();
+    this.root.id = OVERLAY_ROOT_ID;
     this.root.dataset.routenestOverlayRoot = "true";
     this.root.setAttribute("aria-hidden", "true");
     Object.assign(this.root.style, {
       position: "fixed",
       pointerEvents: "none",
       overflow: "hidden",
-      zIndex: "2147483000",
+      zIndex: "450",
       contain: "strict",
     });
     const shadow = this.root.attachShadow({ mode: "open" });
@@ -155,6 +158,10 @@ export class SvgRouteOverlay implements OverlayHandle {
       this.state.showStops,
     );
     this.renderCollections(collections, width, height);
+    this.root.dataset.routeCount = String(collections.lines.features.length);
+    this.root.dataset.stopCount = String(collections.stops.features.length);
+    this.root.dataset.renderMode = "svg-fallback";
+    this.root.dataset.renderVersion = String(Date.now());
   }
 
   updateState(state: OverlayRouteState): void {
@@ -189,6 +196,9 @@ export class SvgRouteOverlay implements OverlayHandle {
         detail: fitted,
       }),
     );
+    this.options.container.dispatchEvent(
+      new CustomEvent("routenest:fixture-viewport", { bubbles: true }),
+    );
   }
 
   diagnostics(): OverlayDiagnostics {
@@ -201,6 +211,11 @@ export class SvgRouteOverlay implements OverlayHandle {
       hostHeight: host.height,
       activeObservers: this.destroyed ? 0 : 1,
       activeListeners: this.destroyed ? 0 : this.listenerCount,
+      routeCount: Number(this.root.dataset.routeCount ?? 0),
+      stopCount: Number(this.root.dataset.stopCount ?? 0),
+      renderMode: "svg-fallback",
+      lastViewportEvent: this.viewport.timestamp,
+      pixelDrift: null,
     };
   }
 

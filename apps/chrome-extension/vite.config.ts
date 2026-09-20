@@ -40,13 +40,7 @@ export default defineConfig(({ mode }) => {
       rootEnv.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ||
       "",
   };
-  const routeDataSource =
-    env.VITE_ROUTE_DATA_SOURCE ||
-    (buildMode === "development"
-      ? "fixture"
-      : env.VITE_SUPABASE_URL && env.VITE_SUPABASE_PUBLISHABLE_KEY
-        ? "supabase"
-        : "fixture");
+  const routeDataSource = env.VITE_ROUTE_DATA_SOURCE || "supabase";
   const define = {
     __ROUTENEST_BUILD_MODE__: JSON.stringify(buildMode),
     __ROUTENEST_FLAGS__: JSON.stringify({
@@ -54,6 +48,25 @@ export default defineConfig(({ mode }) => {
       enableRightmoveAdapter: env.VITE_ENABLE_RIGHTMOVE_ADAPTER === "true",
       rightmovePermissionCleared:
         env.VITE_RIGHTMOVE_PERMISSION_CLEARED === "true",
+      enableOsmappAdapter: env.VITE_ENABLE_OSMAPP_ADAPTER !== "false",
+      enableWheelmapAdapter: env.VITE_ENABLE_WHEELMAP_ADAPTER !== "false",
+      enableOpenStreetBrowserAdapter:
+        env.VITE_ENABLE_OPENSTREETBROWSER_ADAPTER !== "false",
+      enableOpenStreetMapAdapter:
+        env.VITE_ENABLE_OPENSTREETMAP_ADAPTER !== "false",
+      enableOpenRailwayMapAdapter:
+        env.VITE_ENABLE_OPENRAILWAYMAP_ADAPTER !== "false",
+      osmappPublicReleaseCleared:
+        env.VITE_OSMAPP_PUBLIC_RELEASE_CLEARED === "true",
+      wheelmapPublicReleaseCleared:
+        env.VITE_WHEELMAP_PUBLIC_RELEASE_CLEARED === "true",
+      openStreetBrowserPublicReleaseCleared:
+        env.VITE_OPENSTREETBROWSER_PUBLIC_RELEASE_CLEARED === "true",
+      openStreetMapPublicReleaseCleared:
+        env.VITE_OPENSTREETMAP_PUBLIC_RELEASE_CLEARED === "true",
+      openRailwayMapPublicReleaseCleared:
+        env.VITE_OPENRAILWAYMAP_PUBLIC_RELEASE_CLEARED === "true",
+      storeReadyBuild: env.VITE_STORE_READY_BUILD === "true",
     }),
     __ROUTENEST_ROUTE_CONFIG__: JSON.stringify({
       dataSource: routeDataSource,

@@ -16,7 +16,7 @@ const status: TabStatus = {
   pageKind: "map" as const,
   supported: true,
   mapFound: true,
-  integrationMode: "synchronized-overlay" as const,
+  integrationMode: "synchronized-transparent-overlay" as const,
   permissionGranted: true,
   adapterEnabled: true,
   warnings: [],
@@ -112,7 +112,9 @@ describe("side panel", () => {
     render(<SidePanelApp />);
     expect(screen.getByText("RouteNest")).toBeVisible();
     expect(
-      screen.getByText("Local prototype — not affiliated with Rightmove."),
+      screen.getByText(
+        "Local prototype — not affiliated with the detected map site.",
+      ),
     ).toBeVisible();
     expect(await screen.findByText("Local sandbox")).toBeVisible();
     await user.type(
@@ -172,15 +174,36 @@ describe("side panel", () => {
       await screen.findByText("Rightmove permission required"),
     ).toBeVisible();
     expect(
-      screen.getByText(/does not collect property listings/),
+      screen.getByText(/does not collect searches or places/),
     ).toBeVisible();
     await user.click(
-      screen.getByRole("button", { name: "Enable RouteNest on Rightmove" }),
+      screen.getByRole("button", { name: "Enable RouteNest on this site" }),
     );
     expect(
-      await screen.findByText(
-        "Permission to run on Rightmove was not granted.",
-      ),
+      await screen.findByText("Access to this site was not granted."),
     ).toHaveAttribute("role", "alert");
   });
+
+  it.each([
+    "osmapp",
+    "wheelmap",
+    "openstreetbrowser",
+    "openstreetmap",
+    "openrailwaymap",
+  ] as const)(
+    "renders the shared companion fallback for %s",
+    async (siteId) => {
+      currentStatus = {
+        ...status,
+        siteId,
+        integrationMode: "companion-map",
+        mapFound: false,
+        warnings: ["Showing routes in the companion map."],
+      };
+      render(<SidePanelApp />);
+      expect(
+        await screen.findByRole("heading", { name: "Companion map" }),
+      ).toBeVisible();
+    },
+  );
 });

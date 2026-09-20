@@ -83,6 +83,9 @@ if [ -x "$CODEX_NODE_BIN/node" ] && [ -x "$CODEX_PNPM_BIN" ]; then
           --mode production "$@"
         ;;
       extension:test)
+        if [ "${1:-}" = "--" ]; then
+          shift
+        fi
         exec "$CODEX_NODE_BIN/node" "$PROJECT_ROOT/node_modules/vitest/vitest.mjs" \
           run --config "$PROJECT_ROOT/vitest.extension.config.ts" "$@"
         ;;

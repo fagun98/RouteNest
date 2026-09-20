@@ -65,7 +65,7 @@ export function createSupabaseRouteClient(
   const options: Required<SupabaseRouteClientOptions> = {
     ...rawOptions,
     url: normalizedSupabaseUrl(rawOptions.url),
-    fetchImpl: rawOptions.fetchImpl ?? fetch,
+    fetchImpl: rawOptions.fetchImpl ?? globalThis.fetch.bind(globalThis),
   };
   return {
     async searchRoutes(query) {

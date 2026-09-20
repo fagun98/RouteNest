@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-07-22T00:30:00Z",
+  "storeReadyBuildDefault": false,
+  "adapters": [
+    {
+      "siteId": "osmapp",
+      "enableFlag": "VITE_ENABLE_OSMAPP_ADAPTER",
+      "releaseFlag": "VITE_OSMAPP_PUBLIC_RELEASE_CLEARED",
+      "publicReleaseCleared": false,
+      "writtenApprovalReceived": false
+    },
+    {
+      "siteId": "wheelmap",
+      "enableFlag": "VITE_ENABLE_WHEELMAP_ADAPTER",
+      "releaseFlag": "VITE_WHEELMAP_PUBLIC_RELEASE_CLEARED",
+      "publicReleaseCleared": false,
+      "writtenApprovalReceived": false
+    },
+    {
+      "siteId": "openstreetbrowser",
+      "enableFlag": "VITE_ENABLE_OPENSTREETBROWSER_ADAPTER",
+      "releaseFlag": "VITE_OPENSTREETBROWSER_PUBLIC_RELEASE_CLEARED",
+      "publicReleaseCleared": false,
+      "writtenApprovalReceived": false
+    },
+    {
+      "siteId": "openstreetmap",
+      "enableFlag": "VITE_ENABLE_OPENSTREETMAP_ADAPTER",
+      "releaseFlag": "VITE_OPENSTREETMAP_PUBLIC_RELEASE_CLEARED",
+      "publicReleaseCleared": false,
+      "writtenApprovalReceived": false
+    },
+    {
+      "siteId": "openrailwaymap",
+      "enableFlag": "VITE_ENABLE_OPENRAILWAYMAP_ADAPTER",
+      "releaseFlag": "VITE_OPENRAILWAYMAP_PUBLIC_RELEASE_CLEARED",
+      "publicReleaseCleared": false,
+      "writtenApprovalReceived": false
+    }
+  ]
+}

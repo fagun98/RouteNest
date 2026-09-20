@@ -1,5 +1,6 @@
 export const RIGHTMOVE_ORIGIN_PATTERN =
   "https://www.rightmove.co.uk/*" as const;
+import { siteIdForUrl } from "@extension/adapters/shared/permission-gate";
 
 export function rightmovePageKind(url: URL) {
   if (url.hostname !== "www.rightmove.co.uk") return "unsupported" as const;
@@ -16,11 +17,18 @@ export function rightmovePageKind(url: URL) {
 }
 
 export function sandboxMatches(url: URL): boolean {
-  return url.origin === "http://127.0.0.1:4173" && url.pathname.startsWith("/");
+  return (
+    url.origin === "http://127.0.0.1:4173" &&
+    !url.pathname.startsWith("/adapters/")
+  );
 }
 
 export function isSupportedUrl(url: URL): boolean {
-  return sandboxMatches(url) || rightmovePageKind(url) !== "unsupported";
+  return (
+    sandboxMatches(url) ||
+    rightmovePageKind(url) !== "unsupported" ||
+    siteIdForUrl(url) !== null
+  );
 }
 
 export function canInjectRightmove(options: {

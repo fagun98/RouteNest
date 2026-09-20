@@ -20,29 +20,70 @@ function publicSupabaseOrigin(env: ManifestEnvironment): string | null {
   return `${url.origin}/*`;
 }
 
+const adapterReleaseGates = [
+  [
+    "OsmAPP",
+    "VITE_ENABLE_OSMAPP_ADAPTER",
+    "VITE_OSMAPP_PUBLIC_RELEASE_CLEARED",
+  ],
+  [
+    "Wheelmap",
+    "VITE_ENABLE_WHEELMAP_ADAPTER",
+    "VITE_WHEELMAP_PUBLIC_RELEASE_CLEARED",
+  ],
+  [
+    "OpenStreetBrowser",
+    "VITE_ENABLE_OPENSTREETBROWSER_ADAPTER",
+    "VITE_OPENSTREETBROWSER_PUBLIC_RELEASE_CLEARED",
+  ],
+  [
+    "OpenStreetMap",
+    "VITE_ENABLE_OPENSTREETMAP_ADAPTER",
+    "VITE_OPENSTREETMAP_PUBLIC_RELEASE_CLEARED",
+  ],
+  [
+    "OpenRailwayMap",
+    "VITE_ENABLE_OPENRAILWAYMAP_ADAPTER",
+    "VITE_OPENRAILWAYMAP_PUBLIC_RELEASE_CLEARED",
+  ],
+] as const;
+
 export function createManifest({ mode, env }: ManifestBuildOptions) {
   const isDevelopment = mode === "development";
+  const storeReadyBuild = enabled(env.VITE_STORE_READY_BUILD, false);
   const rightmoveEnabled = enabled(env.VITE_ENABLE_RIGHTMOVE_ADAPTER, false);
   const permissionCleared = enabled(
     env.VITE_RIGHTMOVE_PERMISSION_CLEARED,
     false,
   );
-  const sandboxEnabled = enabled(env.VITE_ENABLE_SANDBOX_ADAPTER, true);
+  const sandboxEnabled = enabled(
+    env.VITE_ENABLE_SANDBOX_ADAPTER,
+    !storeReadyBuild,
+  );
   if (!isDevelopment && rightmoveEnabled && !permissionCleared) {
     throw new Error(
       "Production Rightmove builds require VITE_RIGHTMOVE_PERMISSION_CLEARED=true",
     );
   }
+  if (storeReadyBuild) {
+    const blocked = adapterReleaseGates
+      .filter(
+        ([, enableKey, clearanceKey]) =>
+          enabled(env[enableKey], true) && !enabled(env[clearanceKey], false),
+      )
+      .map(([name]) => name);
+    if (blocked.length) {
+      throw new Error(
+        `Store-ready build blocked: public release clearance is missing for ${blocked.join(", ")}`,
+      );
+    }
+  }
 
   const sandboxPattern = "http://127.0.0.1:4173/*";
   const rightmovePattern = "https://www.rightmove.co.uk/*";
-  const contentMatches = [
-    ...(sandboxEnabled ? [sandboxPattern] : []),
-    ...(isDevelopment && rightmoveEnabled ? [rightmovePattern] : []),
-  ];
+  const contentMatches = [...(sandboxEnabled ? [sandboxPattern] : [])];
   const hostPermissions = [
     ...(sandboxEnabled ? [sandboxPattern] : []),
-    ...(isDevelopment && rightmoveEnabled ? [rightmovePattern] : []),
     ...(publicSupabaseOrigin(env) ? [publicSupabaseOrigin(env)!] : []),
   ];
   const connectSources = [
@@ -64,7 +105,20 @@ export function createManifest({ mode, env }: ManifestBuildOptions) {
     minimum_chrome_version: "114",
     permissions: ["storage", "sidePanel", "scripting", "tabs"],
     host_permissions: hostPermissions,
-    optional_host_permissions: [rightmovePattern],
+    optional_host_permissions: [
+      rightmovePattern,
+      "https://osmapp.org/*",
+      "https://www.osmapp.org/*",
+      "https://wheelmap.org/*",
+      "https://www.wheelmap.org/*",
+      "https://openstreetbrowser.org/*",
+      "https://www.openstreetbrowser.org/*",
+      "https://openstreetmap.org/*",
+      "https://www.openstreetmap.org/*",
+      "https://openrailwaymap.org/*",
+      "https://www.openrailwaymap.org/*",
+      "https://openrailwaymap.app/*",
+    ],
     background: {
       service_worker: "background.js",
       type: "module",

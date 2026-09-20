@@ -4,7 +4,7 @@ NPM ?= ./scripts/npm-command.sh
 VENV := .venv
 PY := $(VENV)/bin/python
 
-.PHONY: setup env db-check db-migrate sync-bus-routes sync-route verify-database verify-demo lint typecheck test e2e build check dev secret-scan extension-setup extension-dev extension-build extension-package extension-test extension-e2e extension-check extension-clean
+.PHONY: setup env db-check db-migrate sync-bus-routes sync-route verify-database verify-demo lint typecheck test e2e build check dev secret-scan extension-setup extension-dev extension-build extension-package extension-package-local extension-test extension-e2e extension-check extension-clean adapters-dev adapters-build adapters-check adapters-test adapters-e2e adapter-test
 
 setup:
 	$(NPM) install --ignore-scripts --no-audit --no-fund
@@ -82,6 +82,22 @@ extension-build:
 
 extension-package: extension-build
 	$(PYTHON) scripts/package_extension.py
+
+extension-package-local: extension-package
+
+adapters-dev: extension-dev
+
+adapters-build: extension-build
+
+adapters-check: extension-check
+
+adapters-test: extension-test
+
+adapters-e2e: extension-e2e
+
+adapter-test:
+	@case " osmapp wheelmap openstreetbrowser openstreetmap openrailwaymap " in *" $(SITE) "*) ;; *) echo "SITE must be one of: osmapp wheelmap openstreetbrowser openstreetmap openrailwaymap" >&2; exit 2;; esac
+	$(NPM) run extension:test -- --testNamePattern "$(SITE) adapter"
 
 extension-test:
 	$(NPM) run extension:test

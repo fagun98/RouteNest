@@ -3,6 +3,20 @@ import "./styles.css";
 const app = document.querySelector<HTMLDivElement>("#app");
 if (!app) throw new Error("Sandbox root is missing");
 
+const adapterMatch = location.pathname.match(
+  /^\/adapters\/(osmapp|wheelmap|openstreetbrowser|openstreetmap|openrailwaymap)(?:\/|$)/,
+);
+const adapterSite = adapterMatch?.[1] ?? null;
+const adapterLabels: Record<string, string> = {
+  osmapp: "OsmAPP adapter",
+  wheelmap: "Wheelmap adapter",
+  openstreetbrowser: "OpenStreetBrowser adapter",
+  openstreetmap: "OpenStreetMap adapter",
+  openrailwaymap: "OpenRailwayMap adapter",
+};
+document.documentElement.dataset.routenestAdapterSite =
+  adapterSite ?? "sandbox";
+
 app.innerHTML = `
   <div class="simulator" data-routenest-simulator>
     <header>
@@ -15,7 +29,7 @@ app.innerHTML = `
     <main>
       <aside>
         <p class="eyebrow">Local test fixture</p>
-        <h1>Property-map simulator</h1>
+        <h1>${adapterSite ? adapterLabels[adapterSite] : "Property-map simulator"}</h1>
         <p>
           A neutral RouteNest-owned page for testing map overlays. It contains no
           third-party property content or assets.
@@ -60,8 +74,19 @@ const status = document.querySelector<HTMLOutputElement>("[data-status]")!;
 
 function createMap() {
   const map = document.createElement("div");
-  map.className = "simulated-map";
-  map.dataset.routenestSandboxMap = "true";
+  const libraryClass =
+    adapterSite === "osmapp"
+      ? "maplibregl-map"
+      : adapterSite
+        ? "leaflet-container"
+        : "";
+  map.className = `simulated-map ${libraryClass}`.trim();
+  if (adapterSite) {
+    map.dataset.routenestAdapterMap = "true";
+    map.dataset.adapterSite = adapterSite;
+  } else {
+    map.dataset.routenestSandboxMap = "true";
+  }
   map.dataset.centerLongitude = "-0.1278";
   map.dataset.centerLatitude = "51.5074";
   map.dataset.zoom = "11";
@@ -78,12 +103,17 @@ function createMap() {
 }
 
 function map(): HTMLElement | null {
-  return mapSlot.querySelector<HTMLElement>("[data-routenest-sandbox-map]");
+  return mapSlot.querySelector<HTMLElement>(
+    "[data-routenest-adapter-map], [data-routenest-sandbox-map]",
+  );
 }
 
 function publishViewport(element: HTMLElement) {
   element.dispatchEvent(
     new CustomEvent("routenest:sandbox-viewport", { bubbles: true }),
+  );
+  element.dispatchEvent(
+    new CustomEvent("routenest:fixture-viewport", { bubbles: true }),
   );
 }
 
@@ -158,7 +188,13 @@ simulator.addEventListener("click", (event) => {
       status.value = "Narrow layout toggled";
       break;
     case "spa":
-      history.pushState({}, "", `/map/${Date.now()}`);
+      history.pushState(
+        {},
+        "",
+        adapterSite
+          ? `/adapters/${adapterSite}/map/${Date.now()}`
+          : `/map/${Date.now()}`,
+      );
       mapSlot.replaceChildren(createMap());
       window.dispatchEvent(new CustomEvent("routenest:navigation"));
       status.value = "SPA navigation simulated";

@@ -51,13 +51,13 @@ Copy `apps/chrome-extension/.env.example` to the ignored `apps/chrome-extension/
 ```env
 VITE_SUPABASE_URL=
 VITE_SUPABASE_PUBLISHABLE_KEY=
-VITE_ROUTE_DATA_SOURCE=fixture
+VITE_ROUTE_DATA_SOURCE=supabase
 VITE_ENABLE_SANDBOX_ADAPTER=true
 VITE_ENABLE_RIGHTMOVE_ADAPTER=false
 VITE_RIGHTMOVE_PERMISSION_CLEARED=false
 ```
 
-Only the Supabase URL and publishable browser key may be supplied. Never put a TfL key, service-role key, database URL, password, or authorization header in extension configuration. Development defaults to fixture data; production uses public Supabase configuration when present and otherwise retains a deterministic fixture fallback for the local prototype.
+Only the Supabase URL and publishable browser key may be supplied. Never put a TfL key, service-role key, database URL, password, or authorization header in extension configuration. Development and production default to the public Supabase RPC client; fixture mode must be selected explicitly for isolated offline testing.
 
 The permission-cleared flag is an engineering gate, not proof of consent. A production build fails when Rightmove is enabled but that flag is false.
 

@@ -23,7 +23,13 @@ function routePaths(collections: RouteCollections) {
     WIDTH,
     HEIGHT,
     24,
-  ) ?? { center: [-0.1278, 51.5074] as [number, number], zoom: 10.5 };
+  ) ?? {
+    center: [-0.1278, 51.5074] as [number, number],
+    zoom: 10.5,
+    bearing: 0,
+    pitch: 0,
+    timestamp: 0,
+  };
   return collections.lines.features.flatMap((feature) =>
     geometryLines(feature.geometry).map((line, index) => ({
       id: `${String(feature.id)}-${index}`,
@@ -60,6 +66,9 @@ export function CompanionMap({
       fitViewport(allLinePositions(collections), WIDTH, HEIGHT, 24) ?? {
         center: [-0.1278, 51.5074] as [number, number],
         zoom: 10.5,
+        bearing: 0,
+        pitch: 0,
+        timestamp: 0,
       },
     [collections],
   );

@@ -36,6 +36,10 @@ describe("SVG route overlay", () => {
       container,
       viewport: {
         center: [-0.12, 51.5],
+        zoom: 11,
+        bearing: 0,
+        pitch: 0,
+        timestamp: 0,
         bounds: { west: -0.3, south: 51.35, east: 0.1, north: 51.65 },
       },
       state: {

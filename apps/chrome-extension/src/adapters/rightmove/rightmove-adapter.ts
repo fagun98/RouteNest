@@ -1,9 +1,10 @@
 import type {
-  AdapterDetectionResult,
+  AdapterInspection,
+  MapDetectionResult,
   MapViewport,
-  OverlayHandle,
-  OverlayMountOptions,
+  MountedOverlay,
   SiteMapAdapter,
+  Unsubscribe,
 } from "../site-adapter";
 import {
   findRightmoveMap,
@@ -12,7 +13,7 @@ import {
   RIGHTMOVE_SEARCH_PATH,
 } from "./signatures";
 
-class CompanionOnlyHandle implements OverlayHandle {
+class CompanionOnlyHandle implements MountedOverlay {
   updateState() {}
   updateViewport() {}
   fitSelectedRoutes() {}
@@ -30,8 +31,9 @@ class CompanionOnlyHandle implements OverlayHandle {
 }
 
 export class RightmoveAdapter implements SiteMapAdapter {
-  readonly siteId = "rightmove";
+  readonly id = "rightmove";
   readonly displayName = "Rightmove";
+  readonly supportedHosts = ["www.rightmove.co.uk"] as const;
 
   matches(url: URL): boolean {
     return (
@@ -42,42 +44,61 @@ export class RightmoveAdapter implements SiteMapAdapter {
     );
   }
 
-  async detect(): Promise<AdapterDetectionResult> {
-    const url = new URL(location.href);
-    if (RIGHTMOVE_PROPERTY_PATH.test(url.pathname)) {
-      return {
-        supported: false,
-        pageKind: "property-detail",
-        mapFound: false,
-        integrationMode: "unsupported",
-        warnings: ["RouteNest does not run on property-detail pages."],
-      };
-    }
-    if (RIGHTMOVE_SEARCH_PATH.test(url.pathname)) {
-      return {
-        supported: true,
-        pageKind: "search-results",
-        mapFound: false,
-        integrationMode: "companion-map",
-        warnings: ["Open Rightmove Map view to display bus routes."],
-      };
-    }
-    const map = findRightmoveMap();
+  async detectMap(): Promise<MapDetectionResult> {
+    const container = findRightmoveMap();
     return {
-      supported: RIGHTMOVE_MAP_PATH.test(url.pathname),
-      pageKind: RIGHTMOVE_MAP_PATH.test(url.pathname) ? "map" : "unsupported",
-      mapFound: Boolean(map),
-      integrationMode: "companion-map",
-      warnings: map
-        ? [
-            "Written permission has not been supplied; routes remain in the companion map.",
-          ]
-        : ["RouteNest could not find the map."],
+      container,
+      mapFound: Boolean(container),
+      iframeStatus: container?.querySelector("iframe") ? "unknown" : "none",
+      candidateCount: container ? 1 : 0,
+      warnings: container ? [] : ["RouteNest could not find the map."],
     };
   }
 
-  async mount(options: OverlayMountOptions): Promise<OverlayHandle> {
-    void options;
+  async inspectPage(): Promise<AdapterInspection> {
+    const url = new URL(location.href);
+    const property = RIGHTMOVE_PROPERTY_PATH.test(url.pathname);
+    const search = RIGHTMOVE_SEARCH_PATH.test(url.pathname);
+    const mapPage = RIGHTMOVE_MAP_PATH.test(url.pathname);
+    const detection = await this.detectMap();
+    return {
+      siteId: this.id,
+      supportedPage: !property && (search || mapPage),
+      pageKind: property
+        ? "property-detail"
+        : search
+          ? "search-results"
+          : mapPage
+            ? "map"
+            : "unsupported",
+      mapFound: detection.mapFound,
+      mapContainerFound: detection.mapFound,
+      mapLibrary: "unknown",
+      integrationMode: property ? "unsupported" : "companion-map",
+      viewportSource: "unavailable-without-host-api",
+      iframeStatus: detection.iframeStatus,
+      warnings: property
+        ? ["RouteNest does not run on property-detail pages."]
+        : search
+          ? ["Open Rightmove Map view to display bus routes."]
+          : [
+              "Written permission has not been supplied; routes remain in the companion map.",
+            ],
+    };
+  }
+
+  async detect() {
+    const inspection = await this.inspectPage();
+    return {
+      supported: inspection.supportedPage,
+      pageKind: inspection.pageKind,
+      mapFound: inspection.mapFound,
+      integrationMode: inspection.integrationMode,
+      warnings: inspection.warnings,
+    };
+  }
+
+  async mountOverlay(): Promise<MountedOverlay> {
     return new CompanionOnlyHandle();
   }
 
@@ -85,8 +106,12 @@ export class RightmoveAdapter implements SiteMapAdapter {
     return null;
   }
 
-  async subscribeViewport(): Promise<() => void> {
+  async subscribeViewport(): Promise<Unsubscribe> {
     return () => undefined;
+  }
+
+  async refreshDetection(): Promise<void> {
+    await this.detectMap();
   }
 
   async destroy(): Promise<void> {}

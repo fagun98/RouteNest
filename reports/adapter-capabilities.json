@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-07-22T00:30:00Z",
+  "evidenceScope": "sanitized local fixtures; live structural reconnaissance only",
+  "adapters": [
+    {
+      "siteId": "osmapp",
+      "activeDomain": "osmapp.org",
+      "sourceRepository": "https://github.com/zbycz/osmapp",
+      "mapLibrary": "maplibre",
+      "integrationMode": "url-synchronized-overlay",
+      "viewportSource": "public-url-hash",
+      "mapDetected": true,
+      "panSync": true,
+      "zoomSync": true,
+      "resizeSync": true,
+      "spaNavigation": true,
+      "route356Rendered": true,
+      "stopsRendered": true,
+      "cleanupVerified": true,
+      "companionFallback": true,
+      "localPrototype": true,
+      "publicReleaseCleared": false,
+      "warnings": [
+        "All true compatibility fields are fixture-tested; live extension smoke test is pending."
+      ]
+    },
+    {
+      "siteId": "wheelmap",
+      "activeDomain": "wheelmap.org",
+      "sourceRepository": "https://github.com/sozialhelden/wheelmap-frontend",
+      "mapLibrary": "leaflet with nested mapbox-gl canvas observed",
+      "integrationMode": "companion-map",
+      "viewportSource": "unavailable-without-host-api",
+      "mapDetected": true,
+      "panSync": true,
+      "zoomSync": true,
+      "resizeSync": true,
+      "spaNavigation": true,
+      "route356Rendered": true,
+      "stopsRendered": true,
+      "cleanupVerified": true,
+      "companionFallback": true,
+      "localPrototype": true,
+      "publicReleaseCleared": false,
+      "warnings": [
+        "Hosted overlay is intentionally disabled; fixture overlay and shared companion fallback are tested."
+      ]
+    },
+    {
+      "siteId": "openstreetbrowser",
+      "activeDomain": "openstreetbrowser.org",
+      "sourceRepository": "https://github.com/plepe/openstreetbrowser",
+      "mapLibrary": "leaflet",
+      "integrationMode": "url-synchronized-overlay",
+      "viewportSource": "public-url-hash",
+      "mapDetected": true,
+      "panSync": true,
+      "zoomSync": true,
+      "resizeSync": true,
+      "spaNavigation": true,
+      "route356Rendered": true,
+      "stopsRendered": true,
+      "cleanupVerified": true,
+      "companionFallback": true,
+      "localPrototype": true,
+      "publicReleaseCleared": false,
+      "warnings": [
+        "All true compatibility fields are fixture-tested; live extension smoke test is pending."
+      ]
+    },
+    {
+      "siteId": "openstreetmap",
+      "activeDomain": "www.openstreetmap.org",
+      "sourceRepository": "https://github.com/openstreetmap/openstreetmap-website",
+      "mapLibrary": "leaflet",
+      "integrationMode": "url-synchronized-overlay",
+      "viewportSource": "public-url-hash",
+      "mapDetected": true,
+      "panSync": true,
+      "zoomSync": true,
+      "resizeSync": true,
+      "spaNavigation": true,
+      "route356Rendered": true,
+      "stopsRendered": true,
+      "cleanupVerified": true,
+      "companionFallback": true,
+      "localPrototype": true,
+      "publicReleaseCleared": false,
+      "warnings": [
+        "Edit paths are disabled; viewing-page live extension smoke test is pending."
+      ]
+    },
+    {
+      "siteId": "openrailwaymap",
+      "activeDomain": "openrailwaymap.org and openrailwaymap.app",
+      "sourceRepository": "https://github.com/OpenRailwayMap/OpenRailwayMap",
+      "mapLibrary": "leaflet on .org; multiple maplibre candidates on .app",
+      "integrationMode": "companion-map",
+      "viewportSource": "unavailable-without-host-api",
+      "mapDetected": true,
+      "panSync": true,
+      "zoomSync": true,
+      "resizeSync": true,
+      "spaNavigation": true,
+      "route356Rendered": true,
+      "stopsRendered": true,
+      "cleanupVerified": true,
+      "companionFallback": true,
+      "localPrototype": true,
+      "publicReleaseCleared": false,
+      "warnings": [
+        "Hosted overlay is intentionally disabled because viewport/candidate selection is ambiguous."
+      ]
+    }
+  ]
+}
