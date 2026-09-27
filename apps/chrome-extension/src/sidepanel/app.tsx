@@ -24,7 +24,7 @@ import {
   SUPPORTED_SITE_IDS,
 } from "@extension/adapters/shared/permission-gate";
 import type { SiteId, SupportedSiteId } from "@extension/adapters/site-adapter";
-import { CompanionMap } from "./companion-map";
+import { CompanionMap, reliableCompanionViewport } from "./companion-map";
 
 const unsupportedStatus: TabStatus = {
   tabId: null,
@@ -48,6 +48,19 @@ function statusLabel(status: TabStatus): string {
   }
   if (status.siteId === "rightmove" && status.mapFound) {
     return "Rightmove map detected";
+  }
+  if (status.siteId === "generic") {
+    if (status.overlayMounted)
+      return `${status.mapLibrary ?? "Map"} detected — Overlay active`;
+    if (
+      reliableCompanionViewport(status.viewport, "following") &&
+      status.capabilities?.viewportReadable
+    ) {
+      return `${status.mapLibrary ?? "Map"} detected — Following website`;
+    }
+    return status.mapFound
+      ? `${status.mapLibrary ?? "Map"} detected — Companion map mode`
+      : "Scanning page for a compatible map";
   }
   if (
     status.siteId &&
@@ -108,7 +121,8 @@ export function SidePanelApp() {
       }
     };
     chrome.runtime.onMessage.addListener(listener);
-    void sendRuntimeMessage("PANEL_READY", {})
+    void sendRuntimeMessage("ACTIVATE_CURRENT_TAB", {})
+      .then(() => sendRuntimeMessage("PANEL_READY", {}))
       .then((message) => mounted && applyMessage(message))
       .catch(() => mounted && setError("RouteNest could not start."));
     return () => {
@@ -465,14 +479,16 @@ export function SidePanelApp() {
             />
             Show stops
           </label>
-          <button
-            disabled={state.routes.length === 0}
-            onClick={() =>
-              void mutate(createMessage("FIT_SELECTED_ROUTES", {}))
-            }
-          >
-            Fit routes
-          </button>
+          {!showCompanion ? (
+            <button
+              disabled={state.routes.length === 0}
+              onClick={() =>
+                void mutate(createMessage("FIT_SELECTED_ROUTES", {}))
+              }
+            >
+              Fit routes
+            </button>
+          ) : null}
         </div>
       </section>
 
@@ -481,6 +497,10 @@ export function SidePanelApp() {
           routes={routes}
           selected={state.routes}
           showStops={state.showStops}
+          hostViewport={status.viewport}
+          mode={
+            status.capabilities?.viewportReadable ? "following" : "independent"
+          }
         />
       ) : null}
 

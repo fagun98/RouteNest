@@ -2,6 +2,9 @@ import type { MapLibrary } from "../contracts/site-map-adapter";
 
 export function detectMapLibrary(container: HTMLElement | null): MapLibrary {
   if (!container) return "unknown";
+  if (container.matches(".gm-style") || container.querySelector(".gm-style")) {
+    return "google-maps";
+  }
   if (
     container.matches(".maplibregl-map") ||
     container.querySelector(".maplibregl-canvas-container")

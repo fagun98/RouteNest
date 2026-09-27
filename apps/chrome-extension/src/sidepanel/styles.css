@@ -446,38 +446,91 @@ button:disabled {
 .companion-map {
   display: block;
   width: 100%;
+  height: 250px;
   border-radius: 12px;
+  background: #e9f2f0;
 }
 
-.companion-map path,
-.companion-map circle {
-  vector-effect: non-scaling-stroke;
+.companion-map-frame {
+  position: relative;
+  min-height: 250px;
+  overflow: hidden;
+  border: 1px solid #d5e1df;
+  border-radius: 12px;
+  background: #e9f2f0;
 }
 
-.companion-casing,
-.companion-line {
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+.companion-map .maplibregl-ctrl-group {
+  overflow: hidden;
+  border: 1px solid rgb(12 42 59 / 12%);
+  border-radius: 8px;
+  box-shadow: 0 2px 9px rgb(12 42 59 / 14%);
 }
 
-.companion-casing {
-  stroke: white;
-  stroke-width: 7;
+.companion-map .maplibregl-ctrl-attrib {
+  color: #405c66;
+  font-size: 8px;
 }
 
-.companion-line {
-  stroke-width: 4;
-}
-
-.companion-line.outbound {
-  stroke-dasharray: 7 5;
-}
-
-.map-empty {
-  fill: #526e78;
+.companion-map-message,
+.companion-map-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  color: #526e78;
+  background: rgb(233 242 240 / 92%);
   font-size: 11px;
-  font-weight: 650;
+  font-weight: 700;
+  text-align: center;
+}
+
+.companion-map-empty {
+  inset: auto 50% 14px auto;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 92%);
+  box-shadow: 0 2px 9px rgb(12 42 59 / 12%);
+  transform: translateX(50%);
+}
+
+.companion-map-error {
+  flex-direction: column;
+  gap: 9px;
+  color: #7f291e;
+  background: rgb(255 240 237 / 96%);
+}
+
+.companion-map-error button,
+.companion-map-actions button {
+  min-height: 30px;
+  border: 1px solid #b9ceca;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 9px;
+  font-weight: 750;
+}
+
+.companion-map-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-top: 8px;
+}
+
+.companion-map-actions button {
+  padding: 0 10px;
+}
+
+.companion-map-note {
+  margin: 8px 0 0;
+  color: #607982;
+  font-size: 9px;
+  line-height: 1.4;
 }
 
 .panel-error {

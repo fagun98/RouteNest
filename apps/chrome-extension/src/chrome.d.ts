@@ -95,6 +95,7 @@ declare const chrome: {
     executeScript(options: {
       target: { tabId: number; allFrames?: boolean };
       files: string[];
+      world?: "ISOLATED" | "MAIN";
     }): Promise<unknown[]>;
   };
 };

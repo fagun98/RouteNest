@@ -20,7 +20,7 @@ export type SupportedSiteId =
   | "openstreetmap"
   | "openrailwaymap";
 
-export type SiteId = SupportedSiteId | "sandbox" | "rightmove";
+export type SiteId = SupportedSiteId | "generic" | "sandbox" | "rightmove";
 
 export type OverlayRouteState = {
   routes: RouteMapResponse[];
@@ -32,6 +32,9 @@ export type OverlayMountContext = {
   container: HTMLElement;
   viewport: MapViewport;
   state: OverlayRouteState;
+  project?: (
+    positions: Array<[number, number]>,
+  ) => Promise<Array<[number, number]> | null>;
 };
 
 export type OverlayDiagnostics = {
@@ -44,7 +47,7 @@ export type OverlayDiagnostics = {
   mapInstanceCount?: number;
   routeCount?: number;
   stopCount?: number;
-  renderMode?: "maplibre" | "svg-fallback";
+  renderMode?: "maplibre" | "svg-fallback" | "host-projection";
   lastViewportEvent?: number;
   pixelDrift?: number | null;
 };

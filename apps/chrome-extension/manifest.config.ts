@@ -84,10 +84,12 @@ export function createManifest({ mode, env }: ManifestBuildOptions) {
   const contentMatches = [...(sandboxEnabled ? [sandboxPattern] : [])];
   const hostPermissions = [
     ...(sandboxEnabled ? [sandboxPattern] : []),
+    "https://tiles.openfreemap.org/*",
     ...(publicSupabaseOrigin(env) ? [publicSupabaseOrigin(env)!] : []),
   ];
   const connectSources = [
     "'self'",
+    "https://tiles.openfreemap.org",
     ...(publicSupabaseOrigin(env)
       ? [publicSupabaseOrigin(env)!.replace("/*", "")]
       : []),
@@ -103,7 +105,7 @@ export function createManifest({ mode, env }: ManifestBuildOptions) {
     description:
       "Search and compare London bus routes in a private companion panel.",
     minimum_chrome_version: "114",
-    permissions: ["storage", "sidePanel", "scripting", "tabs"],
+    permissions: ["storage", "sidePanel", "scripting", "tabs", "activeTab"],
     host_permissions: hostPermissions,
     optional_host_permissions: [
       rightmovePattern,
@@ -144,6 +146,12 @@ export function createManifest({ mode, env }: ManifestBuildOptions) {
           content_scripts: [
             {
               matches: contentMatches,
+              js: ["bridge.js"],
+              run_at: "document_start",
+              world: "MAIN",
+            },
+            {
+              matches: contentMatches,
               js: ["content.js"],
               run_at: "document_idle",
             },
@@ -151,7 +159,7 @@ export function createManifest({ mode, env }: ManifestBuildOptions) {
         }
       : {}),
     content_security_policy: {
-      extension_pages: `script-src 'self'; object-src 'none'; connect-src ${connectSources.join(" ")}`,
+      extension_pages: `script-src 'self'; worker-src 'self'; object-src 'none'; connect-src ${connectSources.join(" ")}`,
     },
   };
 }

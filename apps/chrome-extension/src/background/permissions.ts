@@ -19,7 +19,8 @@ export function rightmovePageKind(url: URL) {
 export function sandboxMatches(url: URL): boolean {
   return (
     url.origin === "http://127.0.0.1:4173" &&
-    !url.pathname.startsWith("/adapters/")
+    !url.pathname.startsWith("/adapters/") &&
+    !url.pathname.startsWith("/engines/")
   );
 }
 

@@ -7,6 +7,10 @@ const adapterMatch = location.pathname.match(
   /^\/adapters\/(osmapp|wheelmap|openstreetbrowser|openstreetmap|openrailwaymap)(?:\/|$)/,
 );
 const adapterSite = adapterMatch?.[1] ?? null;
+const engineMatch = location.pathname.match(
+  /^\/engines\/(leaflet|maplibre|google-maps|openlayers)(?:\/|$)/,
+);
+const engine = engineMatch?.[1] ?? null;
 const adapterLabels: Record<string, string> = {
   osmapp: "OsmAPP adapter",
   wheelmap: "Wheelmap adapter",
@@ -31,7 +35,7 @@ app.innerHTML = `
         <p class="eyebrow">Local test fixture</p>
         <h1>${adapterSite ? adapterLabels[adapterSite] : "Property-map simulator"}</h1>
         <p>
-          A neutral RouteNest-owned page for testing map overlays. It contains no
+          A neutral RouteNest-owned page for testing map overlays${engine ? ` with a ${engine} API test double` : ""}. It contains no
           third-party property content or assets.
         </p>
         <div class="filters" aria-label="Decorative search controls">
@@ -75,11 +79,19 @@ const status = document.querySelector<HTMLOutputElement>("[data-status]")!;
 function createMap() {
   const map = document.createElement("div");
   const libraryClass =
-    adapterSite === "osmapp"
-      ? "maplibregl-map"
-      : adapterSite
-        ? "leaflet-container"
-        : "";
+    engine === "leaflet"
+      ? "leaflet-container"
+      : engine === "maplibre"
+        ? "maplibregl-map"
+        : engine === "google-maps"
+          ? "gm-style"
+          : engine === "openlayers"
+            ? "ol-viewport"
+            : adapterSite === "osmapp"
+              ? "maplibregl-map"
+              : adapterSite
+                ? "leaflet-container"
+                : "";
   map.className = `simulated-map ${libraryClass}`.trim();
   if (adapterSite) {
     map.dataset.routenestAdapterMap = "true";
@@ -102,6 +114,127 @@ function createMap() {
   return map;
 }
 
+type ViewportListener = () => void;
+const engineListeners = new Set<ViewportListener>();
+
+function fixtureCenter(): [number, number] {
+  const element = map();
+  return [
+    Number(element?.dataset.centerLongitude ?? -0.1278),
+    Number(element?.dataset.centerLatitude ?? 51.5074),
+  ];
+}
+
+function projectToContainer([longitude, latitude]: [number, number]) {
+  const element = map();
+  const [centerLongitude, centerLatitude] = fixtureCenter();
+  const zoom = Number(element?.dataset.zoom ?? 11);
+  const scale = (256 * 2 ** zoom) / 360;
+  return {
+    x:
+      (element?.clientWidth ?? 800) / 2 + (longitude - centerLongitude) * scale,
+    y: (element?.clientHeight ?? 600) / 2 - (latitude - centerLatitude) * scale,
+  };
+}
+
+function installEngineDouble() {
+  if (!engine) return;
+  const scope = window as typeof window & {
+    map?: unknown;
+    olMap?: unknown;
+    google?: unknown;
+  };
+  const element = map()!;
+  const on = (_event: string, callback: ViewportListener) => {
+    engineListeners.add(callback);
+    return { remove: () => engineListeners.delete(callback) };
+  };
+  if (engine === "leaflet") {
+    scope.map = {
+      getContainer: () => element,
+      getCenter: () => ({ lng: fixtureCenter()[0], lat: fixtureCenter()[1] }),
+      getZoom: () => Number(element.dataset.zoom),
+      latLngToContainerPoint: ([latitude, longitude]: [number, number]) =>
+        projectToContainer([longitude, latitude]),
+      on,
+      off: (_event: string, callback: ViewportListener) =>
+        engineListeners.delete(callback),
+    };
+  } else if (engine === "maplibre") {
+    scope.map = {
+      getContainer: () => element,
+      getCanvasContainer: () => element,
+      getCenter: () => ({ lng: fixtureCenter()[0], lat: fixtureCenter()[1] }),
+      getZoom: () => Number(element.dataset.zoom),
+      getBearing: () => 0,
+      getPitch: () => 0,
+      getProjection: () => ({ type: "mercator" }),
+      getTerrain: () => null,
+      project: projectToContainer,
+      on,
+      off: (_event: string, callback: ViewportListener) =>
+        engineListeners.delete(callback),
+    };
+  } else if (engine === "openlayers") {
+    const view = {
+      getCenter: () => fixtureCenter(),
+      getZoom: () => Number(element.dataset.zoom),
+      getRotation: () => 0,
+      getResolution: () => 0.01,
+      getProjection: () => ({ getCode: () => "EPSG:4326" }),
+      on,
+      un: (_event: string, callback: ViewportListener) =>
+        engineListeners.delete(callback),
+    };
+    scope.olMap = {
+      getTargetElement: () => element,
+      getViewport: () => element,
+      getView: () => view,
+      getPixelFromCoordinate: (coordinate: [number, number]) => {
+        const point = projectToContainer(coordinate);
+        return [point.x, point.y];
+      },
+      on,
+      un: (_event: string, callback: ViewportListener) =>
+        engineListeners.delete(callback),
+    };
+  } else {
+    class LatLng {
+      constructor(
+        private latitude: number,
+        private longitude: number,
+      ) {}
+      lat() {
+        return this.latitude;
+      }
+      lng() {
+        return this.longitude;
+      }
+    }
+    class OverlayView {
+      setMap() {}
+      getProjection() {
+        return {
+          fromLatLngToContainerPixel: (point: LatLng) =>
+            projectToContainer([point.lng(), point.lat()]),
+        };
+      }
+    }
+    scope.google = { maps: { LatLng, OverlayView } };
+    scope.map = {
+      getDiv: () => element,
+      getCenter: () => ({
+        lng: () => fixtureCenter()[0],
+        lat: () => fixtureCenter()[1],
+      }),
+      getZoom: () => Number(element.dataset.zoom),
+      getHeading: () => 0,
+      getTilt: () => 0,
+      addListener: on,
+    };
+  }
+}
+
 function map(): HTMLElement | null {
   return mapSlot.querySelector<HTMLElement>(
     "[data-routenest-adapter-map], [data-routenest-sandbox-map]",
@@ -112,6 +245,7 @@ function publishViewport(element: HTMLElement) {
   element.dispatchEvent(
     new CustomEvent("routenest:sandbox-viewport", { bubbles: true }),
   );
+  for (const listener of engineListeners) listener();
   element.dispatchEvent(
     new CustomEvent("routenest:fixture-viewport", { bubbles: true }),
   );
@@ -138,6 +272,7 @@ function changeViewport(
 }
 
 mapSlot.replaceChildren(createMap());
+installEngineDouble();
 
 simulator.addEventListener("click", (event) => {
   const button = (event.target as Element).closest<HTMLButtonElement>(

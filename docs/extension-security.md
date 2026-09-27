@@ -7,11 +7,13 @@ RouteNest uses Manifest V3, a strict extension-page CSP, locally bundled depende
 - No remote executable code, `eval`, `unsafe-eval`, dynamic remote import, or externally hosted script.
 - No TfL key, Supabase secret/service-role key, password, database URL, cookie, or complete authorization header in source, logs, build, or package.
 - Public route responses and every message crossing a Chrome boundary are validated with Zod/version checks before use.
-- Network access is restricted to the configured HTTPS Supabase origin. TfL synchronization remains server-only.
+- The service worker's route-data requests are restricted to the configured HTTPS Supabase origin; the companion map separately fetches style and tile data from the configured OpenFreeMap service. TfL synchronization remains server-only.
+- MapLibre, its worker, and executable extension code are packaged locally; remote URLs provide map data/style resources only.
+- Generic map inspection requires the user's action in the panel and temporary active-tab access. It targets the top-level document and a bounded set of public map-object handles; no arbitrary object crawling occurs.
 - Rightmove is optional, user-granted, production-gated, and absent from static production content-script matches.
 - No `cookies`, `history`, `webRequest`, debugger, downloads, or `<all_urls>` permission.
 - No private-site API interception, token inspection, DOM content harvesting, analytics, or property-data collection.
-- Overlay CSS is isolated in Shadow DOM and input is pointer-transparent.
+- The main-world bridge has no Chrome APIs and exchanges only validated viewport and coordinate-projection messages with the isolated content script. Overlay CSS is isolated in Shadow DOM and input is pointer-transparent.
 - Observer, listener, animation-frame, and DOM cleanup is explicit and idempotent.
 - Production builds omit source maps; development builds include them for local debugging.
 

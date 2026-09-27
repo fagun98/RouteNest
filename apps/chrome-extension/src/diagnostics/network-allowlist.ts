@@ -1,5 +1,5 @@
 export function extensionNetworkAllowlist(): ReadonlySet<string> {
-  const origins = new Set<string>();
+  const origins = new Set<string>(["https://tiles.openfreemap.org"]);
   if (__ROUTENEST_ROUTE_CONFIG__.dataSource === "supabase") {
     try {
       const url = new URL(__ROUTENEST_ROUTE_CONFIG__.supabaseUrl);

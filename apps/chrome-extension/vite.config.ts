@@ -113,6 +113,27 @@ export default defineConfig(({ mode }) => {
     };
   }
 
+  if (target === "bridge") {
+    return {
+      root: appRoot,
+      publicDir: false,
+      define,
+      resolve,
+      build: {
+        outDir: outputDirectory,
+        emptyOutDir: false,
+        sourcemap: buildMode === "development",
+        minify: buildMode === "production",
+        lib: {
+          entry: path.join(appRoot, "src/page-bridge/index.ts"),
+          formats: ["iife"],
+          name: "RouteNestPageBridge",
+          fileName: () => "bridge.js",
+        },
+      },
+    };
+  }
+
   if (target === "background") {
     return {
       root: appRoot,

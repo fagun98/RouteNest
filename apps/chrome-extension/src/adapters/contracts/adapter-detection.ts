@@ -2,7 +2,12 @@ export type AdapterPageKind =
   "map" | "search-results" | "property-detail" | "edit" | "unsupported";
 
 export type MapLibrary =
-  "maplibre" | "mapbox-gl" | "leaflet" | "openlayers" | "unknown";
+  | "maplibre"
+  | "mapbox-gl"
+  | "leaflet"
+  | "google-maps"
+  | "openlayers"
+  | "unknown";
 
 export type IntegrationMode =
   | "native-host-layer"
@@ -25,6 +30,11 @@ export type AdapterInspection = {
   viewportSource: string;
   iframeStatus: IframeStatus;
   warnings: string[];
+  capabilities?: {
+    instanceAccessible: boolean;
+    viewportReadable: boolean;
+    projectionUsable: boolean;
+  };
 };
 
 export type MapDetectionResult = {

@@ -14,9 +14,13 @@ describe("multi-site manifest gates", () => {
     expect(manifest.host_permissions).not.toContain(
       "https://www.openstreetmap.org/*",
     );
+    expect(manifest.permissions).toContain("activeTab");
+    expect(manifest.host_permissions).toContain(
+      "https://tiles.openfreemap.org/*",
+    );
     expect(
       (manifest.content_scripts ?? []).flatMap((entry) => entry.matches),
-    ).toEqual(["http://127.0.0.1:4173/*"]);
+    ).toEqual(["http://127.0.0.1:4173/*", "http://127.0.0.1:4173/*"]);
   });
 
   it("blocks a store-ready build until every enabled adapter is cleared", () => {

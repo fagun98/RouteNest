@@ -14,7 +14,6 @@ import {
 } from "@extension/messaging/protocol";
 import {
   canInjectRightmove,
-  isSupportedUrl,
   RIGHTMOVE_ORIGIN_PATTERN,
   rightmovePageKind,
   sandboxMatches,
@@ -73,6 +72,30 @@ function isLocalAdapterFixture(url: URL): boolean {
     url.origin === "http://127.0.0.1:4173" &&
     url.pathname.startsWith("/adapters/")
   );
+}
+
+function isInspectableWebUrl(url: URL): boolean {
+  return url.protocol === "http:" || url.protocol === "https:";
+}
+
+function isRightmoveHost(url: URL): boolean {
+  return (
+    url.hostname === "rightmove.co.uk" ||
+    url.hostname.endsWith(".rightmove.co.uk")
+  );
+}
+
+async function injectBridgeAndContent(tabId: number): Promise<void> {
+  await chrome.scripting.executeScript({
+    target: { tabId },
+    files: ["bridge.js"],
+    world: "MAIN",
+  });
+  await chrome.scripting.executeScript({
+    target: { tabId },
+    files: ["content.js"],
+    world: "ISOLATED",
+  });
 }
 
 function hostedPageKind(siteId: SupportedSiteId, url: URL) {
@@ -208,6 +231,22 @@ async function fallbackStatus(tab: ChromeTab | null): Promise<TabStatus> {
               ],
     };
   }
+  if (isInspectableWebUrl(url)) {
+    return {
+      tabId,
+      siteId: "generic",
+      host: url.hostname,
+      pageKind: "map",
+      supported: true,
+      mapFound: false,
+      integrationMode: "companion-map",
+      permissionGranted: false,
+      adapterEnabled: false,
+      mapLibrary: "unknown",
+      viewportSource: "unavailable",
+      warnings: ["Click RouteNest to scan this page for a compatible map."],
+    };
+  }
   return {
     tabId,
     siteId: null,
@@ -280,7 +319,7 @@ async function broadcastRouteData(state: ExtensionState) {
     tabs.flatMap((tab) => {
       if (tab.id === undefined || !tab.url) return [];
       try {
-        return isSupportedUrl(new URL(tab.url))
+        return isInspectableWebUrl(new URL(tab.url))
           ? [sendRouteDataToTab(tab.id, state, routes)]
           : [];
       } catch {
@@ -311,10 +350,7 @@ async function injectIntoActiveTab(
   ) {
     return;
   }
-  await chrome.scripting.executeScript({
-    target: { tabId: tab.id },
-    files: ["content.js"],
-  });
+  await injectBridgeAndContent(tab.id);
   debug(`${siteId} content script initialized after permission grant`);
 }
 
@@ -327,10 +363,7 @@ async function injectAuthorizedTab(tabId: number, url: URL): Promise<void> {
     ) {
       return;
     }
-    await chrome.scripting.executeScript({
-      target: { tabId },
-      files: ["content.js"],
-    });
+    await injectBridgeAndContent(tabId);
     debug(`${siteId} content script restored on navigation`);
     return;
   }
@@ -344,10 +377,7 @@ async function injectAuthorizedTab(tabId: number, url: URL): Promise<void> {
       permissionCleared: __ROUTENEST_FLAGS__.rightmovePermissionCleared,
     });
     if (allowed) {
-      await chrome.scripting.executeScript({
-        target: { tabId },
-        files: ["content.js"],
-      });
+      await injectBridgeAndContent(tabId);
     }
   }
 }
@@ -360,6 +390,25 @@ async function handleMessage(
     case "PANEL_READY":
     case "GET_TAB_STATUS":
       return stateResponse();
+    case "ACTIVATE_CURRENT_TAB": {
+      const tab = await currentTab();
+      if (tab?.id === undefined || !tab.url) return stateResponse();
+      const url = new URL(tab.url);
+      if (isRightmoveHost(url)) {
+        // Rightmove access is handled only by its existing explicit gate.
+        return stateResponse();
+      }
+      const siteId = siteIdForUrl(url);
+      if (siteId && !isLocalAdapterFixture(url)) {
+        if (
+          !adapterBuildEnabled(siteId) ||
+          !(await sitePermissionGranted(siteId))
+        )
+          return stateResponse();
+      }
+      if (isInspectableWebUrl(url)) await injectBridgeAndContent(tab.id);
+      return stateResponse();
+    }
     case "PING": {
       const state = await stateStore.load();
       return createMessage(
@@ -441,7 +490,10 @@ async function handleMessage(
         await chrome.sidePanel.setOptions({
           tabId: sender.tab.id,
           path: "sidepanel.html",
-          enabled: message.payload.supported,
+          enabled:
+            message.payload.siteId === "generic" ||
+            message.payload.integrationMode === "companion-map" ||
+            message.payload.supported,
         });
         void stateResponse()
           .then((nextState) => chrome.runtime.sendMessage(nextState))
@@ -487,7 +539,7 @@ async function configurePanel() {
           chrome.sidePanel.setOptions({
             tabId: tab.id,
             path: "sidepanel.html",
-            enabled: isSupportedUrl(new URL(tab.url)),
+            enabled: isInspectableWebUrl(new URL(tab.url)),
           }),
         ];
       } catch {
@@ -511,7 +563,7 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
     void chrome.sidePanel.setOptions({
       tabId,
       path: "sidepanel.html",
-      enabled: isSupportedUrl(new URL(tab.url)),
+      enabled: isInspectableWebUrl(new URL(tab.url)),
     });
   } catch {
     // Browser-internal URLs are unsupported.

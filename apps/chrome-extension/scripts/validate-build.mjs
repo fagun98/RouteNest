@@ -9,6 +9,8 @@ const requiredFiles = [
   "manifest.json",
   "background.js",
   "content.js",
+  "bridge.js",
+  "maplibre-gl-csp-worker.js",
   "sidepanel.html",
   "icons/icon-16.png",
   "icons/icon-32.png",
@@ -43,6 +45,7 @@ if (manifest) {
     "sidePanel",
     "scripting",
     "tabs",
+    "activeTab",
   ]);
   for (const permission of permissions) {
     if (!allowedPermissions.has(permission)) {

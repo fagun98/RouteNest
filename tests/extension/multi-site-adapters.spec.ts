@@ -143,6 +143,41 @@ for (const [siteId, displayName] of sites) {
   });
 }
 
+for (const [engineId, displayName] of [
+  ["google-maps", "google-maps"],
+  ["openlayers", "openlayers"],
+] as const) {
+  test(`${engineId} engine fixture uses the host projection and follows movement`, async () => {
+    const fixture = await context.newPage();
+    await fixture.goto(`http://127.0.0.1:4173/engines/${engineId}`);
+    await fixture.bringToFront();
+    await fixture.reload();
+    await expect(
+      panel.getByText(new RegExp(`${displayName} detected`, "i")),
+    ).toBeVisible({ timeout: 15_000 });
+
+    await selectRoute356();
+    const root = fixture.locator("#routenest-map-overlay-root");
+    await expect(root).toHaveCount(1);
+    await expect(root).toHaveAttribute("data-projection-valid", "true");
+    await expect
+      .poll(async () =>
+        Number((await root.getAttribute("data-route-count")) ?? 0),
+      )
+      .toBeGreaterThan(0);
+
+    const before = await root.getAttribute("data-viewport");
+    await fixture.getByRole("button", { name: "Pan map right" }).click();
+    await expect
+      .poll(() => root.getAttribute("data-viewport"))
+      .not.toBe(before);
+
+    await panel.bringToFront();
+    await panel.getByLabel("Remove route 356").click();
+    await fixture.close();
+  });
+}
+
 test("route selection crosses tabs while adapter runtime state remains tab-local", async () => {
   const first = await context.newPage();
   const second = await context.newPage();

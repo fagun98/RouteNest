@@ -5,13 +5,15 @@ import {
 } from "./network-allowlist";
 
 describe("extension network allowlist", () => {
-  it("allows no hosted-site network calls in fixture mode", () => {
+  it("allows only companion basemap data in fixture mode", () => {
     vi.stubGlobal("__ROUTENEST_ROUTE_CONFIG__", {
       dataSource: "fixture",
       supabaseUrl: "",
       supabasePublishableKey: "",
     });
-    expect(extensionNetworkAllowlist().size).toBe(0);
+    expect(extensionNetworkAllowlist()).toEqual(
+      new Set(["https://tiles.openfreemap.org"]),
+    );
     expect(
       isAllowedExtensionNetworkUrl(
         new URL("https://openstreetmap.org/api/0.6/map"),

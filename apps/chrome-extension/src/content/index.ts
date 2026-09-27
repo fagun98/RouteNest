@@ -2,6 +2,7 @@ import type { OverlayRouteState } from "@extension/adapters/site-adapter";
 import { RightmoveAdapter } from "@extension/adapters/rightmove/rightmove-adapter";
 import { SandboxAdapter } from "@extension/adapters/sandbox/sandbox-adapter";
 import { AdapterRegistry } from "@extension/adapters/registry/adapter-registry";
+import { GenericMapAdapter } from "@extension/adapters/generic/generic-map-adapter";
 import type {
   AdapterInspection,
   OverlayHandle,
@@ -128,13 +129,27 @@ class ContentController {
 
   private async selectAdapter(): Promise<SiteMapAdapter | null> {
     const url = new URL(location.href);
-    const hosted = await this.registry.select(url);
-    if (hosted) return hosted;
-    if (__ROUTENEST_FLAGS__.enableSandboxAdapter) {
-      const sandbox =
-        this.adapter?.id === "sandbox" ? this.adapter : new SandboxAdapter();
-      if (sandbox.matches(url)) return sandbox;
+    if (
+      url.hostname === "rightmove.co.uk" ||
+      url.hostname.endsWith(".rightmove.co.uk")
+    ) {
+      if (__ROUTENEST_FLAGS__.enableRightmoveAdapter) {
+        const rightmove =
+          this.adapter?.id === "rightmove"
+            ? this.adapter
+            : new RightmoveAdapter();
+        if (rightmove.matches(url)) return rightmove;
+      }
+      return null;
     }
+    if (
+      (url.hostname === "openstreetmap.org" ||
+        url.hostname === "www.openstreetmap.org") &&
+      url.pathname.startsWith("/edit")
+    ) {
+      return null;
+    }
+    // Rightmove remains permission/build gated and companion-only.
     if (__ROUTENEST_FLAGS__.enableRightmoveAdapter) {
       const rightmove =
         this.adapter?.id === "rightmove"
@@ -142,6 +157,22 @@ class ContentController {
           : new RightmoveAdapter();
       if (rightmove.matches(url)) return rightmove;
     }
+    if (__ROUTENEST_FLAGS__.enableSandboxAdapter) {
+      const sandbox =
+        this.adapter?.id === "sandbox" ? this.adapter : new SandboxAdapter();
+      if (sandbox.matches(url)) return sandbox;
+    }
+    // Local named fixtures continue to exercise their site-specific rules.
+    if (
+      (url.hostname === "127.0.0.1" || url.hostname === "localhost") &&
+      url.pathname.startsWith("/adapters/")
+    ) {
+      const hosted = await this.registry.select(url);
+      if (hosted) return hosted;
+    }
+    const generic =
+      this.adapter?.id === "generic" ? this.adapter : new GenericMapAdapter();
+    if (generic.matches(url)) return generic;
     return null;
   }
 
@@ -171,7 +202,9 @@ class ContentController {
       return;
     }
     if (this.adapter?.id !== candidate.id) {
+      const previous = this.adapter;
       await this.unmount("adapter-change");
+      await previous?.destroy();
       this.adapter = candidate;
     }
     const inspection = await this.adapter.inspectPage();
@@ -211,6 +244,7 @@ class ContentController {
 
   private async reportStatus(inspection: AdapterInspection) {
     const diagnostics = this.overlay?.diagnostics();
+    const viewport = await this.adapter?.getViewport();
     try {
       await chrome.runtime.sendMessage(
         createMessage(
@@ -230,6 +264,8 @@ class ContentController {
             overlayMounted: Boolean(this.overlay),
             selectedRouteCount: this.routeState.selected.length,
             warnings: inspection.warnings,
+            capabilities: inspection.capabilities,
+            ...(viewport ? { viewport } : {}),
             ...(diagnostics
               ? {
                   diagnostics: {
@@ -264,7 +300,6 @@ class ContentController {
     this.overlay?.destroy();
     this.overlay = null;
     this.mountedContainer = null;
-    await this.adapter?.destroy();
   }
 
   private readonly onPageHide = () => {
@@ -281,6 +316,7 @@ class ContentController {
     window.removeEventListener("hashchange", this.scheduleDetection);
     window.removeEventListener("routenest:navigation", this.scheduleDetection);
     await this.unmount("destroy");
+    await this.adapter?.destroy();
     await this.registry.destroy();
     window.__routeNestContentController = undefined;
   }

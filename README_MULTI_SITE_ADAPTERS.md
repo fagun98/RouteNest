@@ -1,20 +1,9 @@
-# RouteNest multi-site map adapters
+# RouteNest map-engine adapters
 
-This local prototype adds RouteNest bus-route overlays for sanitized fixtures representing OsmAPP, Wheelmap, OpenStreetBrowser, OpenStreetMap.org, and OpenRailwayMap. It is not a public release and is not affiliated with those projects.
+RouteNest separates page-specific recognition from shared map-engine support. The shared support targets Leaflet, MapLibre/Mapbox GL, Google Maps JavaScript API, and OpenLayers. Library detection only identifies a possible map; overlay mode also requires access to its public runtime object and a usable viewport projection.
 
-Hosted access is optional and requested only after the user clicks **Enable RouteNest on this site**. No hosted adapter is statically injected. OsmAPP, OpenStreetBrowser, and OpenStreetMap use public URL center/zoom state; Wheelmap and OpenRailwayMap remain companion-first because a dependable public viewport source was not verified. All sites have the existing RouteNest companion map as a safe fallback.
+For ordinary pages, inspection starts only after the user requests it from the extension panel. The extension injects its locally bundled bridge into the active top-level document. The bridge reads a bounded list of conventional public map handles or the explicit simulator registry; it does not crawl arbitrary application objects. If the host hides its map object or its projection is unsupported, RouteNest keeps selected routes in the MapLibre companion map. Rightmove remains disabled by default and companion-only until written permission is supplied.
 
-The shared implementation lives under `apps/chrome-extension/src/adapters`: typed contracts, one URL registry, layered map detection, requestAnimationFrame-throttled viewport bridges, and a RouteNest-owned transparent MapLibre overlay with no tiles. The overlay has one `#routenest-map-overlay-root`, open Shadow DOM, `pointer-events: none`, and complete cleanup.
+The host overlay uses the host engine's own projection. The companion map uses locally bundled MapLibre with OpenFreeMap's Positron style and hosted map tiles. Companion following is one-way when centre and ground scale are reliable; otherwise it is independent. The OpenFreeMap public service has no RouteNest uptime guarantee.
 
-Common commands:
-
-```bash
-make adapters-build
-make adapters-test
-make adapters-e2e
-make adapters-check
-make adapter-test SITE=osmapp
-make extension-package-local
-```
-
-Live sites are inspected and tested manually only. Do not automate or crawl them. See `README_MULTI_SITE_TESTING.md`, `docs/hosted-site-compatibility-and-permissions.md`, and each manual checklist before any hosted smoke test.
+Map synchronization tests target only `sandbox/property-map-simulator`. Simulator coverage does not establish live compatibility. Never automate live property-site checks or inspect/crawl hosted sites in CI. See `README_MULTI_SITE_TESTING.md`, `docs/hosted-site-compatibility-and-permissions.md`, and `docs/multi-site-adapter-architecture.md`.

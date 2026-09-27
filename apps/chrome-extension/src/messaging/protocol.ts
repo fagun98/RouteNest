@@ -27,6 +27,7 @@ const siteIdSchema = z.enum([
   "openstreetbrowser",
   "openstreetmap",
   "openrailwaymap",
+  "generic",
   "sandbox",
   "rightmove",
 ]);
@@ -34,9 +35,30 @@ const mapLibrarySchema = z.enum([
   "maplibre",
   "mapbox-gl",
   "leaflet",
+  "google-maps",
   "openlayers",
   "unknown",
 ]);
+const viewportSchema = z.object({
+  center: z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]),
+  zoom: z.number().min(0).max(30),
+  bearing: z.number().min(-360).max(360),
+  pitch: z.number().min(0).max(90),
+  bounds: z
+    .object({
+      west: z.number(),
+      south: z.number(),
+      east: z.number(),
+      north: z.number(),
+    })
+    .optional(),
+  metersPerPixel: z.number().positive().max(100000).optional(),
+  width: z.number().positive().max(20000).optional(),
+  height: z.number().positive().max(20000).optional(),
+  sequence: z.number().int().nonnegative().optional(),
+  sourceQuality: z.enum(["host-projection", "url", "fixture"]).optional(),
+  timestamp: z.number().int().nonnegative(),
+});
 const iframeStatusSchema = z.enum([
   "none",
   "same-origin",
@@ -60,6 +82,14 @@ export const tabStatusSchema = z.object({
   overlayMounted: z.boolean().optional(),
   selectedRouteCount: z.number().int().nonnegative().optional(),
   warnings: z.array(z.string()),
+  viewport: viewportSchema.optional(),
+  capabilities: z
+    .object({
+      instanceAccessible: z.boolean(),
+      viewportReadable: z.boolean(),
+      projectionUsable: z.boolean(),
+    })
+    .optional(),
   diagnostics: z
     .object({
       viewportSource: z.string(),
@@ -72,7 +102,9 @@ export const tabStatusSchema = z.object({
       mapInstanceCount: z.number().int().nonnegative().optional(),
       routeCount: z.number().int().nonnegative().optional(),
       stopCount: z.number().int().nonnegative().optional(),
-      renderMode: z.enum(["maplibre", "svg-fallback"]).optional(),
+      renderMode: z
+        .enum(["maplibre", "svg-fallback", "host-projection"])
+        .optional(),
       lastViewportEvent: z.number().nonnegative().optional(),
       pixelDrift: z.number().nullable().optional(),
     })
@@ -83,6 +115,7 @@ export type TabStatus = z.infer<typeof tabStatusSchema>;
 
 const payloadSchemas = {
   PANEL_READY: z.object({}),
+  ACTIVATE_CURRENT_TAB: z.object({}),
   GET_TAB_STATUS: z.object({ tabId: z.number().int().optional() }),
   REQUEST_SITE_PERMISSION: z.object({
     siteId: siteIdSchema,
